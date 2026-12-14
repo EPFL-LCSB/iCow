@@ -1,0 +1,6 @@
+models/**/*.mat -text
+models/**/*.xml -text
+*.pdf -text
+*.docx -text
+*.xlsx -text
+*.png -text
