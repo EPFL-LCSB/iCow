@@ -23,8 +23,25 @@ def read_table(path):
         return list(csv.DictReader(handle, delimiter="\t"))
 
 
-def brown_swiss_mat_dimensions(path, variable):
-    """Read the released RAVEN structure without interpreting or rewriting its GPRs."""
+def check_thermodynamic_formulation(model, path):
+    """Verify the solver formulation and reaction coverage of the Recon3 DGo run."""
+    constraints, variables = model["A"].shape
+    if (constraints, variables) != (76167, 78842):
+        raise ValueError(f"Unexpected matTFA constraint matrix dimensions in {path}")
+    for field in ("varNames", "var_lb", "var_ub", "vartypes", "f"):
+        if model[field].size != variables:
+            raise ValueError(f"matTFA variable vector {field} differs from the matrix width in {path}")
+    for field in ("constraintNames", "constraintType", "rhs"):
+        if model[field].size != constraints:
+            raise ValueError(f"matTFA constraint vector {field} differs from the matrix height in {path}")
+    if Counter(model["vartypes"].ravel()) != {"B": 21838, "C": 57004}:
+        raise ValueError(f"Unexpected matTFA binary or continuous variable count in {path}")
+    if Counter(model["rxnThermo"].ravel()) != {1: 5185, 0: 5734}:
+        raise ValueError(f"Unexpected matTFA reaction coverage in {path}")
+
+
+def native_mat_dimensions(path, variable):
+    """Read native model identifiers, sparse matrices and gene rules from the MAT file."""
     from scipy.io import loadmat
 
     workspace = loadmat(path, simplify_cells=True)
@@ -44,7 +61,9 @@ def brown_swiss_mat_dimensions(path, variable):
     if (model["S"].shape != (metabolites, reactions)
             or model["rxnGeneMat"].shape != (reactions, genes)
             or model["grRules"].size != reactions):
-        raise ValueError(f"RAVEN matrix or gene-rule dimensions disagree with identifier vectors in {path}")
+        raise ValueError(f"Model matrix or gene-rule dimensions disagree with identifier vectors in {path}")
+    if variable == "tfaCheckpoint":
+        check_thermodynamic_formulation(model, path)
     return counts
 
 
@@ -60,7 +79,9 @@ def check_file(job):
     if load_model:
         if row["collection"] == "BrownSwiss" and row["format"] == "mat":
             variable = BROWN_SWISS[row["model_id"]][0]
-            return brown_swiss_mat_dimensions(path, variable)
+            return native_mat_dimensions(path, variable)
+        if row["collection"] == "Thermodynamic":
+            return native_mat_dimensions(path, "tfaCheckpoint")
         from cobra import Configuration
         from cobra.io import load_matlab_model, read_sbml_model
 
@@ -76,7 +97,7 @@ def check_file(job):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--load", action="store_true", help="Load all models, using SciPy for Brown Swiss RAVEN MAT structures and COBRApy for other files.")
+    parser.add_argument("--load", action="store_true", help="Load all models, using SciPy for Brown Swiss RAVEN and matTFA structures and COBRApy for other files.")
     parser.add_argument("--workers", type=int, default=1)
     args = parser.parse_args()
     rows = read_table(ROOT / "models" / "manifest.tsv")
@@ -88,9 +109,10 @@ def main():
     expected = {(kind, name, ext) for kind, names in (("Parent", ["iCowV25"]), ("Atlas", contexts))
                 for name in names for ext in ("mat", "xml")}
     expected.update(("BrownSwiss", name, ext) for name, (_, _, formats) in BROWN_SWISS.items() for ext in formats)
+    expected.add(("Thermodynamic", "iCowV25-matTFA", "mat"))
     supplied = {(row["collection"], row["model_id"], row["format"]) for row in rows}
     if len(rows) != len(expected) or supplied != expected:
-        raise ValueError("Catalog differs from the required parent, atlas and Brown Swiss model formats")
+        raise ValueError("Catalog differs from the required parent, atlas, Brown Swiss and thermodynamic model formats")
     files_on_disk = {p.relative_to(ROOT).as_posix() for p in (ROOT / "models").rglob("*")
                      if p.is_file() and p.suffix.lower() in {".mat", ".xml", ".sbml"}}
     if files_on_disk != {r["path"] for r in rows} or len(files_on_disk) != len(expected):
@@ -113,7 +135,7 @@ def main():
                 elif row["collection"] == "BrownSwiss":
                     reference = list(BROWN_SWISS[row["model_id"]][1])
                 else:
-                    reference = [10919, 7432, 2655]  # Published iCowV25 generic model.
+                    reference = [10919, 7432, 2655]  # Generic iCowV25 and its matTFA derivative.
                 if dimensions != reference:
                     raise ValueError(f"{row['path']} loaded with {dimensions}, expected {reference}")
     print(json.dumps({"accepted_contexts": len(contexts), "recorded_task_outcomes": len(outcomes),

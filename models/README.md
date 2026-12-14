@@ -11,6 +11,20 @@ Select a format to open the GitHub file page and download the raw file. The [man
 
 The MATLAB files contain the original RAVEN model structures, named `brownSwissV3` and `brownSwissStructural`, respectively. The V3 count of 2,484 genes comes from the stored `genes` array. Its gene–reaction rules reference 29 additional legacy identifiers, which COBRApy includes when it reports 2,513 genes. V3 has no assigned flux objective. Use its stored reaction identifiers for the published V3 comparison. Two inherited V3 annotation vectors, `csense` and `isTrans`, have lengths that differ from the metabolite and reaction counts, respectively.
 
+## Thermodynamic model of generic iCowV25
+
+[Download the experimental iCowV25 matTFA model (MAT)](thermodynamic/iCowV25_matTFA_converted.mat). The October 26, 2026 conversion uses the original Recon3 thermodynamic database and the generic iCowV25 network. The saved MATLAB structure, `tfaCheckpoint`, includes the stoichiometric matrix, reaction-energy estimates and the full mixed-integer optimization problem.
+
+Thermodynamic estimates cover 5,185 of 10,919 reactions. Preparation adjusted proton coefficients in 703 reactions, raising the biomass optimum from 3.709734 to 3.945324. CPLEX reached the latter value with the thermodynamic constraints in place and no reaction-energy relaxation. Four reaction-energy estimates differed by more than 0.0001 kcal/mol in the independent pyTFA comparison (`13_CIS_RETNte`, `FE3R2e`, `FERO` and `r0016`). These differences remain open in this experimental version.
+
+With matTFA and its CPLEX interface on the MATLAB path, run this from the repository root to solve the saved model.
+
+```matlab
+data = load('models/thermodynamic/iCowV25_matTFA_converted.mat', 'tfaCheckpoint');
+solution = solveTFAmodelCplex(data.tfaCheckpoint);
+disp(solution.val)  % approximately 3.945324
+```
+
 ## Generic iCowV25 and the CPLEX tissue atlas
 
 The atlas contains the 60 tissue and cell models accepted in the November 30, 2026 CPLEX run.
