@@ -1,6 +1,19 @@
 # iCow models
 
-The generic bovine reconstruction and the 60 accepted tissue and cell models from the November 30, 2026 CPLEX atlas are available below. Select a format to open its GitHub file page and download the raw file. The [manifest](manifest.tsv) gives the original file size and SHA-256 digest.
+Select a format to open the GitHub file page and download the raw file. The [manifest](manifest.tsv) gives the size and SHA-256 checksum of each download.
+
+## Brown Swiss (iCow.ch)
+
+| Model | Use | Reactions | Metabolites | Genes | Download |
+|---|---|---:|---:|---:|---|
+| iCow.ch V3 | Matched draft comparison in Figure 2C and Supplementary Table 1 | 8,079 | 6,578 | 2,484 | [MAT](brown_swiss/BrownSwissV3_merged_homology_KEGG.mat) |
+| iCow.ch aligned to iCowV25 | Final whole-animal Brown Swiss reconstruction | 10,974 | 7,435 | 2,401 | [MAT](brown_swiss/BrownSwiss_structural_V25_aligned.mat) · [SBML](brown_swiss/BrownSwiss_structural_V25_aligned.xml) |
+
+The MATLAB files contain the original RAVEN model structures, named `brownSwissV3` and `brownSwissStructural`, respectively. The V3 count of 2,484 genes comes from the stored `genes` array. Its gene–reaction rules reference 29 additional legacy identifiers, which COBRApy includes when it reports 2,513 genes. V3 has no assigned flux objective. Use its stored reaction identifiers for the published V3 comparison. Two inherited V3 annotation vectors, `csense` and `isTrans`, have lengths that differ from the metabolite and reaction counts, respectively.
+
+## Generic iCowV25 and the CPLEX tissue atlas
+
+The atlas contains the 60 tissue and cell models accepted in the November 30, 2026 CPLEX run.
 
 | Model | MATLAB | SBML |
 |---|---|---|

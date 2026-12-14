@@ -10,10 +10,42 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
+# Dimensions reported at the end of the merged reconstruction and alignment stages.
+BROWN_SWISS = {
+    "iCow.ch-V3": ("brownSwissV3", (8079, 6578, 2484), ("mat",)),
+    "iCow.ch-V25-aligned": ("brownSwissStructural", (10974, 7435, 2401), ("mat", "xml")),
+}
+
+
 
 def read_table(path):
     with path.open(newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def brown_swiss_mat_dimensions(path, variable):
+    """Read the released RAVEN structure without interpreting or rewriting its GPRs."""
+    from scipy.io import loadmat
+
+    workspace = loadmat(path, simplify_cells=True)
+    names = {name for name in workspace if not name.startswith("__")}
+    if names != {variable}:
+        raise ValueError(f"{path} should contain only {variable}, found {sorted(names)}")
+    model = workspace[variable]
+    counts = []
+    for field in ("rxns", "mets", "genes"):
+        ids = model[field].ravel()
+        if any(not isinstance(value, str) or not value.strip() for value in ids):
+            raise ValueError(f"{path}: expected nonempty MATLAB text identifiers in {field}")
+        if len(set(ids)) != len(ids):
+            raise ValueError(f"{path}: duplicate {field} identifiers")
+        counts.append(len(ids))
+    reactions, metabolites, genes = counts
+    if (model["S"].shape != (metabolites, reactions)
+            or model["rxnGeneMat"].shape != (reactions, genes)
+            or model["grRules"].size != reactions):
+        raise ValueError(f"RAVEN matrix or gene-rule dimensions disagree with identifier vectors in {path}")
+    return counts
 
 
 def check_file(job):
@@ -26,6 +58,9 @@ def check_file(job):
     if path.stat().st_size != int(row["bytes"]) or digest.hexdigest() != row["sha256"]:
         raise ValueError(f"Size or SHA-256 mismatch for {path}")
     if load_model:
+        if row["collection"] == "BrownSwiss" and row["format"] == "mat":
+            variable = BROWN_SWISS[row["model_id"]][0]
+            return brown_swiss_mat_dimensions(path, variable)
         from cobra import Configuration
         from cobra.io import load_matlab_model, read_sbml_model
 
@@ -41,7 +76,7 @@ def check_file(job):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--load", action="store_true", help="Load every MAT and SBML using COBRApy.")
+    parser.add_argument("--load", action="store_true", help="Load all models, using SciPy for Brown Swiss RAVEN MAT structures and COBRApy for other files.")
     parser.add_argument("--workers", type=int, default=1)
     args = parser.parse_args()
     rows = read_table(ROOT / "models" / "manifest.tsv")
@@ -52,12 +87,16 @@ def main():
         raise ValueError("Expected 60 unique accepted contexts")
     expected = {(kind, name, ext) for kind, names in (("Parent", ["iCowV25"]), ("Atlas", contexts))
                 for name in names for ext in ("mat", "xml")}
-    if len(rows) != 122 or {(r["collection"], r["model_id"], r["format"]) for r in rows} != expected:
-        raise ValueError("Catalog does not contain one MAT/SBML pair for each model")
+    expected.update(("BrownSwiss", name, ext) for name, (_, _, formats) in BROWN_SWISS.items() for ext in formats)
+    supplied = {(row["collection"], row["model_id"], row["format"]) for row in rows}
+    if len(rows) != len(expected) or supplied != expected:
+        raise ValueError("Catalog differs from the required parent, atlas and Brown Swiss model formats")
     files_on_disk = {p.relative_to(ROOT).as_posix() for p in (ROOT / "models").rglob("*")
                      if p.is_file() and p.suffix.lower() in {".mat", ".xml", ".sbml"}}
-    if files_on_disk != {r["path"] for r in rows} or len(files_on_disk) != 122:
+    if files_on_disk != {r["path"] for r in rows} or len(files_on_disk) != len(expected):
         raise ValueError("Model directory differs from the catalog")
+    if any(Path(r["path"]).suffix.lower() != "." + r["format"] for r in rows):
+        raise ValueError("Model filename extension differs from its catalog format")
     task_keys = {(r["model_id"], r["task_id"]) for r in outcomes}
     task_counts = Counter(r["model_id"] for r in outcomes)
     if (len(outcomes) != 958 or len(task_keys) != 958 or set(task_counts) != set(contexts)
@@ -67,9 +106,14 @@ def main():
     jobs = [(r, args.load) for r in rows]
     with ProcessPoolExecutor(max_workers=args.workers) as executor:
         for row, dimensions in zip(rows, executor.map(check_file, jobs)):
-            if args.load and row["collection"] == "Atlas":
-                summary = contexts[row["model_id"]]
-                reference = [int(summary[k]) for k in ("reactions", "metabolites", "genes")]
+            if args.load:
+                if row["collection"] == "Atlas":
+                    summary = contexts[row["model_id"]]
+                    reference = [int(summary[k]) for k in ("reactions", "metabolites", "genes")]
+                elif row["collection"] == "BrownSwiss":
+                    reference = list(BROWN_SWISS[row["model_id"]][1])
+                else:
+                    reference = [10919, 7432, 2655]  # Published iCowV25 generic model.
                 if dimensions != reference:
                     raise ValueError(f"{row['path']} loaded with {dimensions}, expected {reference}")
     print(json.dumps({"accepted_contexts": len(contexts), "recorded_task_outcomes": len(outcomes),

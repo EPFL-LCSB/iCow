@@ -4,7 +4,7 @@ iCow is a genome-scale reconstruction of bovine metabolism. This repository acco
 
 ## Download a model
 
-Open the [model catalog](models/README.md) and choose a tissue and format. The catalog contains the generic iCowV25 model and the 60 tissue and cell models accepted in the November 30, 2026 CPLEX run. Each model is available as an individual MATLAB and SBML file. The [release manifest](models/manifest.tsv) records their sizes and SHA-256 checksums.
+The [model catalog](models/README.md) links to MATLAB and SBML files for generic iCowV25 and all 60 tissue and cell models accepted in the November 30, 2026 CPLEX run. It also includes two [Brown Swiss (iCow.ch) reconstructions](models/brown_swiss/). V3 is the MATLAB model used in Figure 2C and Supplementary Table 1. The final model aligned to iCowV25 is available in MATLAB and SBML. The [release manifest](models/manifest.tsv) records the file sizes and SHA-256 checksums.
 
 To inspect the liver model in a checkout with COBRApy installed, run the following from the repository root.
 
