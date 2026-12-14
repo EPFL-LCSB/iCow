@@ -1,0 +1,959 @@
+model_id	task_id	expected_outcome	task_met	solver_status	objective_flux
+muscle	GLOBAL_ATPM	pass	True	optimal	50.0
+muscle	GLOBAL_BIOMASS	pass	True	optimal	11.421172089525815
+muscle	GLOBAL_EAA_BIOMASS	pass	True	optimal	11.421172089525815
+muscle	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+muscle	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+muscle	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+muscle	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+muscle	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+muscle	GLOBAL_PPP_G6PDH	pass	True	optimal	60.0
+muscle	GLOBAL_PPP_GND	pass	True	optimal	59.99999999999996
+muscle	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+muscle	MUS_LACTATE_EXPORT	pass	True	optimal	50.0
+muscle	MUS_GLYCOGEN_SYNTH	pass	True	optimal	12.5
+muscle	MUS_GLYCOGEN_MOB	pass	True	optimal	12.5
+muscle	MUS_FAO_HDCA	pass	True	optimal	50.0
+muscle	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+muscle	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+muscle	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+liver	GLOBAL_ATPM	pass	True	optimal	50.0
+liver	GLOBAL_BIOMASS	pass	True	optimal	16.096451969003517
+liver	GLOBAL_EAA_BIOMASS	pass	True	optimal	16.096451969003517
+liver	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+liver	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+liver	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+liver	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+liver	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+liver	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+liver	GLOBAL_PPP_GND	pass	True	optimal	100.0
+liver	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+liver	LIV_UREA	pass	True	optimal	20.0
+liver	LIV_GNG_PPA	pass	True	optimal	20.0
+liver	LIV_GNG_LAC	pass	True	optimal	20.0
+liver	LIV_GNG_ALA	pass	True	optimal	19.999999999999986
+liver	LIV_FAO_HDCA	pass	True	optimal	50.0
+liver	LIV_KETOGENESIS_ACAC	pass	True	optimal	50.0
+liver	LIV_GLYCOGEN_SYNTH	pass	True	optimal	30.0
+liver	LIV_BILE_CHOLATE	pass	True	optimal	13.333333333333332
+liver	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+liver	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+blood	GLOBAL_ATPM	pass	True	optimal	50.0
+blood	GLOBAL_BIOMASS	pass	True	optimal	12.400243249725438
+blood	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.400243249725479
+blood	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+blood	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+blood	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+blood	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+blood	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+blood	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+blood	GLOBAL_PPP_GND	pass	True	optimal	100.0
+blood	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+blood	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+blood	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.171994842591338
+blood	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+blood	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+blood	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+macrophage	GLOBAL_ATPM	pass	True	optimal	50.0
+macrophage	GLOBAL_BIOMASS	pass	True	optimal	9.4526358638024
+macrophage	GLOBAL_EAA_BIOMASS	pass	True	optimal	9.452635863802392
+macrophage	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+macrophage	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+macrophage	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+macrophage	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+macrophage	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+macrophage	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+macrophage	GLOBAL_PPP_GND	pass	True	optimal	100.0
+macrophage	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+macrophage	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+macrophage	IMM_ARG_GLN_BIOMASS	pass	True	optimal	4.885623434595864
+macrophage	MAC_NO	pass	True	optimal	10.0
+macrophage	MAC_CITR	pass	True	optimal	10.0
+macrophage	MAC_ORN_POLYAMINE	pass	True	optimal	20.0
+macrophage	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+macrophage	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+macrophage	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+uterine_endometrium	GLOBAL_ATPM	pass	True	optimal	50.0
+uterine_endometrium	GLOBAL_BIOMASS	pass	True	optimal	14.233354769623102
+uterine_endometrium	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.233354769623102
+uterine_endometrium	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+uterine_endometrium	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_PPP_GND	pass	True	optimal	100.0
+uterine_endometrium	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+uterine_endometrium	UTE_PGE2	pass	True	optimal	10.0
+uterine_endometrium	UTE_PGF2	pass	True	optimal	10.0
+uterine_endometrium	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+uterine_endometrium	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+uterine_endometrium	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+embryo	GLOBAL_ATPM	pass	True	optimal	50.0
+embryo	GLOBAL_BIOMASS	pass	True	optimal	7.252373423126856
+embryo	GLOBAL_EAA_BIOMASS	pass	True	optimal	7.2523734231268575
+embryo	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+embryo	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+embryo	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+embryo	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+embryo	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+embryo	GLOBAL_PPP_G6PDH	pass	True	optimal	60.0
+embryo	GLOBAL_PPP_GND	pass	True	optimal	100.0
+embryo	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+embryo	PREG_FRUCTOSE	pass	True	optimal	40.0
+embryo	PREG_STEROID	pass	True	optimal	10.0
+embryo	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+embryo	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+embryo	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+pituitary	GLOBAL_ATPM	pass	True	optimal	50.0
+pituitary	GLOBAL_BIOMASS	pass	True	optimal	14.41389672122637
+pituitary	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.41389672122637
+pituitary	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+pituitary	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+pituitary	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+pituitary	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+pituitary	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+pituitary	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+pituitary	GLOBAL_PPP_GND	pass	True	optimal	100.0
+pituitary	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+pituitary	BRAIN_GLC_ATP	pass	True	optimal	50.0
+pituitary	BRAIN_BHB_ATP	pass	True	optimal	50.0
+pituitary	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+pituitary	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+pituitary	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+lung	GLOBAL_ATPM	pass	True	optimal	50.0
+lung	GLOBAL_BIOMASS	pass	True	optimal	15.253990443625366
+lung	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.253990443625382
+lung	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+lung	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+lung	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+lung	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+lung	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+lung	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+lung	GLOBAL_PPP_GND	pass	True	optimal	100.0
+lung	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+lung	LUNG_PCHOL_EXPORT	pass	True	optimal	12.5
+lung	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+lung	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+lung	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+hypothalamus	GLOBAL_ATPM	pass	True	optimal	50.0
+hypothalamus	GLOBAL_BIOMASS	pass	True	optimal	14.524681553868424
+hypothalamus	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.524681553868424
+hypothalamus	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+hypothalamus	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+hypothalamus	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+hypothalamus	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+hypothalamus	GLOBAL_OXPHOS	pass	True	optimal	20.40816326530612
+hypothalamus	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+hypothalamus	GLOBAL_PPP_GND	pass	True	optimal	100.0
+hypothalamus	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+hypothalamus	BRAIN_GLC_ATP	pass	True	optimal	50.0
+hypothalamus	BRAIN_BHB_ATP	pass	True	optimal	50.0
+hypothalamus	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+hypothalamus	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+hypothalamus	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ruminal_epithelium	GLOBAL_ATPM	pass	True	optimal	50.0
+ruminal_epithelium	GLOBAL_BIOMASS	pass	True	optimal	13.477573606049587
+ruminal_epithelium	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.477573606049603
+ruminal_epithelium	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+ruminal_epithelium	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ruminal_epithelium	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ruminal_epithelium	RUM_ACETATE_ATP	pass	True	optimal	50.0
+ruminal_epithelium	RUM_BUT_BHB	pass	True	optimal	50.0
+ruminal_epithelium	RUM_BUT_ACAC	pass	True	optimal	50.0
+ruminal_epithelium	NEG_HOST_FERMENTATION_ACETATE	fail	True	missing_required_input_rxn	
+ruminal_epithelium	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ruminal_epithelium	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ruminal_epithelium	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ileum	GLOBAL_ATPM	pass	True	optimal	50.0
+ileum	GLOBAL_BIOMASS	pass	True	optimal	15.951555455533953
+ileum	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.951555455533953
+ileum	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ileum	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ileum	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ileum	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ileum	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+ileum	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ileum	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ileum	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ileum	INT_GLN_ATP	pass	True	optimal	50.0
+ileum	INT_CITR	pass	True	optimal	20.0
+ileum	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ileum	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ileum	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+lymph_node	GLOBAL_ATPM	pass	True	optimal	50.0
+lymph_node	GLOBAL_BIOMASS	pass	True	optimal	13.468383334147354
+lymph_node	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.468383334147354
+lymph_node	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+lymph_node	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+lymph_node	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+lymph_node	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+lymph_node	GLOBAL_OXPHOS	pass	True	optimal	20.40816326530613
+lymph_node	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+lymph_node	GLOBAL_PPP_GND	pass	True	optimal	100.0
+lymph_node	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+lymph_node	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+lymph_node	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.651088922103114
+lymph_node	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+lymph_node	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+lymph_node	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+jejunum	GLOBAL_ATPM	pass	True	optimal	50.0
+jejunum	GLOBAL_BIOMASS	pass	True	optimal	14.833434537315947
+jejunum	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.83343453731597
+jejunum	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+jejunum	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+jejunum	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+jejunum	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+jejunum	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+jejunum	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+jejunum	GLOBAL_PPP_GND	pass	True	optimal	100.0
+jejunum	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+jejunum	INT_GLN_ATP	pass	True	optimal	50.0
+jejunum	INT_CITR	pass	True	optimal	20.0
+jejunum	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+jejunum	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+jejunum	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+rumen	GLOBAL_ATPM	pass	True	optimal	50.0
+rumen	GLOBAL_BIOMASS	pass	True	optimal	13.783134167939675
+rumen	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.783134167939652
+rumen	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+rumen	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+rumen	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+rumen	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+rumen	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+rumen	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+rumen	GLOBAL_PPP_GND	pass	True	optimal	100.0
+rumen	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+rumen	RUM_ACETATE_ATP	pass	True	optimal	50.0
+rumen	RUM_BUT_BHB	pass	True	optimal	50.0
+rumen	RUM_BUT_ACAC	pass	True	optimal	50.0
+rumen	NEG_HOST_FERMENTATION_ACETATE	fail	True	missing_required_input_rxn	
+rumen	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+rumen	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+rumen	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+testis_testis	GLOBAL_ATPM	pass	True	optimal	50.0
+testis_testis	GLOBAL_BIOMASS	pass	True	optimal	13.739327678582875
+testis_testis	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.739327678582875
+testis_testis	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+testis_testis	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+testis_testis	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+testis_testis	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+testis_testis	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+testis_testis	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+testis_testis	GLOBAL_PPP_GND	pass	True	optimal	100.0
+testis_testis	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+testis_testis	TES_TESTOSTERONE	pass	True	optimal	5.0
+testis_testis	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+testis_testis	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+testis_testis	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+uterine_horn	GLOBAL_ATPM	pass	True	optimal	50.0
+uterine_horn	GLOBAL_BIOMASS	pass	True	optimal	14.3886078355597
+uterine_horn	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.388607835559728
+uterine_horn	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+uterine_horn	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+uterine_horn	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+uterine_horn	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+uterine_horn	GLOBAL_OXPHOS	pass	True	optimal	20.40816326530603
+uterine_horn	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+uterine_horn	GLOBAL_PPP_GND	pass	True	optimal	100.0
+uterine_horn	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+uterine_horn	UTE_PGE2	pass	True	optimal	10.0
+uterine_horn	UTE_PGF2	pass	True	optimal	10.0
+uterine_horn	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+uterine_horn	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+uterine_horn	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+rumen_papillae	GLOBAL_ATPM	pass	True	optimal	50.0
+rumen_papillae	GLOBAL_BIOMASS	pass	True	optimal	13.477573606049607
+rumen_papillae	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.477573606049601
+rumen_papillae	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+rumen_papillae	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_PPP_GND	pass	True	optimal	100.0
+rumen_papillae	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+rumen_papillae	RUM_ACETATE_ATP	pass	True	optimal	50.0
+rumen_papillae	RUM_BUT_BHB	pass	True	optimal	50.0
+rumen_papillae	RUM_BUT_ACAC	pass	True	optimal	50.0
+rumen_papillae	NEG_HOST_FERMENTATION_ACETATE	fail	True	missing_required_input_rxn	
+rumen_papillae	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+rumen_papillae	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+rumen_papillae	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+uterine_cauruncle	GLOBAL_ATPM	pass	True	optimal	50.0
+uterine_cauruncle	GLOBAL_BIOMASS	pass	True	optimal	14.568694798397187
+uterine_cauruncle	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.568694798397221
+uterine_cauruncle	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_OXPHOS	pass	True	optimal	20.304568527918782
+uterine_cauruncle	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_PPP_GND	pass	True	optimal	100.0
+uterine_cauruncle	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+uterine_cauruncle	UTE_PGE2	pass	True	optimal	10.0
+uterine_cauruncle	UTE_PGF2	pass	True	optimal	10.0
+uterine_cauruncle	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+uterine_cauruncle	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+uterine_cauruncle	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ovary	GLOBAL_ATPM	pass	True	optimal	50.0
+ovary	GLOBAL_BIOMASS	pass	True	optimal	12.08731826024703
+ovary	GLOBAL_EAA_BIOMASS	pass	True	optimal	11.91632525068905
+ovary	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ovary	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ovary	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ovary	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ovary	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+ovary	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ovary	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ovary	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ovary	OVR_ESTRADIOL	pass	True	optimal	3.333333333333333
+ovary	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ovary	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ovary	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+leukocyte	GLOBAL_ATPM	pass	True	optimal	50.0
+leukocyte	GLOBAL_BIOMASS	pass	True	optimal	12.32534579294513
+leukocyte	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.325345792945143
+leukocyte	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+leukocyte	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+leukocyte	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+leukocyte	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+leukocyte	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+leukocyte	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+leukocyte	GLOBAL_PPP_GND	pass	True	optimal	100.0
+leukocyte	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+leukocyte	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+leukocyte	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.313695764661355
+leukocyte	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+leukocyte	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+leukocyte	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+skin_fibroblast	GLOBAL_ATPM	pass	True	optimal	50.0
+skin_fibroblast	GLOBAL_BIOMASS	pass	True	optimal	13.756231411955449
+skin_fibroblast	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.756231411955442
+skin_fibroblast	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061226
+skin_fibroblast	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_PPP_GND	pass	True	optimal	100.0
+skin_fibroblast	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+skin_fibroblast	SKIN_PCHOL_LIPID	pass	True	optimal	13.75
+skin_fibroblast	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+skin_fibroblast	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+skin_fibroblast	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+conceptus	GLOBAL_ATPM	pass	True	optimal	50.0
+conceptus	GLOBAL_BIOMASS	pass	True	optimal	10.456715773634215
+conceptus	GLOBAL_EAA_BIOMASS	pass	True	optimal	10.456715773634215
+conceptus	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+conceptus	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+conceptus	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+conceptus	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+conceptus	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+conceptus	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+conceptus	GLOBAL_PPP_GND	pass	True	optimal	100.0
+conceptus	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+conceptus	PREG_FRUCTOSE	pass	True	optimal	40.0
+conceptus	PREG_STEROID	pass	True	optimal	10.0
+conceptus	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+conceptus	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+conceptus	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+small_intestine	GLOBAL_ATPM	pass	True	optimal	50.0
+small_intestine	GLOBAL_BIOMASS	pass	True	optimal	15.322519003790726
+small_intestine	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.322519003790726
+small_intestine	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+small_intestine	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+small_intestine	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+small_intestine	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+small_intestine	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+small_intestine	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+small_intestine	GLOBAL_PPP_GND	pass	True	optimal	100.0
+small_intestine	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+small_intestine	INT_GLN_ATP	pass	True	optimal	50.0
+small_intestine	INT_CITR	pass	True	optimal	20.0
+small_intestine	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+small_intestine	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+small_intestine	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+heart	GLOBAL_ATPM	pass	True	optimal	50.0
+heart	GLOBAL_BIOMASS	pass	True	optimal	14.762840301433434
+heart	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.762840301433434
+heart	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+heart	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+heart	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+heart	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+heart	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+heart	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+heart	GLOBAL_PPP_GND	pass	True	optimal	100.0
+heart	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+heart	HEART_FAO	pass	True	optimal	50.0
+heart	HEART_BHB_ATP	pass	True	optimal	50.0
+heart	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+heart	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+heart	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+kidney	GLOBAL_ATPM	pass	True	optimal	50.0
+kidney	GLOBAL_BIOMASS	pass	True	optimal	14.135032974762424
+kidney	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.135032974762424
+kidney	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+kidney	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+kidney	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+kidney	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+kidney	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+kidney	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+kidney	GLOBAL_PPP_GND	pass	True	optimal	100.0
+kidney	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+kidney	KID_NH4	pass	True	optimal	50.0
+kidney	KID_GNG_LAC	pass	True	optimal	20.0
+kidney	KID_BHB_ATP	pass	True	optimal	50.0
+kidney	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+kidney	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+kidney	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+nasal_pharynx	GLOBAL_ATPM	pass	True	optimal	50.0
+nasal_pharynx	GLOBAL_BIOMASS	pass	True	optimal	15.962156074844911
+nasal_pharynx	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.9621560748449
+nasal_pharynx	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+nasal_pharynx	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_PPP_GND	pass	True	optimal	100.0
+nasal_pharynx	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+nasal_pharynx	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+nasal_pharynx	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+nasal_pharynx	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+pharyngeal_tonsil	GLOBAL_ATPM	pass	True	optimal	50.0
+pharyngeal_tonsil	GLOBAL_BIOMASS	pass	True	optimal	13.47292385591498
+pharyngeal_tonsil	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.47292385591498
+pharyngeal_tonsil	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_OXPHOS	pass	True	optimal	6.711409395973154
+pharyngeal_tonsil	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_PPP_GND	pass	True	optimal	100.0
+pharyngeal_tonsil	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+pharyngeal_tonsil	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+pharyngeal_tonsil	IMM_ARG_GLN_BIOMASS	pass	True	optimal	6.796925206974865
+pharyngeal_tonsil	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+pharyngeal_tonsil	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+pharyngeal_tonsil	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+jejunal_epithelium	GLOBAL_ATPM	pass	True	optimal	50.0
+jejunal_epithelium	GLOBAL_BIOMASS	pass	True	optimal	13.627291316848945
+jejunal_epithelium	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.627291316848945
+jejunal_epithelium	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+jejunal_epithelium	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_PPP_GND	pass	True	optimal	100.0
+jejunal_epithelium	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+jejunal_epithelium	INT_GLN_ATP	pass	True	optimal	50.0
+jejunal_epithelium	INT_CITR	pass	True	optimal	20.0
+jejunal_epithelium	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+jejunal_epithelium	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+jejunal_epithelium	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+spleen	GLOBAL_ATPM	pass	True	optimal	50.0
+spleen	GLOBAL_BIOMASS	pass	True	optimal	14.303249524126832
+spleen	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.157888557756154
+spleen	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+spleen	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+spleen	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+spleen	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+spleen	GLOBAL_OXPHOS	pass	True	optimal	20.304568527918782
+spleen	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+spleen	GLOBAL_PPP_GND	pass	True	optimal	100.0
+spleen	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+spleen	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+spleen	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.648685912736334
+spleen	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+spleen	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+spleen	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+pbmc	GLOBAL_ATPM	pass	True	optimal	50.0
+pbmc	GLOBAL_BIOMASS	pass	True	optimal	12.80084439148107
+pbmc	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.80084439148106
+pbmc	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+pbmc	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+pbmc	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+pbmc	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+pbmc	GLOBAL_OXPHOS	pass	True	optimal	20.304568527918782
+pbmc	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+pbmc	GLOBAL_PPP_GND	pass	True	optimal	100.0
+pbmc	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+pbmc	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+pbmc	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.5317636776032515
+pbmc	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+pbmc	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+pbmc	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+cervix	GLOBAL_ATPM	pass	True	optimal	50.0
+cervix	GLOBAL_BIOMASS	pass	True	optimal	12.639162670641694
+cervix	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.639162670641722
+cervix	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+cervix	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+cervix	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+cervix	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+cervix	GLOBAL_OXPHOS	pass	True	optimal	20.304568527918782
+cervix	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+cervix	GLOBAL_PPP_GND	pass	True	optimal	100.0
+cervix	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+cervix	UTE_PGE2	pass	True	optimal	10.0
+cervix	UTE_PGF2	pass	True	optimal	10.0
+cervix	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+cervix	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+cervix	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+colon	GLOBAL_ATPM	pass	True	optimal	50.0
+colon	GLOBAL_BIOMASS	pass	True	optimal	12.54747148120773
+colon	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.54747148120773
+colon	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+colon	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+colon	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+colon	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+colon	GLOBAL_OXPHOS	pass	True	optimal	6.711409395973154
+colon	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+colon	GLOBAL_PPP_GND	pass	True	optimal	100.0
+colon	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+colon	INT_GLN_ATP	pass	True	optimal	50.0
+colon	INT_CITR	pass	True	optimal	20.0
+colon	COL_BUT_ATP	pass	True	optimal	50.0
+colon	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+colon	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+colon	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+corpus_luteum	GLOBAL_ATPM	pass	True	optimal	50.0
+corpus_luteum	GLOBAL_BIOMASS	pass	True	optimal	13.423967330885192
+corpus_luteum	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.179040420605425
+corpus_luteum	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+corpus_luteum	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_PPP_GND	pass	True	optimal	100.0
+corpus_luteum	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+corpus_luteum	OVR_ESTRADIOL	pass	True	optimal	3.333333333333333
+corpus_luteum	CL_PROGESTERONE	pass	True	optimal	10.0
+corpus_luteum	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+corpus_luteum	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+corpus_luteum	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ampulla	GLOBAL_ATPM	pass	True	optimal	50.0
+ampulla	GLOBAL_BIOMASS	pass	True	optimal	14.34982671012855
+ampulla	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.349826710128536
+ampulla	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ampulla	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ampulla	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ampulla	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ampulla	GLOBAL_OXPHOS	pass	True	optimal	20.408163265307167
+ampulla	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ampulla	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ampulla	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ampulla	UTE_PGE2	pass	True	optimal	10.0
+ampulla	UTE_PGF2	pass	True	optimal	10.0
+ampulla	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ampulla	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ampulla	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+isthmus_epthelial_cell	GLOBAL_ATPM	pass	True	optimal	50.0
+isthmus_epthelial_cell	GLOBAL_BIOMASS	pass	True	optimal	12.114449900828811
+isthmus_epthelial_cell	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.114449900828811
+isthmus_epthelial_cell	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+isthmus_epthelial_cell	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_PPP_GND	pass	True	optimal	100.0
+isthmus_epthelial_cell	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+isthmus_epthelial_cell	UTE_PGE2	pass	True	optimal	10.0
+isthmus_epthelial_cell	UTE_PGF2	pass	True	optimal	10.0
+isthmus_epthelial_cell	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+isthmus_epthelial_cell	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+isthmus_epthelial_cell	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+duodenum	GLOBAL_ATPM	pass	True	optimal	50.0
+duodenum	GLOBAL_BIOMASS	pass	True	optimal	13.637946388652798
+duodenum	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.637946388652738
+duodenum	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+duodenum	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+duodenum	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+duodenum	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+duodenum	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+duodenum	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+duodenum	GLOBAL_PPP_GND	pass	True	optimal	100.0
+duodenum	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+duodenum	INT_GLN_ATP	pass	True	optimal	50.0
+duodenum	INT_CITR	pass	True	optimal	20.0
+duodenum	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+duodenum	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+duodenum	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+oocytes_granulosa_cells	GLOBAL_ATPM	pass	True	optimal	50.0
+oocytes_granulosa_cells	GLOBAL_BIOMASS	pass	True	optimal	12.659814827039233
+oocytes_granulosa_cells	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.659814827039241
+oocytes_granulosa_cells	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+oocytes_granulosa_cells	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_PPP_GND	pass	True	optimal	100.0
+oocytes_granulosa_cells	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+oocytes_granulosa_cells	OVR_ESTRADIOL	pass	True	optimal	3.333333333333333
+oocytes_granulosa_cells	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+oocytes_granulosa_cells	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+oocytes_granulosa_cells	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+uterus	GLOBAL_ATPM	pass	True	optimal	50.0
+uterus	GLOBAL_BIOMASS	pass	True	optimal	13.6765149258138
+uterus	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.67651492581379
+uterus	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+uterus	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+uterus	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+uterus	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+uterus	GLOBAL_OXPHOS	pass	True	optimal	20.304568527918782
+uterus	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+uterus	GLOBAL_PPP_GND	pass	True	optimal	100.0
+uterus	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+uterus	UTE_PGE2	pass	True	optimal	10.0
+uterus	UTE_PGF2	pass	True	optimal	10.0
+uterus	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+uterus	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+uterus	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+oocyte	GLOBAL_ATPM	pass	True	optimal	50.0
+oocyte	GLOBAL_BIOMASS	pass	True	optimal	9.089533691926679
+oocyte	GLOBAL_EAA_BIOMASS	pass	True	optimal	9.08953369192669
+oocyte	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+oocyte	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+oocyte	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+oocyte	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+oocyte	GLOBAL_OXPHOS	pass	True	optimal	13.422818791946309
+oocyte	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+oocyte	GLOBAL_PPP_GND	pass	True	optimal	100.0
+oocyte	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+oocyte	OVR_ESTRADIOL	pass	True	optimal	2.8571428571428568
+oocyte	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+oocyte	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+oocyte	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+parotid_salivary_gland	GLOBAL_ATPM	pass	True	optimal	50.0
+parotid_salivary_gland	GLOBAL_BIOMASS	pass	True	optimal	16.107858218631893
+parotid_salivary_gland	GLOBAL_EAA_BIOMASS	pass	True	optimal	16.10785821863128
+parotid_salivary_gland	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061225
+parotid_salivary_gland	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_PPP_GND	pass	True	optimal	100.0
+parotid_salivary_gland	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+parotid_salivary_gland	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+parotid_salivary_gland	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+parotid_salivary_gland	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+mandibular_salivary_gland	GLOBAL_ATPM	pass	True	optimal	50.0
+mandibular_salivary_gland	GLOBAL_BIOMASS	pass	True	optimal	16.107858218631954
+mandibular_salivary_gland	GLOBAL_EAA_BIOMASS	pass	True	optimal	16.107858218632277
+mandibular_salivary_gland	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+mandibular_salivary_gland	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_PPP_GND	pass	True	optimal	100.0
+mandibular_salivary_gland	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+mandibular_salivary_gland	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+mandibular_salivary_gland	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+mandibular_salivary_gland	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+stem_cell	GLOBAL_ATPM	pass	True	optimal	50.0
+stem_cell	GLOBAL_BIOMASS	pass	True	optimal	13.421147513887158
+stem_cell	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.421147513887158
+stem_cell	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+stem_cell	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+stem_cell	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+stem_cell	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+stem_cell	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061224
+stem_cell	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+stem_cell	GLOBAL_PPP_GND	pass	True	optimal	100.0
+stem_cell	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+stem_cell	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+stem_cell	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+stem_cell	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+soft_palate	GLOBAL_ATPM	pass	True	optimal	50.0
+soft_palate	GLOBAL_BIOMASS	pass	True	optimal	12.938549131077412
+soft_palate	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.938549131077412
+soft_palate	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+soft_palate	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+soft_palate	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+soft_palate	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+soft_palate	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061224
+soft_palate	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+soft_palate	GLOBAL_PPP_GND	pass	True	optimal	100.0
+soft_palate	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+soft_palate	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+soft_palate	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+soft_palate	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+adrenal	GLOBAL_ATPM	pass	True	optimal	50.0
+adrenal	GLOBAL_BIOMASS	pass	True	optimal	14.527467750008446
+adrenal	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.527467750008446
+adrenal	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+adrenal	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+adrenal	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+adrenal	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+adrenal	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+adrenal	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+adrenal	GLOBAL_PPP_GND	pass	True	optimal	100.0
+adrenal	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+adrenal	ADR_CORTISOL	pass	True	optimal	4.0
+adrenal	ADR_ALDOSTERONE	pass	True	optimal	4.0
+adrenal	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+adrenal	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+adrenal	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+mdbk_cell	GLOBAL_ATPM	pass	True	optimal	50.0
+mdbk_cell	GLOBAL_BIOMASS	pass	True	optimal	15.069230186032785
+mdbk_cell	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.069230186032785
+mdbk_cell	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061224
+mdbk_cell	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_PPP_GND	pass	True	optimal	100.0
+mdbk_cell	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+mdbk_cell	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+mdbk_cell	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+mdbk_cell	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+skin	GLOBAL_ATPM	pass	True	optimal	50.0
+skin	GLOBAL_BIOMASS	pass	True	optimal	14.038770866157225
+skin	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.038770866157225
+skin	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+skin	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+skin	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+skin	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+skin	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+skin	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+skin	GLOBAL_PPP_GND	pass	True	optimal	100.0
+skin	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+skin	SKIN_PCHOL_LIPID	pass	True	optimal	13.75
+skin	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+skin	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+skin	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+brain	GLOBAL_ATPM	pass	True	optimal	50.0
+brain	GLOBAL_BIOMASS	pass	True	optimal	15.119520653750365
+brain	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.119520653750365
+brain	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+brain	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+brain	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+brain	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+brain	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+brain	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+brain	GLOBAL_PPP_GND	pass	True	optimal	100.0
+brain	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+brain	BRAIN_GLC_ATP	pass	True	optimal	50.0
+brain	BRAIN_BHB_ATP	pass	True	optimal	50.0
+brain	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+brain	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+brain	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ileocecal_valve	GLOBAL_ATPM	pass	True	optimal	50.0
+ileocecal_valve	GLOBAL_BIOMASS	pass	True	optimal	13.674493986692049
+ileocecal_valve	GLOBAL_EAA_BIOMASS	pass	True	optimal	13.674493986692065
+ileocecal_valve	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306126
+ileocecal_valve	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ileocecal_valve	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ileocecal_valve	INT_GLN_ATP	pass	True	optimal	50.0
+ileocecal_valve	INT_CITR	pass	True	optimal	20.0
+ileocecal_valve	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ileocecal_valve	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ileocecal_valve	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+extra_embryonic_tissue	GLOBAL_ATPM	pass	True	optimal	50.0
+extra_embryonic_tissue	GLOBAL_BIOMASS	pass	True	optimal	11.893590602068352
+extra_embryonic_tissue	GLOBAL_EAA_BIOMASS	pass	True	optimal	11.893590602068377
+extra_embryonic_tissue	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+extra_embryonic_tissue	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_PPP_GND	pass	True	optimal	100.0
+extra_embryonic_tissue	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+extra_embryonic_tissue	PREG_FRUCTOSE	pass	True	optimal	40.0
+extra_embryonic_tissue	PREG_STEROID	pass	True	optimal	10.0
+extra_embryonic_tissue	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+extra_embryonic_tissue	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+extra_embryonic_tissue	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+peripheral_blood_leukocyte	GLOBAL_ATPM	pass	True	optimal	50.0
+peripheral_blood_leukocyte	GLOBAL_BIOMASS	pass	True	optimal	12.854803335831352
+peripheral_blood_leukocyte	GLOBAL_EAA_BIOMASS	pass	True	optimal	12.854803335831352
+peripheral_blood_leukocyte	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+peripheral_blood_leukocyte	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_PPP_GND	pass	True	optimal	100.0
+peripheral_blood_leukocyte	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+peripheral_blood_leukocyte	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+peripheral_blood_leukocyte	IMM_ARG_GLN_BIOMASS	pass	True	optimal	5.71766474597576
+peripheral_blood_leukocyte	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+peripheral_blood_leukocyte	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+peripheral_blood_leukocyte	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+fetal_muscle_fetal_muscle	GLOBAL_ATPM	pass	True	optimal	50.0
+fetal_muscle_fetal_muscle	GLOBAL_BIOMASS	pass	True	optimal	16.107858218631932
+fetal_muscle_fetal_muscle	GLOBAL_EAA_BIOMASS	pass	True	optimal	16.107858218631897
+fetal_muscle_fetal_muscle	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_OXPHOS	pass	True	optimal	40.81632653061224
+fetal_muscle_fetal_muscle	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_PPP_GND	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+fetal_muscle_fetal_muscle	MUS_LACTATE_EXPORT	pass	True	optimal	50.0
+fetal_muscle_fetal_muscle	MUS_GLYCOGEN_SYNTH	pass	True	optimal	12.5
+fetal_muscle_fetal_muscle	MUS_GLYCOGEN_MOB	pass	True	optimal	12.5
+fetal_muscle_fetal_muscle	MUS_FAO_HDCA	pass	True	optimal	50.0
+fetal_muscle_fetal_muscle	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+fetal_muscle_fetal_muscle	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+fetal_muscle_fetal_muscle	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+ear	GLOBAL_ATPM	pass	True	optimal	50.0
+ear	GLOBAL_BIOMASS	pass	True	optimal	16.107858218632238
+ear	GLOBAL_EAA_BIOMASS	pass	True	optimal	16.107858218631872
+ear	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+ear	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+ear	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+ear	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+ear	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+ear	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+ear	GLOBAL_PPP_GND	pass	True	optimal	100.0
+ear	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+ear	SKIN_PCHOL_LIPID	pass	True	optimal	13.75
+ear	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+ear	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+ear	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+chorion	GLOBAL_ATPM	pass	True	optimal	50.0
+chorion	GLOBAL_BIOMASS	pass	True	optimal	11.975058566359086
+chorion	GLOBAL_EAA_BIOMASS	pass	True	optimal	11.975058566359076
+chorion	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+chorion	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+chorion	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+chorion	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+chorion	GLOBAL_OXPHOS	pass	True	optimal	20.408163265305575
+chorion	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+chorion	GLOBAL_PPP_GND	pass	True	optimal	100.0
+chorion	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+chorion	PREG_FRUCTOSE	pass	True	optimal	50.0
+chorion	PREG_STEROID	pass	True	optimal	10.0
+chorion	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+chorion	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+chorion	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+trabecular_meshwork	GLOBAL_ATPM	pass	True	optimal	50.0
+trabecular_meshwork	GLOBAL_BIOMASS	pass	True	optimal	15.23217698539474
+trabecular_meshwork	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.23217698539474
+trabecular_meshwork	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_OXPHOS	pass	True	optimal	40.816326530612244
+trabecular_meshwork	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_PPP_GND	pass	True	optimal	100.0
+trabecular_meshwork	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+trabecular_meshwork	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+trabecular_meshwork	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+trabecular_meshwork	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+palatine_tonsil	GLOBAL_ATPM	pass	True	optimal	50.0
+palatine_tonsil	GLOBAL_BIOMASS	pass	True	optimal	14.833262941831522
+palatine_tonsil	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.833262941831507
+palatine_tonsil	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+palatine_tonsil	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_PPP_GND	pass	True	optimal	100.0
+palatine_tonsil	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+palatine_tonsil	IMM_LACTATE_EXPORT	pass	True	optimal	50.0
+palatine_tonsil	IMM_ARG_GLN_BIOMASS	pass	True	optimal	7.651088922103113
+palatine_tonsil	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+palatine_tonsil	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+palatine_tonsil	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+esc	GLOBAL_ATPM	pass	True	optimal	50.0
+esc	GLOBAL_BIOMASS	pass	True	optimal	14.071788567586088
+esc	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.071788567586088
+esc	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+esc	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+esc	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+esc	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+esc	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+esc	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+esc	GLOBAL_PPP_GND	pass	True	optimal	100.0
+esc	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+esc	PREG_FRUCTOSE	pass	True	optimal	40.0
+esc	PREG_STEROID	pass	True	optimal	10.0
+esc	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+esc	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+esc	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+frontal_cortex	GLOBAL_ATPM	pass	True	optimal	50.0
+frontal_cortex	GLOBAL_BIOMASS	pass	True	optimal	15.508943551502213
+frontal_cortex	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.5089435515022
+frontal_cortex	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_OXPHOS	pass	True	optimal	20.40816326530612
+frontal_cortex	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_PPP_GND	pass	True	optimal	100.0
+frontal_cortex	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+frontal_cortex	BRAIN_GLC_ATP	pass	True	optimal	50.0
+frontal_cortex	BRAIN_BHB_ATP	pass	True	optimal	50.0
+frontal_cortex	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+frontal_cortex	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+frontal_cortex	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+isthmus	GLOBAL_ATPM	pass	True	optimal	50.0
+isthmus	GLOBAL_BIOMASS	pass	True	optimal	14.502248105358508
+isthmus	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.502248105358477
+isthmus	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+isthmus	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+isthmus	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+isthmus	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+isthmus	GLOBAL_OXPHOS	pass	True	optimal	20.40816326530612
+isthmus	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+isthmus	GLOBAL_PPP_GND	pass	True	optimal	100.0
+isthmus	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+isthmus	UTE_PGE2	pass	True	optimal	10.0
+isthmus	UTE_PGF2	pass	True	optimal	10.0
+isthmus	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+isthmus	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+isthmus	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+oviduct	GLOBAL_ATPM	pass	True	optimal	50.0
+oviduct	GLOBAL_BIOMASS	pass	True	optimal	15.03533258709956
+oviduct	GLOBAL_EAA_BIOMASS	pass	True	optimal	15.03533258709956
+oviduct	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+oviduct	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+oviduct	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+oviduct	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+oviduct	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+oviduct	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+oviduct	GLOBAL_PPP_GND	pass	True	optimal	100.0
+oviduct	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+oviduct	UTE_PGE2	pass	True	optimal	10.0
+oviduct	UTE_PGF2	pass	True	optimal	10.0
+oviduct	NEG_NONMAMMARY_LACTOSE	fail	True	optimal	0.0
+oviduct	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+oviduct	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
+parietal_lobe	GLOBAL_ATPM	pass	True	optimal	50.0
+parietal_lobe	GLOBAL_BIOMASS	pass	True	optimal	14.524681553868438
+parietal_lobe	GLOBAL_EAA_BIOMASS	pass	True	optimal	14.524681553868438
+parietal_lobe	GLOBAL_GTP_REPHOS	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_CTP_REPHOS	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_UTP_REPHOS	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_DTTP_REPHOS	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_OXPHOS	pass	True	optimal	20.408163265306122
+parietal_lobe	GLOBAL_PPP_G6PDH	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_PPP_GND	pass	True	optimal	100.0
+parietal_lobe	GLOBAL_PCHOL_SYNTH	pass	True	optimal	100.0
+parietal_lobe	BRAIN_GLC_ATP	pass	True	optimal	50.0
+parietal_lobe	BRAIN_BHB_ATP	pass	True	optimal	50.0
+parietal_lobe	NEG_NONMAMMARY_LACTOSE	fail	True	missing_target_rxn	
+parietal_lobe	NEG_EXTRAHEPATIC_BILE	fail	True	optimal	0.0
+parietal_lobe	NEG_METHANOGENESIS	fail	True	missing_target_rxn	
