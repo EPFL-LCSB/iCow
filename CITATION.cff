@@ -1,14 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite the accompanying iCow manuscript when using these workflows, models or data."
-title: "iCow, a bovine genome-scale metabolic reconstruction, enables an atlas of 60 expression-informed tissue models"
+title: "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types"
 type: software
 authors:
   - family-names: Keshk
     given-names: Omar
-  - family-names: Masid
-    given-names: Maria
   - family-names: Vayena
     given-names: Evangelia
+  - family-names: Miyai
+    given-names: Kazuma
+  - family-names: Masid
+    given-names: Maria
   - family-names: Hatzimanikatis
     given-names: Vassily
 repository-code: "https://github.com/EPFL-LCSB/iCow"

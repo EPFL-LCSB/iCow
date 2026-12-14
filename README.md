@@ -1,6 +1,6 @@
 # iCow
 
-iCow is a genome-scale reconstruction of bovine metabolism. This repository accompanies *iCow, a bovine genome-scale metabolic reconstruction, enables an atlas of 60 expression-informed tissue models*, by Omar Keshk, Maria Masid, Evangelia Vayena and Vassily Hatzimanikatis.
+iCow is a genome-scale reconstruction of bovine metabolism. This repository accompanies *iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types*, by Omar Keshk, Evangelia Vayena, Kazuma Miyai, Maria Masid and Vassily Hatzimanikatis.
 
 ## Download a model
 
