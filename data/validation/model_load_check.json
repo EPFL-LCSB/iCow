@@ -1,6 +1,16 @@
 {
   "accepted_contexts": 60,
   "recorded_task_outcomes": 958,
-  "sha256_verified": 125,
-  "models_loaded": 125
+  "sha256_verified": 126,
+  "models_loaded": 126,
+  "generic_matTFA_solve": {
+    "cplex_version": "22.1.1.0",
+    "status": 101,
+    "status_string": "integer optimal solution",
+    "variables": 78842,
+    "constraints": 76167,
+    "binary_variables": 21838,
+    "objective": 3.945324120212448,
+    "reference": 3.94532412021245
+  }
 }
