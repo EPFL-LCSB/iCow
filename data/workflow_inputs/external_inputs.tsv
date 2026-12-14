@@ -1,0 +1,10 @@
+resource	version_or_accession	expected_file	provider	terms_or_provider_notice	size_bytes	sha256
+Bos taurus / ARS-UCD2.0	GCF_002263795.3, RS_2023_09	Cow.faa	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002263795.3/	https://www.ncbi.nlm.nih.gov/home/about/policies/	49649080	61d7ad53e3b207737d6fe0b34d8c2b438a9f60caecbdba5359c63707ae5a6daf
+Homo sapiens / GRCh38.p14	GCF_000001405.40, RS_2023_10	Human.faa	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/	https://www.ncbi.nlm.nih.gov/home/about/policies/	105882958	9d1fc42efecc090176921bcdd74dc573c25793dc1966fe2b5c6cfe3a77bfdc20
+Brown Swiss cow genome	GCA_914753205.1	GCA_914753205.1_Brown_Swiss_cow_genomic.fna.gz	https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_914753205.1/	https://www.ncbi.nlm.nih.gov/home/about/policies/	827382171	1657ad291ccfdad8d05e1c2310e2dd42d7ecd1691985c2000ac365176ab7b635
+RAVEN KEGG profile library	euk90_kegg105	euk90_kegg105.zip	https://github.com/SysBioChalmers/RAVEN	https://www.kegg.jp/kegg/legal.html	119871193	eeab67d97dd3ae812cea26d4f8385a43089f0c2bf2c233e8fe49f554abcdbb08
+Study input human template	Recon3NoThermo	Recon3NoThermo.mat	https://www.vmh.life/	https://www.vmh.life/	3713957	ad7b6bff913f56588f77e33f55436dcf13f4647e26928f2f74bc0c276530b181
+Thermodynamically curated Recon3D input	redHUMAN	GEM_Recon3_thermocurated_redHUMAN.mat	https://github.com/EPFL-LCSB/redhuman	https://github.com/EPFL-LCSB/redhuman	5036357	48c8d4681f4784ad165e6f39ed8ef03f49cd907f4de9e94d89554c7227bb3c42
+Published bovine comparison model	BtaSBML2986 v1	BtaSBML2986.xml	https://zenodo.org/records/19810525	https://github.com/kaist-sbml/BtaSBML2986/blob/main/LICENSE	44609846	f8fcd780b155bb8ad239c6978bc640b1de78d51ed6ce2e7decbafb90a8becac4
+cGTEx	FarmGTEx cattle V0	Count.8742samples_27607genes.txt	https://cgtex.roslin.ed.ac.uk/downloads/	https://www.farmgtex.org/open-access-data	660424184	37d7095d0f00c73c1ddf9f6d6c395e3929cb16a563803ee7e79d23f191731ba3
+cGTEx	FarmGTEx cattle V0	Metadata_FarmGTEx_cattle_V0.xlsx	https://cgtex.roslin.ed.ac.uk/downloads/	https://www.farmgtex.org/open-access-data	691982	d0782102fb3e4bf625b742acc4bc41989215c887e1c88425f87163184d60ddb9

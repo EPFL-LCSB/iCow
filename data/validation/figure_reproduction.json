@@ -1,0 +1,24 @@
+{
+  "Figure3": {
+    "verified_values": [
+      "56/56",
+      "186/186"
+    ],
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  "ED3": {
+    "verified_values": [
+      "4,665",
+      "60"
+    ],
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+file	bytes	sha256	contents
+atlas_inputs.zip	32428129	5a26e6d885ed6b50aa5bc595194c8af35c4efefc936c30eecd0ab16fdd6c4ac4	Frozen CPLEX replay inputs and expected results
+study_inputs.zip	21913820	5b25ce055c9cbfbef8a6a01c2f312366efa85bd7073c7ed4ca05cff9a9158fa5	Study reconstruction, curation and comparison inputs
+README.md	2204	34bffb8f47b3fd1823acc927ace765e4d8a65082aa04db28279d2cfc20ca5625	Deposit contents, instructions and attribution

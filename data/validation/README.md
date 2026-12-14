@@ -7,3 +7,5 @@ The November 30, 2026 run evaluated 62 candidate contexts. Sixty satisfied the a
 Run [verify_models.py](../../code/validation/verify_models.py) to check these tables against the catalog and distributed models.
 
 The [model loading check](model_load_check.json) records SHA-256 and format validation of the 122 files downloaded from the private review branch. The [liver replay result](liver_replay.json) records a new run from the distributed archive, including all 21 tasks, both rescue MILPs, model comparisons and MAT/SBML reloads.
+
+The [plot reproduction check](figure_reproduction.json) records the values verified in the regenerated main Figure 3 and Extended Data Figure 3.
