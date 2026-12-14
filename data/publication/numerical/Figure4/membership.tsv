@@ -1,0 +1,1076 @@
+reaction_id	reaction_set	reaction_class	cow_subsystem	human_subsystem	pathways	identical_stoichiometry	identical_bounds	present_in_full_iCowV22
+ACOAH	Cow-only	Biochemical	PyruvateMetabolism		Pyruvate metabolism			True
+ACODA_1	Cow-only	Biochemical	ArginineBiosynthesis					True
+AGPOPm	Cow-only	Biochemical						True
+AHCi	Cow-only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine			True
+ALATA_Lm	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;CarbonFixationInPhotosyntheticOrganisms		Alanine / aspartate metabolism | Glutamate metabolism			True
+ALCD2ir	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+ALCD2x	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+ALCD2y	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+ALDD2ym	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+ARGN_1	Cow-only	Biochemical	ArginineBiosynthesis;ArginineAndProlineMetabolism		Arginine / proline metabolism			True
+ASAPT	Cow-only	Biochemical	CysteineAndMethionineMetabolism;ArginineAndProlineMetabolism;GlutathioneMetabolism		Arginine / proline metabolism | Glutathione / ROS metabolism | Methionine / cysteine			True
+ATDGDm	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+ATGDm	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+ATPPHm	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+ATPS	Cow-only	Transport / translocation	PurineMetabolism		Purine metabolism			True
+BETALDHx	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+BETALDHy	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+CAT	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+CPS	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+CS	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate | TCA cycle			True
+DAPOP	Cow-only	Biochemical						True
+DATPtm	Cow-only	Transport / translocation	Exchanges					True
+DGTPtm	Cow-only	Transport / translocation	Exchanges					True
+DNDPt11m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt12m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt13m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt1m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt2m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt32m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt57m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt58m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt59m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt62m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt6m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+DNDPt7m	Cow-only	Transport / translocation	Transport, mitochondrial					True
+FADRx2	Cow-only	Biochemical	RiboflavinMetabolism					True
+G3PD	Cow-only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism			True
+G3PD1ir	Cow-only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism			True
+G6PDA_1	Cow-only	Biochemical	AminoSugarAndNucleotideSugarMetabolism					True
+GDHm	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;TaurineAndHypotaurineMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+GLYCL	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+GLYCL_2	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+GLYCLm	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+GLYDHD	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+GLYTA_1	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;GlyoxylateAndDicarboxylateMetabolism		Glycine / serine / threonine | Glyoxylate / dicarboxylate			True
+GMPS	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+GTPOPm	Cow-only	Biochemical						True
+HCYSMT	Cow-only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine			True
+HKYNH	Cow-only	Biochemical	Tryptophan metabolism		Tryptophan metabolism			True
+ICDHx	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29		TCA cycle			True
+ICDHym	Cow-only	Biochemical	GlutathioneMetabolism;CarbonFixationPathwaysInProkaryotes		Glutathione / ROS metabolism			True
+ICDHyr	Cow-only	Biochemical	GlutathioneMetabolism;CarbonFixationPathwaysInProkaryotes		Glutathione / ROS metabolism			True
+MTAM_nh4	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;OneCarbonPoolByFolate		Glycine / serine / threonine			True
+NADKm	Cow-only	Biochemical	NicotinateAndNicotinamideMetabolism					True
+NADTRHD	Cow-only	Biochemical	NicotinateAndNicotinamideMetabolism					True
+NDP1	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+NDP3	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+NDPK5m	Cow-only	Biochemical	SphingolipidMetabolism					True
+NDPK8m	Cow-only	Biochemical	LysineMetabolism		Lysine metabolism			True
+NNOR	Cow-only	Biochemical	NicotinateAndNicotinamideMetabolism					True
+NTP10	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+NTP3	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+NTP5	Cow-only	Biochemical	PyrimidineMetabolism					True
+NTP7	Cow-only	Biochemical	PyrimidineMetabolism					True
+NTP9	Cow-only	Biochemical	PyrimidineMetabolism					True
+NTPP2	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+NTPP6	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+PC	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;PyruvateMetabolism;CarbonFixationPathwaysInProkaryotes		Pyruvate metabolism | TCA cycle			True
+PDH	Cow-only	Biochemical						True
+POLYAO3	Cow-only	Biochemical	ArginineAndProlineMetabolism;beta0x2DAlanineMetabolism;PantothenateAndCoABiosynthesis		Arginine / proline metabolism			True
+PYKm	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+R00132	Cow-only	Biochemical	PorphyrinMetabolism					True
+R00157	Cow-only	Biochemical	PorphyrinMetabolism					True
+R00367	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+R00565	Cow-only	Biochemical	CysteineAndMethionineMetabolism;BiosynthesisOfVariousPlantSecondaryMetabolites		Methionine / cysteine			True
+R00571	Cow-only	Biochemical	CysteineAndMethionineMetabolism;ArginineAndProlineMetabolism		Arginine / proline metabolism | Methionine / cysteine			True
+R00597	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+R00611	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+R00670	Cow-only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine			True
+R00710	Cow-only	Biochemical	Valine0x2CLeucineAndIsoleucineBiosynthesis;ButanoateMetabolism;C50x2DBranchedDibasicAcidMetabolism;PantothenateAndCoABiosynthesis		Branched-chain amino acids			True
+R00726	Cow-only	Biochemical	beta0x2DAlanineMetabolism;PropanoateMetabolism					True
+R00756	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;TaurineAndHypotaurineMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+R00762	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+R00771	Cow-only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;GlyoxylateAndDicarboxylateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism | Glyoxylate / dicarboxylate			True
+R00945	Cow-only	Biochemical	StarchAndSucroseMetabolism;StreptomycinBiosynthesis;Neomycin0x2CKanamycinAndGentamicinBiosynthesis					True
+R01025	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;PyruvateMetabolism;CarbonFixationPathwaysInProkaryotes		Pyruvate metabolism | TCA cycle			True
+R01049	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate | TCA cycle			True
+R01058	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+R01067	Cow-only	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism		Alanine / aspartate metabolism | Glutamate metabolism			True
+R01153	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+R01269	Cow-only	Biochemical	PurineMetabolism;SulfurMetabolism		Purine metabolism			True
+R01516	Cow-only	Biochemical	AscorbateAndAldarateMetabolism					True
+R01564	Cow-only	Biochemical	PyrimidineMetabolism					True
+R01565	Cow-only	Biochemical	ArginineAndProlineMetabolism		Arginine / proline metabolism			True
+R01641	Cow-only	Biochemical	PhenylalanineMetabolism					True
+R01660	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism			True
+R01662	Cow-only	Biochemical	beta0x2DAlanineMetabolism;InositolPhosphateMetabolism;PropanoateMetabolism					True
+R01881	Cow-only	Biochemical						True
+R01883	Cow-only	Biochemical	PhenylalanineMetabolism;BenzoateDegradation					True
+R01942	Cow-only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism			True
+R01960	Cow-only	Biochemical	FructoseAndMannoseMetabolism					True
+R01989	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+R02055	Cow-only	Biochemical	beta0x2DAlanineMetabolism;PropanoateMetabolism					True
+R02056	Cow-only	Biochemical	beta0x2DAlanineMetabolism					True
+R02144	Cow-only	Biochemical	OneCarbonPoolByFolate					True
+R02174	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;CyanoaminoAcidMetabolism;GlyoxylateAndDicarboxylateMetabolism;OneCarbonPoolByFolate;MethaneMetabolism		Glycine / serine / threonine | Glyoxylate / dicarboxylate			True
+R02320	Cow-only	Biochemical	GlycerolipidMetabolism					True
+R02533	Cow-only	Biochemical	TerpenoidBackboneBiosynthesis					True
+R02534	Cow-only	Biochemical	PurineMetabolism		Purine metabolism			True
+R02668	Cow-only	Biochemical	AscorbateAndAldarateMetabolism;InositolPhosphateMetabolism					True
+R02671	Cow-only	Biochemical	InositolPhosphateMetabolism					True
+R02821	Cow-only	Biochemical	FattyAcidElongation		Fatty-acid metabolism			True
+R02910	Cow-only	Biochemical						True
+R02911	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism;CarbonFixationPathwaysInProkaryotes		Glyoxylate / dicarboxylate | TCA cycle			True
+R02920	Cow-only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate			True
+R03130	Cow-only	Biochemical	AminobenzoateDegradation					True
+R03304	Cow-only	Biochemical	SphingolipidMetabolism					True
+R03805	Cow-only	Biochemical	PentoseAndGlucuronateInterconversions					True
+R03875	Cow-only	Biochemical	TyrosineMetabolism		Tyrosine metabolism			True
+R03922	Cow-only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway			True
+R03955	Cow-only	Biochemical	SteroidHormoneBiosynthesis					True
+R04301	Cow-only	Biochemical	PhenylpropanoidBiosynthesis					True
+R04496	Cow-only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway			True
+R04866	Cow-only	Biochemical	GlycerolipidMetabolism					True
+R04881	Cow-only	Biochemical	ArachidonicAcidMetabolism					True
+R04887	Cow-only	Biochemical	ArachidonicAcidMetabolism					True
+R04905	Cow-only	Biochemical	LysineDegradation		Lysine metabolism			True
+R05179	Cow-only	Biochemical	C50x2DBranchedDibasicAcidMetabolism					True
+R06578	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+R06590	Cow-only	Biochemical	Glycolysis0x2Fgluconeogenesis;CitrateCycle0x28TCACycle0x29;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism | TCA cycle			True
+R08147	Cow-only	Biochemical	IsoquinolineAlkaloidBiosynthesis					True
+R08236	Cow-only	Biochemical	Aminoacyl0x2DtRNABiosynthesis					True
+R08238	Cow-only	Biochemical	Aminoacyl0x2DtRNABiosynthesis					True
+R08239	Cow-only	Biochemical	Aminoacyl0x2DtRNABiosynthesis					True
+R08246	Cow-only	Biochemical	Aminoacyl0x2DtRNABiosynthesis					True
+R09077	Cow-only	Biochemical	PhosphonateAndPhosphinateMetabolism					True
+R09370	Cow-only	Biochemical	OneCarbonPoolByFolate					True
+R09532	Cow-only	Biochemical	EtherLipidMetabolism					True
+R10056	Cow-only	Biochemical	FattyAcidElongation		Fatty-acid metabolism			True
+R10455	Cow-only	Biochemical	PrimaryBileAcidBiosynthesis					True
+R10586	Cow-only	Biochemical	PrimaryBileAcidBiosynthesis					True
+R10587	Cow-only	Biochemical	PrimaryBileAcidBiosynthesis					True
+R10619	Cow-only	Biochemical	PrimaryBileAcidBiosynthesis					True
+R10649	Cow-only	Biochemical	SteroidHormoneBiosynthesis					True
+R10652	Cow-only	Biochemical	SteroidHormoneBiosynthesis					True
+R10806	Cow-only	Biochemical						True
+R10812	Cow-only	Biochemical						True
+R10992	Cow-only	Biochemical	TryptophanMetabolism		Tryptophan metabolism			True
+R11165	Cow-only	Biochemical						True
+R11216	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11217	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11218	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11219	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11220	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11221	Cow-only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism			True
+R11593	Cow-only	Biochemical	VitaminB6Metabolism					True
+R11934	Cow-only	Biochemical	AminobenzoateDegradation					True
+R11935	Cow-only	Biochemical						True
+R11936	Cow-only	Biochemical						True
+R12011	Cow-only	Biochemical	SteroidBiosynthesis					True
+RE0066C	Cow-only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism			True
+RE3511C	Cow-only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism			True
+SARCOX	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+SERD_L	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+SPTc	Cow-only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine			True
+SRTNACT	Cow-only	Biochemical	Transport0x2CPeroxisomal					True
+SSALxm	Cow-only	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism;TyrosineMetabolism;ButanoateMetabolism;NicotinateAndNicotinamideMetabolism		Alanine / aspartate metabolism | Glutamate metabolism | Tyrosine metabolism			True
+SUCLm	Cow-only	Biochemical	CitrateCycle0x28TCACycle0x29;PropanoateMetabolism;CarbonFixationPathwaysInProkaryotes		TCA cycle			True
+SULO	Cow-only	Biochemical	SulfurMetabolism					True
+TAh	Cow-only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway			True
+TKT2h	Cow-only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway			True
+r2425	Cow-only	Transport / translocation	Transport, mitochondrial					True
+2AMACHYD	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+2AMADPTm	Shared	Transport / translocation	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+2OXOADPTm	Shared	Transport / translocation	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+34DHPHAMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+3AIBTm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+3HKYNAKGAT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+3MOBt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+3MOPt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+3SALAASPm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+3SALATAi	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+3SALATAim	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+4ABUTtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+4MOPt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+AATAi	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+ABTArm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+ACGSm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ACITL	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	False	True	True
+ACOAHi	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	True	True	True
+ACODA	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ACONT	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ACONTm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ACS	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ACSRTNMT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+ACSm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ACYP	Shared	Biochemical	Transport0x2CExtracellular	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ACt2m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+ACt2r	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+ADK1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+ADK1m	Shared	Biochemical	PurineMetabolism	Nucleotide interconversion	Purine metabolism	False	True	True
+ADK3	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+ADK3m	Shared	Biochemical	VitaminDMetabolism	Nucleotide interconversion		False	True	True
+ADMDC	Shared	Biochemical	Transport0x2CExtracellular	Arginine and proline metabolism	Arginine / proline metabolism	True	True	True
+ADNK1	Shared	Biochemical	PurineMetabolism	Nucleotide interconversion	Purine metabolism	True	True	True
+AGTim	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+AGTix	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+AHC	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+AKGDm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+AKGMALtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+AKGt4_3	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+AKGtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+ALAGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAPAT4te	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALASERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALASm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+ALATA_L	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+ALATHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALAyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ALCD2if	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ALCD2yf	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ALDD2x	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ALDD2xm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ALDD2y	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+AMETt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+APAT2rm	Shared	Biochemical	Beta-Alanine metabolism	Beta-Alanine metabolism		True	True	True
+ARABR	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+ARGN	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ARGNm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ARGt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ARGtD	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ARGtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+ASNS1	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+ASPGLUm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+ASPTA	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+ASPTAm	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+ATPM	Shared	Biochemical	ATPMaintenance	Exchange/demand reaction		False	False	True
+ATPS4mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	False	True	True
+ATPtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+BHMT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+CAT2p	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+CATm	Shared	Biochemical	ROS detoxification	ROS detoxification	Glutathione / ROS metabolism	True	True	True
+CATp	Shared	Biochemical	Miscellaneous	Miscellaneous		True	True	True
+CBPS	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		False	True	True
+CBPSam	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	False	True	True
+CHLtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+CHOLD2m	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	False	True	True
+CITRtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+CITtam	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+CITtbm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+CK	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	False	True	True
+CKc	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	False	True	True
+CO2ter	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+CO2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+CO2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+COAtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+CREATtmdiffir	Shared	Transport / translocation	Exchanges	Urea cycle	Urea cycle	True	False	True
+CSm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+CTPS1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+CTPS2	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		False	True	True
+CYOOm2i	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	True	True	True
+CYOR_u10mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	True	False	True
+CYSO	Shared	Biochemical	VitaminDMetabolism	Taurine and hypotaurine metabolism		True	True	True
+CYSTA	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+D3AIBTm	Shared	Biochemical	Pyrimidine catabolism	Pyrimidine catabolism		True	True	True
+DMGDHm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	False	True	True
+DMGtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+DOPAMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+DPGM	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+DPGase	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+DRPA	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+EHGLAT2m	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	True	True	True
+EHGLATm	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	True	True	True
+ENO	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ETOHMO	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+ETOHtx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+EX_CE1935_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_CE1936_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_CE1939_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_CE1940_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_CE1943_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_ac_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_akg_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_ala_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_arg_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_gln_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_gly_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_h2o2_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_h2o_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_h_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_lac_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_met_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_na1_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_nh4_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_o2_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_o2s_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_orn_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_ptrc_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_pyr_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_ser_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_spmd_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_sprm_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+EX_thr_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		True	False	True
+FADH2ETC	Shared	Biochemical	ETC_Rxns	ETC_Rxns	Electron transport chain	False	True	True
+FALDtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+FBA	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+FBP	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+FUM	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	False	True
+FUMSO3tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+FUMSO4tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+FUMTSULtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+FUMm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	False	True
+FUMtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+G3PD1	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	True	True	True
+G3PD2m	Shared	Transport / translocation	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+G5SDym	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+G6PDA	Shared	Biochemical	Aminosugar metabolism	Aminosugar metabolism		True	True	True
+G6PDH1rer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+G6PDH2c	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+G6PDH2r	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+G6PDH2rer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+G6Pter	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		True	True	True
+GACMTRc	Shared	Biochemical	TyrosineMetabolism	Urea cycle	Tyrosine metabolism | Urea cycle	True	True	True
+GAPD	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+GCC2am	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GCC2bim	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GCC2cm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GCCam	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GCCbim	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GCCcm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GF6PTA	Shared	Biochemical	Aminosugar metabolism	Aminosugar metabolism		True	True	True
+GHMT2r	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GHMT2rm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GK1	Shared	Biochemical	Transport0x2CMitochondrial	Nucleotide interconversion		False	True	True
+GLNALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLNS	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	False	True	True
+GLNSERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLNTHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLNt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLNtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLNtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+GLNyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLU5Km	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	False	True	True
+GLUDC	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+GLUDxm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+GLUDym	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+GLUNm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+GLUPRT	Shared	Biochemical	Purine synthesis	Purine synthesis	Purine metabolism	True	True	True
+GLUt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+GLYAMDTRc	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+GLYATm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GLYSNAT5tc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLYVESSEC	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		False	True	True
+GLYt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLYt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+GLYtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+GLYtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+GMPS2	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		True	True	True
+GND	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+GNDc	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+GNDer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+GNMT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+GTHRDt	Shared	Transport / translocation	Exchanges	Glutathione metabolism	Glutathione / ROS metabolism	False	False	True
+H2CO3D	Shared	Biochemical	Miscellaneous	Miscellaneous		True	True	True
+H2CO3Dm	Shared	Biochemical	Miscellaneous	Miscellaneous		True	True	True
+H2O2syn	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	False	True
+H2O2t	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+H2O2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+H2O2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+H2Ot	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+H2Oter	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+H2Otm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+H2Otp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+HEX1	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+HISDC	Shared	Biochemical	Histidine metabolism	Histidine metabolism		True	True	True
+HMR_0478	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	True	True	True
+HMR_0482	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	False	True	True
+HMR_3831	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+HMR_3864	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+HMR_3915	Shared	Biochemical	ArginineAndProlineMetabolism	Methionine and cysteine metabolism	Arginine / proline metabolism | Methionine / cysteine	True	True	True
+HMR_3966	Shared	Biochemical	Transport0x2CExtracellular	Nucleotide metabolism		True	True	True
+HMR_4261	Shared	Biochemical	NAD metabolism	NAD metabolism		True	True	True
+HMR_4270	Shared	Biochemical	NAD metabolism	NAD metabolism		True	True	True
+HMR_4592	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+HMR_4696	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+HMR_4700	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+HMR_4701	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+HMR_4777	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	True	True	True
+HMR_6511	Shared	Biochemical	Vitamin B2 metabolism	Vitamin B2 metabolism		False	True	True
+HMR_6515	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+HMR_6755	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		True	True	True
+HMR_6770	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		True	True	True
+HMR_6975	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+HMR_6976	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+HMR_6977	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+HMR_7748	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+HMR_7749	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+HMR_8585	Shared	Biochemical	Starch and sucrose metabolism	Starch and sucrose metabolism		True	True	True
+HMR_9605	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+HMR_9802	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+HPYRtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+Htmi	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+Htr	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+Htx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+ICDHxm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ICDHy	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ICDHyp	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ICDHyrm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ILETA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+ILETAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+ILEt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+KYN3OX	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+KYNAKGAT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+LACLt	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+LCYSTAT	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+LDH_L	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+LEUTA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+LEUTAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+LEUt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+LYStm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+L_LACt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+L_LACt4r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+MALOAtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+MALSO3tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+MALSO4tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+MALTSULtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+MALtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+MDH	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+MDHm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+ME1m	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	True	True	True
+ME2	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	True	True	True
+ME2m	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	True	True	True
+METAT	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	False	True	True
+METS	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+METt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+METtec	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+METyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+MLTHFtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+MMSAD3m	Shared	Biochemical	Propanoate metabolism	Propanoate metabolism		True	True	True
+MTHFR3	Shared	Biochemical	Folate metabolism	Folate metabolism		True	True	True
+NADH2_u10mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	True	True	True
+NADHtpu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+NADHtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+NADK	Shared	Biochemical	NAD metabolism	NAD metabolism		False	True	True
+NADPHtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+NADPHtxu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+NADPtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+NADPtxu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+NADS2	Shared	Biochemical	NAD metabolism	NAD metabolism		True	True	True
+NADtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+NADtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		True	False	True
+NADtx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+NAt	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+NAt3_1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+NAt5	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+NDPK1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NDPK1m	Shared	Biochemical	Transport0x2CEndoplasmicReticular	Nucleotide interconversion		False	True	True
+NDPK2	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NDPK3	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NDPK4	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NDPK5	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NDPK8	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		True	True	True
+NDPK9	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+NH4t3r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+NH4tb	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+NNMT	Shared	Biochemical	NAD metabolism	NAD metabolism		True	True	True
+NORANMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+NTD7	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		False	True	True
+O2t	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+O2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+O2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+OCBTm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ORNALArBATtc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+ORNDC	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+ORNTArm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	False	True
+ORNt3m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+ORNt4m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+ORNtiDF	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+P5CDm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+P5CRm	Shared	Biochemical	GlutamateMetabolism	Arginine and proline metabolism	Arginine / proline metabolism | Glutamate metabolism	True	True	True
+P5CRxm	Shared	Biochemical	PentosePhosphatePathway	Arginine and proline metabolism	Arginine / proline metabolism | Pentose phosphate pathway	True	True	True
+PCREATtmdiffir	Shared	Transport / translocation	Exchanges	Urea cycle	Urea cycle	True	False	True
+PCm	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	False	True	True
+PDHm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PEPCK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PEPCKm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PFK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+PGCD	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+PGI	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PGK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	False	True
+PGL	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+PGLc	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+PGLer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+PGM	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PGMT	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+PHETA1	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		True	True	True
+PHETA1m	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		True	True	True
+PHPYRtm	Shared	Transport / translocation	PyruvateMetabolism	Transport, mitochondrial	Pyruvate metabolism	True	True	True
+PIter	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		True	True	True
+PPA	Shared	Biochemical	ETC_Rxns	ETC_Rxns	Electron transport chain	True	True	True
+PPAm	Shared	Biochemical	FattyAcidOxidation	ETC_Rxns	Electron transport chain | Fatty-acid metabolism	True	True	True
+PPItm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+PPM	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+PRFGS	Shared	Biochemical	Purine synthesis	Purine synthesis	Purine metabolism	False	True	True
+PROD2m	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	False	True	True
+PRPPS	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+PSERT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+PSP_L	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+PSSA1_hs	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	True	True	True
+PTRCARGte	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+PYK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+PYRSMCT1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+PYRt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+PYRt2p	Shared	Transport / translocation	D-alanine metabolism	D-alanine metabolism		True	True	True
+PYRt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+RE0688E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RE0689E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RE0690E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RE0827E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RE0828E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RE1233C	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+RE1630C	Shared	Biochemical	SteroidHormoneBiosynthesis	Androgen and estrogen synthesis and metabolism		False	False	True
+RE2349C	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	True	True	True
+RE2386C	Shared	Biochemical	SteroidHormoneBiosynthesis	Androgen and estrogen synthesis and metabolism		False	False	True
+RE2954C	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		True	True	True
+RE3367E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+RPE	Shared	Biochemical	BileAcidSynthesis	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+RPEc	Shared	Biochemical	TriacylglycerolSynthesis	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+RPI	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+SALMCOM	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+SALMCOM2	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+SAMHISTA	Shared	Biochemical	FattyAcidOxidation	Histidine metabolism	Fatty-acid metabolism	False	True	True
+SARCOXp	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+SARCStm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+SARCStp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+SARDHm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	False	True	True
+SERALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERHL	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+SERTHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SERtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+SPMS	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+SPODMe	Shared	Biochemical	ROS detoxification	ROS detoxification	Glutathione / ROS metabolism	True	True	True
+SPRMS	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+SPRMTDe	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+SPRMt2r	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+SPTix	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+SUCCt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+SUCD1m	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	False	True	True
+SUCOAS1m	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+SUCOASm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	False	True	True
+SULFOX	Shared	Transport / translocation	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+TALA	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+THD1m	Shared	Transport / translocation	NAD metabolism	NAD metabolism		True	True	True
+THFtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+THRALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+THRD_L	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+THRGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+THRGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+THRGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+THRS	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+THRSERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+THRt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+TKT1	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+TKT2	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+TPI	Shared	Biochemical	Transport0x2CExtracellular	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	False	True
+TYRTA	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+TYRTAm	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+UREAtm	Shared	Transport / translocation	PhosphatidylinositolPhosphateMetabolism	Urea cycle	Urea cycle	True	True	True
+VALTA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+VALTAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	True	True	True
+VALt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+VANILPYRc	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	True	True	True
+r0028	Shared	Biochemical	Purine catabolism	Purine catabolism	Purine metabolism	False	True	True
+r0034	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	False	True	True
+r0060	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+r0062	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	True	True	True
+r0074	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+r0081	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+r0085	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+r0086	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	True	True	True
+r0119	Shared	Biochemical	Transport0x2CExtracellular	Purine catabolism	Purine metabolism	True	True	True
+r0122	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0127	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	True	True	True
+r0142	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	True	True	True
+r0153	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0160	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+r0165	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0173	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0178	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	True	True	True
+r0179	Shared	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism;TyrosineMetabolism;ButanoateMetabolism;NicotinateAndNicotinamideMetabolism	Glutamate metabolism	Alanine / aspartate metabolism | Glutamate metabolism | Tyrosine metabolism	False	False	True
+r0191	Shared	Biochemical	Fructose and mannose metabolism	Fructose and mannose metabolism		True	True	True
+r0202	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0205	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	True	True	True
+r0249	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	True	True
+r0280	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+r0295	Shared	Biochemical	Transport, extracellular	Transport, extracellular		True	True	True
+r0301	Shared	Biochemical	Bile acid synthesis	Bile acid synthesis		True	True	True
+r0354	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0355	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	False	True	True
+r0413	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	True	True	True
+r0450	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	True	True	True
+r0483	Shared	Biochemical	Pyrimidine catabolism	Pyrimidine catabolism		True	True	True
+r0509	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	True	True	True
+r0552	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+r0553	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	True	True	True
+r0570	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	True	False	True
+r0792	Shared	Biochemical	Folate metabolism	Folate metabolism		True	True	True
+r0801	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0819	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0821	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0822	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0829	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0830	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0879	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r0881	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+r0885	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r0944	Shared	Transport / translocation	Exchanges	Transport, extracellular		True	False	True
+r1078	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+r1148	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		True	False	True
+r1427	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r1434	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+r1435	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+r1455	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+r1456	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		True	False	True
+r1544	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1546	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1559	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1560	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1569	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1573	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1585	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1594	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1605	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1667	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1672	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1673	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1674	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1675	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1684	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1687	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1690	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1702	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1705	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1717	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1720	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1732	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1733	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1734	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1735	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1744	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1867	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1871	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1913	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1914	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1918	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1919	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1923	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1924	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1928	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1929	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1933	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1934	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1978	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r1979	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2008	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2009	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2010	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2011	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2012	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2021	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2024	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2026	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2027	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2028	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2037	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2093	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2094	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2097	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2101	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2105	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2112	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2395	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2396	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2397	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2398	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2399	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2400	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2401	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2402	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2403	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2404	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2405	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2406	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2407	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2408	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2409	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2410	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2411	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2412	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2413	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2416	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2419	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		True	True	True
+r2471	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2473	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		True	True	True
+r2516	Shared	Transport / translocation	Transport, peroxisomal	Transport, peroxisomal		True	True	True
+r2520	Shared	Transport / translocation	PyruvateMetabolism	Transport, mitochondrial	Pyruvate metabolism	True	True	True
+r2525	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2526	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+r2534	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		True	True	True
+13DAMPPOX	Human-only	Biochemical		Beta-Alanine metabolism				True
+2AMACSULT	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			True
+2DR1PP	Human-only	Biochemical		Pyrimidine catabolism				False
+3HLYTCL	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			True
+3MEACMPhc	Human-only	Biochemical		Drug metabolism				False
+3MHISc	Human-only	Biochemical		Histidine metabolism				False
+3SALAOX	Human-only	Biochemical		Taurine and hypotaurine metabolism				False
+3SPYRSP	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			False
+3SPYRSPm	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			False
+4OHBUTm	Human-only	Biochemical		Glutamate metabolism	Glutamate metabolism			False
+AACTOOR	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			True
+AACTtm	Human-only	Transport / translocation		Transport, mitochondrial				True
+ABTD	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+ABTD1	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+ABUTD	Human-only	Biochemical		Beta-Alanine metabolism				True
+ACALDtm	Human-only	Transport / translocation		Transport, mitochondrial				False
+ACALDtx	Human-only	Transport / translocation		Transport, peroxisomal				False
+ACHOMm	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+ACOAD10m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+ACOAD8m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+ADNK3	Human-only	Biochemical		Purine synthesis	Purine metabolism			False
+ADNK4	Human-only	Biochemical		Purine synthesis	Purine metabolism			False
+AHCYStd	Human-only	Transport / translocation		Transport, mitochondrial				False
+ALAASNNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+AM1A4NCShc	Human-only	Biochemical		Drug metabolism				False
+AM1C4N9CShc	Human-only	Biochemical		Drug metabolism				False
+AM4N9CShc	Human-only	Biochemical		Drug metabolism				False
+AM4NCShr	Human-only	Biochemical		Drug metabolism				False
+AMETtd	Human-only	Transport / translocation		Transport, mitochondrial				False
+AOBUTDsm	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+ARGN1ASPMDte	Human-only	Transport / translocation		Transport, extracellular				True
+ASNALANaEx	Human-only	Transport / translocation		Transport, extracellular				True
+ASNGLNNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+ASNSERNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+ASNTHRNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+ASNt4	Human-only	Transport / translocation		Transport, extracellular				True
+ASNtN1	Human-only	Transport / translocation		Transport, extracellular				True
+BANDMT	Human-only	Biochemical		Miscellaneous				False
+BETALDHxm	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			True
+BPNT	Human-only	Biochemical		Nucleotide interconversion				True
+CATr	Human-only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			False
+CBPPer	Human-only	Biochemical		Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis			True
+CHLP	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			True
+CHOLK	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			True
+CITL	Human-only	Biochemical		Citric acid cycle	TCA cycle			False
+CRTNsyn	Human-only	Biochemical		Urea cycle	Urea cycle			False
+CRVSM1SPhc	Human-only	Biochemical		Drug metabolism				False
+CYOOm3i	Human-only	Transport / translocation		ETC_Rxns	Electron transport chain			True
+DDPGAm	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			True
+DELACCRVSM23hc	Human-only	Biochemical		Drug metabolism				False
+DGULND	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+DHAPtc	Human-only	Transport / translocation		Transport, mitochondrial				True
+DM_4abut_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_4hrpo	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_Lkynr_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_adrnl_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_akg_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_bandmt_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_dopa_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_hista_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_kynate_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_na1_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_ncam	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_nrpphr_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_pchol_hs_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_pcreat_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_pe_hs_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DM_sprm_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+DRBK	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+EX_N1aspmd_e	Human-only	Exchange / demand		Exchange/demand reaction				True
+EX_asn_L_e	Human-only	Exchange / demand		Exchange/demand reaction				True
+EX_hom_L_e	Human-only	Exchange / demand		Exchange/demand reaction				True
+EX_phe_L_e	Human-only	Exchange / demand		Exchange/demand reaction				True
+FldAct	Human-only	Biochemical		Miscellaneous				False
+G5SADrm	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			False
+G5SADs	Human-only	Biochemical		Urea cycle	Urea cycle			False
+G6PPer	Human-only	Biochemical		Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis			True
+GLCURter	Human-only	Transport / translocation		Transport, endoplasmic reticular				True
+GLCter	Human-only	Transport / translocation		Transport, endoplasmic reticular				True
+GLNASNNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+GLU5SAtmc	Human-only	Transport / translocation		Transport, mitochondrial				True
+GLXO1	Human-only	Biochemical		Glyoxylate and dicarboxylate metabolism	Glyoxylate / dicarboxylate			True
+GLXtm	Human-only	Transport / translocation		Transport, mitochondrial				True
+GLXtp	Human-only	Transport / translocation		Transport, peroxisomal				True
+GLYACm	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+GLYBtm	Human-only	Transport / translocation		Transport, mitochondrial				True
+GLYC3PFADm	Human-only	Biochemical		ETC_Rxns	Electron transport chain			False
+GLYC3Ptm	Human-only	Transport / translocation		Transport, mitochondrial				False
+GLYCLTDy	Human-only	Biochemical		Glyoxylate and dicarboxylate metabolism	Glyoxylate / dicarboxylate			True
+GLYOp	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			True
+GLYPHEHYc	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+GTHO	Human-only	Biochemical		Glutamate metabolism	Glutamate metabolism			False
+GTHOm	Human-only	Biochemical		Glutamate metabolism	Glutamate metabolism			True
+GTHP	Human-only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			True
+GTHPm	Human-only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			True
+GULN3D	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+GULNDer	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+GULNter	Human-only	Transport / translocation		Transport, endoplasmic reticular				False
+GUR1PP	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+H2O2itr	Human-only	Transport / translocation		Drug metabolism				False
+H2O2tn	Human-only	Transport / translocation		Transport, nuclear				True
+HEXGLYc	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+HMR_0653	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+HMR_0654	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+HMR_0657	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+HMR_1095	Human-only	Transport / translocation		Transport, nuclear				False
+HMR_3832	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			False
+HMR_3867	Human-only	Transport / translocation		Transport, peroxisomal				False
+HMR_3953	Human-only	Transport / translocation		Transport, endoplasmic reticular				False
+HMR_4078	Human-only	Biochemical		Beta-Alanine metabolism				False
+HMR_4284	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+HMR_4790	Human-only	Transport / translocation		Transport, peroxisomal				False
+HMR_4957	Human-only	Transport / translocation		Transport, mitochondrial				False
+HMR_4964	Human-only	Transport / translocation		Transport, mitochondrial				False
+HMR_5101	Human-only	Transport / translocation		Transport, mitochondrial				False
+HMR_5390	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			True
+HMR_6729	Human-only	Biochemical		Phenylalanine metabolism				True
+HMR_6986	Human-only	Transport / translocation		Transport, peroxisomal				False
+HMR_7703	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			True
+HMR_9680	Human-only	Transport / translocation		Transport, peroxisomal				False
+HMR_9718	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+HOMt4	Human-only	Transport / translocation		Transport, extracellular				True
+KYNATESYN	Human-only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			False
+L_LACDcm	Human-only	Transport / translocation		Pyruvate metabolism	Pyruvate metabolism			False
+MAL_Ltx	Human-only	Transport / translocation		Transport, peroxisomal				True
+MDHx	Human-only	Biochemical		Citric acid cycle	TCA cycle			False
+METTRANSc	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			False
+MGSA	Human-only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			False
+MGSA2	Human-only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			False
+MMSAD1m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+NH4tp	Human-only	Transport / translocation		Transport, peroxisomal				True
+NH4tr	Human-only	Transport / translocation		Transport, endoplasmic reticular				True
+O2St	Human-only	Transport / translocation		Transport, extracellular				True
+O2Stm	Human-only	Transport / translocation		Transport, mitochondrial				True
+O2Stn	Human-only	Transport / translocation		Transport, nuclear				True
+O2Stx	Human-only	Transport / translocation		Transport, peroxisomal				True
+O2ter	Human-only	Transport / translocation		Transport, endoplasmic reticular				True
+O2tn	Human-only	Transport / translocation		Transport, nuclear				True
+OAADC	Human-only	Biochemical		Miscellaneous				False
+OBDHc	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+OIVD1m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+OIVD2m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+OIVD3m	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+P5CR	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			True
+PHEt4	Human-only	Transport / translocation		Transport, extracellular				True
+PHEtec	Human-only	Transport / translocation		Transport, extracellular				True
+PHEyLATthc	Human-only	Transport / translocation		Transport, extracellular				True
+PPIOGLYc	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+PRO1x	Human-only	Biochemical		Transport, extracellular				True
+PROD2	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			True
+PROFVShc	Human-only	Biochemical		Drug metabolism				False
+PROtm	Human-only	Transport / translocation		Transport, mitochondrial				True
+PSDm_hsc	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+PTCRTD	Human-only	Transport / translocation		Transport, extracellular				False
+PTRCOX1	Human-only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			True
+RBK	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+RBK_D	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+RE0124C	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+RE0383C	Human-only	Biochemical		Miscellaneous				True
+RE0453C	Human-only	Biochemical		Pyrimidine synthesis				False
+RE0691C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE1234C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE1235C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE1897C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE1898C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE1918C	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			False
+RE1923C	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			False
+RE1925C	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			False
+RE2034C	Human-only	Biochemical		Urea cycle	Urea cycle			True
+RE2111M	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+RE2122C	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			False
+RE2127C	Human-only	Biochemical		Miscellaneous				False
+RE2427M	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+RE2428M	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+RE2429M	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+RE2562C	Human-only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			False
+RE2644C	Human-only	Biochemical		Urea cycle	Urea cycle			False
+RE3347C	Human-only	Biochemical		Vitamin B2 metabolism				False
+S3MEACMPhc	Human-only	Biochemical		Drug metabolism				False
+SERASNNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+SPMDOX	Human-only	Biochemical		Beta-Alanine metabolism				False
+SPODM	Human-only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			True
+SPODMm	Human-only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			True
+SPODMn	Human-only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			True
+SPODMx	Human-only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			True
+SUBGLYc	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+THRACm	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+THRASNNaEx	Human-only	Transport / translocation		Transport, extracellular				True
+TIGGLYc	Human-only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			False
+TYRDOPO	Human-only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			True
+The	Human-only	Transport / translocation		Transport, extracellular				False
+UDPG1P	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+UDPGNP	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+UMPK	Human-only	Biochemical		Nucleotide interconversion				True
+UMPK2	Human-only	Biochemical		Nucleotide interconversion				True
+UMPK3	Human-only	Biochemical		Nucleotide interconversion				True
+UMPK4	Human-only	Biochemical		Nucleotide interconversion				True
+UMPK5	Human-only	Biochemical		Nucleotide interconversion				True
+UMPK7	Human-only	Biochemical		Nucleotide interconversion				True
+UNK3r	Human-only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			False
+XYLK	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+XYLTD_Dr	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+XYLUR	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			True
+r0021	Human-only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			False
+r0022	Human-only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			False
+r0055	Human-only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			False
+r0156	Human-only	Biochemical		Urea cycle	Urea cycle			False
+r0157	Human-only	Biochemical		Urea cycle	Urea cycle			False
+r0186	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			True
+r0202m	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+r0317	Human-only	Biochemical		Miscellaneous				True
+r0426	Human-only	Biochemical		Miscellaneous				True
+r0480	Human-only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			False
+r0603	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+r0647	Human-only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			False
+r0655	Human-only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			True
+r0784	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+r0788	Human-only	Biochemical		Sphingolipid metabolism				False
+r0789	Human-only	Biochemical		Sphingolipid metabolism				False
+r0796	Human-only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			False
+r0838	Human-only	Transport / translocation		Transport, mitochondrial				False
+r0840	Human-only	Transport / translocation		Transport, endoplasmic reticular				False
+r0841	Human-only	Transport / translocation		Transport, endoplasmic reticular				False
+r0853	Human-only	Transport / translocation		Purine catabolism	Purine metabolism			False
+r0911	Human-only	Transport / translocation		Transport, mitochondrial				False
+r0913	Human-only	Transport / translocation		Transport, mitochondrial				False
+r0915	Human-only	Transport / translocation		Transport, mitochondrial				False
+r0917	Human-only	Transport / translocation		Transport, mitochondrial				False
+r1109	Human-only	Biochemical		Miscellaneous				False
+r1147	Human-only	Transport / translocation		Transport, peroxisomal				False
+r1291	Human-only	Transport / translocation		Transport, mitochondrial				True
+r1428	Human-only	Transport / translocation		Transport, peroxisomal				False
+r1429	Human-only	Transport / translocation		Transport, peroxisomal				False
+r1440	Human-only	Transport / translocation		Transport, mitochondrial				True
+r1548	Human-only	Transport / translocation		Transport, extracellular				True
+r1553	Human-only	Transport / translocation		Transport, extracellular				True
+r1556	Human-only	Transport / translocation		Transport, extracellular				True
+r1562	Human-only	Transport / translocation		Transport, extracellular				True
+r1567	Human-only	Transport / translocation		Transport, extracellular				True
+r1570	Human-only	Transport / translocation		Transport, extracellular				True
+r1575	Human-only	Transport / translocation		Transport, extracellular				True
+r1580	Human-only	Transport / translocation		Transport, extracellular				True
+r1583	Human-only	Transport / translocation		Transport, extracellular				True
+r1587	Human-only	Transport / translocation		Transport, extracellular				True
+r1592	Human-only	Transport / translocation		Transport, extracellular				True
+r1595	Human-only	Transport / translocation		Transport, extracellular				True
+r1598	Human-only	Transport / translocation		Transport, extracellular				True
+r1603	Human-only	Transport / translocation		Transport, extracellular				True
+r1606	Human-only	Transport / translocation		Transport, extracellular				True
+r1622	Human-only	Transport / translocation		Transport, extracellular				True
+r1624	Human-only	Transport / translocation		Transport, extracellular				True
+r1625	Human-only	Transport / translocation		Transport, extracellular				True
+r1654	Human-only	Transport / translocation		Transport, extracellular				True
+r1655	Human-only	Transport / translocation		Transport, extracellular				True
+r1660	Human-only	Transport / translocation		Transport, extracellular				True
+r1677	Human-only	Transport / translocation		Transport, extracellular				True
+r1682	Human-only	Transport / translocation		Transport, extracellular				True
+r1685	Human-only	Transport / translocation		Transport, extracellular				True
+r1692	Human-only	Transport / translocation		Transport, extracellular				True
+r1700	Human-only	Transport / translocation		Transport, extracellular				True
+r1707	Human-only	Transport / translocation		Transport, extracellular				True
+r1715	Human-only	Transport / translocation		Transport, extracellular				True
+r1722	Human-only	Transport / translocation		Transport, extracellular				True
+r1730	Human-only	Transport / translocation		Transport, extracellular				True
+r1737	Human-only	Transport / translocation		Transport, extracellular				True
+r1742	Human-only	Transport / translocation		Transport, extracellular				True
+r1745	Human-only	Transport / translocation		Transport, extracellular				True
+r1762	Human-only	Transport / translocation		Transport, extracellular				True
+r1763	Human-only	Transport / translocation		Transport, extracellular				True
+r1764	Human-only	Transport / translocation		Transport, extracellular				True
+r1765	Human-only	Transport / translocation		Transport, extracellular				True
+r1766	Human-only	Transport / translocation		Transport, extracellular				True
+r1772	Human-only	Transport / translocation		Transport, extracellular				True
+r1774	Human-only	Transport / translocation		Transport, extracellular				True
+r1775	Human-only	Transport / translocation		Transport, extracellular				True
+r1837	Human-only	Transport / translocation		Transport, extracellular				True
+r1841	Human-only	Transport / translocation		Transport, extracellular				True
+r1843	Human-only	Transport / translocation		Transport, extracellular				True
+r1850	Human-only	Transport / translocation		Transport, extracellular				True
+r1873	Human-only	Transport / translocation		Transport, extracellular				True
+r1880	Human-only	Transport / translocation		Transport, extracellular				True
+r1882	Human-only	Transport / translocation		Transport, extracellular				True
+r1883	Human-only	Transport / translocation		Transport, extracellular				True
+r1884	Human-only	Transport / translocation		Transport, extracellular				True
+r1885	Human-only	Transport / translocation		Transport, extracellular				True
+r1886	Human-only	Transport / translocation		Transport, extracellular				True
+r1888	Human-only	Transport / translocation		Transport, extracellular				True
+r1893	Human-only	Transport / translocation		Transport, extracellular				True
+r1895	Human-only	Transport / translocation		Transport, extracellular				True
+r1943	Human-only	Transport / translocation		Transport, extracellular				True
+r1944	Human-only	Transport / translocation		Transport, extracellular				True
+r1968	Human-only	Transport / translocation		Transport, extracellular				True
+r1969	Human-only	Transport / translocation		Transport, extracellular				True
+r1983	Human-only	Transport / translocation		Transport, extracellular				True
+r1984	Human-only	Transport / translocation		Transport, extracellular				True
+r2014	Human-only	Transport / translocation		Transport, extracellular				True
+r2019	Human-only	Transport / translocation		Transport, extracellular				True
+r2022	Human-only	Transport / translocation		Transport, extracellular				True
+r2030	Human-only	Transport / translocation		Transport, extracellular				True
+r2035	Human-only	Transport / translocation		Transport, extracellular				True
+r2038	Human-only	Transport / translocation		Transport, extracellular				True
+r2371	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2372	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2373	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2374	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2375	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2376	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2377	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2378	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2379	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2380	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2381	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2382	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2384	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2385	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2386	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2387	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2388	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2389	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2390	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2391	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2392	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2393	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2394	Human-only	Transport / translocation		Transport, mitochondrial				False
+r2420	Human-only	Transport / translocation		Transport, mitochondrial				True
+r2472	Human-only	Transport / translocation		Transport, mitochondrial				True
+r2532	Human-only	Transport / translocation		Transport, extracellular				True
+r2535	Human-only	Transport / translocation		Transport, extracellular				True
+r2535m	Human-only	Transport / translocation		Transport, mitochondrial				True
+sink_ala_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_arg_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_asn_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_asp_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_band_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_chol_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_citr_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_coa_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_cys_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_fad_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_gln_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_glu_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_gly_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_his_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_ile_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_leu_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_lys_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_met_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_nad_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_nadp_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_phe_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_pro_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_ser_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_thf_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_thr_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_tyr_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False
+sink_val_L_c	Human-only	Exchange / demand		Exchange/demand reaction				False

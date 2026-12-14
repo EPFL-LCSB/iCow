@@ -1,0 +1,4 @@
+library	display_name	expected_behaviour	task_count	observed_count	observed_outcome	definition_source
+essential_mammalian	Essential mammalian tasks	feasible	56	56	reproduced	6_essentialTasksGF/EssentialTasks.mat
+metabolic_functionality	Metabolic functionality tasks (CellFie)	feasible	186	186	reproduced	6_essentialTasksGF/CelfieVerificationTasks.mat
+model_verification	Model-verification safeguards	blocked	19	19	blocked	6_essentialTasksGF/ModelVerificationTasks.mat

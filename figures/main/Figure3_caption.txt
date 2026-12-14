@@ -1,0 +1,7 @@
+Fig. 3 | Functional assessment, annotation quality and gene-reaction associations in iCow.
+
+A. All 56 essential mammalian tasks and all 186 CellFie tasks were feasible in iCow under their specified test conditions. Bar segments show how many tasks from each library fall within each of eight metabolic domains.
+
+B. Overall MEMOTE scores and scores for model consistency and four annotation categories in iCow, BtaSBML2986 and Recon3D. Scores for iCow and Recon3D came from their MEMOTE reports. Scores for BtaSBML2986 were reported by its authors (Lee et al., 2024, Fig. 4B). SBO ( Systems Biology Ontology). The latter therefore provides a contextual benchmark rather than a comparison under matched testing conditions.
+
+C. Reactions with gene-protein-reaction (GPR) associations in the two bovine models. Across the whole model (left), 8,080 of 10,919 reactions in iCow (74.0%) and 7,900 of 13,278 in BtaSBML2986 (59.5%) had a GPR association. The bars on the right show the percentage of biochemical and transport reactions with a GPR association. Each n gives the total number of reactions in that class for that model. Boundary reactions contribute only to the whole-model totals.

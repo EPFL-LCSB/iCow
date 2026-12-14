@@ -1,0 +1,61 @@
+output_prefix	display_name	display_group	number
+oocyte	Oocyte	Reproductive and developmental	1
+embryo	Embryo	Reproductive and developmental	2
+liver	Liver	Digestive, liver and kidney	3
+kidney	Kidney	Digestive, liver and kidney	4
+esc	ESC	Reproductive and developmental	5
+fetal_muscle_fetal_muscle	Fetal muscle	Muscle and heart	6
+parietal_lobe	Parietal lobe	Neural and pituitary	7
+frontal_cortex	Frontal cortex	Neural and pituitary	8
+hypothalamus	Hypothalamus	Neural and pituitary	9
+brain	Brain	Neural and pituitary	10
+pituitary	Pituitary	Neural and pituitary	11
+testis_testis	Testis	Reproductive and developmental	12
+ear	Ear	Other contexts	13
+colon	Colon	Digestive, liver and kidney	14
+small_intestine	Small intestine	Digestive, liver and kidney	15
+jejunum	Jejunum	Digestive, liver and kidney	16
+jejunal_epithelium	Jejunal epithelium	Digestive, liver and kidney	17
+duodenum	Duodenum	Digestive, liver and kidney	18
+ileocecal_valve	Ileocecal valve	Digestive, liver and kidney	19
+ileum	Ileum	Digestive, liver and kidney	20
+lung	Lung	Other contexts	21
+nasal_pharynx	Nasal pharynx	Other contexts	22
+pharyngeal_tonsil	Pharyngeal tonsil	Blood and immune	23
+palatine_tonsil	Palatine tonsil	Blood and immune	24
+mandibular_salivary_gland	Mandibular salivary gland	Digestive, liver and kidney	25
+parotid_salivary_gland	Parotid salivary gland	Digestive, liver and kidney	26
+cervix	Cervix	Reproductive and developmental	27
+uterus	Uterus	Reproductive and developmental	28
+uterine_cauruncle	Uterine caruncle	Reproductive and developmental	29
+uterine_endometrium	Uterine endometrium	Reproductive and developmental	30
+uterine_horn	Uterine horn	Reproductive and developmental	31
+isthmus	Isthmus	Reproductive and developmental	32
+oviduct	Oviduct	Reproductive and developmental	33
+isthmus_epthelial_cell	Isthmus epithelial cell	Reproductive and developmental	34
+ampulla	Ampulla	Reproductive and developmental	35
+rumen	Rumen	Digestive, liver and kidney	36
+ruminal_epithelium	Ruminal epithelium	Digestive, liver and kidney	37
+rumen_papillae	Rumen papillae	Digestive, liver and kidney	38
+trabecular_meshwork	Trabecular meshwork	Other contexts	39
+stem_cell	Stem cell	Reproductive and developmental	40
+skin_fibroblast	Skin fibroblast	Other contexts	41
+soft_palate	Soft palate	Other contexts	42
+skin	Skin	Other contexts	43
+oocytes_granulosa_cells	Oocyte granulosa cells	Reproductive and developmental	44
+ovary	Ovary	Reproductive and developmental	45
+corpus_luteum	Corpus luteum	Reproductive and developmental	46
+adrenal	Adrenal	Other contexts	47
+heart	Heart	Muscle and heart	48
+spleen	Spleen	Blood and immune	49
+lymph_node	Lymph node	Blood and immune	50
+pbmc	PBMC	Blood and immune	51
+blood	Blood	Blood and immune	52
+leukocyte	Leukocyte	Blood and immune	53
+peripheral_blood_leukocyte	Peripheral blood leukocyte	Blood and immune	54
+macrophage	Macrophage	Blood and immune	55
+mdbk_cell	MDBK cell	Other contexts	56
+conceptus	Conceptus	Reproductive and developmental	57
+extra_embryonic_tissue	Extra embryonic tissue	Reproductive and developmental	58
+chorion	Chorion	Reproductive and developmental	59
+muscle	Muscle	Muscle and heart	60

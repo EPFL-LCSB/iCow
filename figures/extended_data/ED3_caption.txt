@@ -1,0 +1,2 @@
+RNA-seq libraries used to build the bovine tissue atlas.
+A. Number of RNA-seq libraries at each inclusion stage. Global quality control required at least 10 million clean reads, a mapping rate of at least 70% and nonzero counts. Of 62 candidate contexts, 60 met the model acceptance criteria. Adipose and intramuscular fat remained pending task curation. B. Libraries used for each accepted context, ranked by count within six predefined display groups. Both columns use the same scale. The 4,665 library accessions are unique across the 60 contexts.

@@ -1,0 +1,9 @@
+Panel	Reaction ID	Reaction name	Version	State	Lower bound	Upper bound	Model membership
+A	FCLTc	Ferrochelatase, Cytosol	V16	Before			Absent
+A	FCLTc	Ferrochelatase, Cytosol	V17	After	0.0	100.0	Present
+A	CPPPGO	Coproporphyrinogen Oxidase (O2 Required)	V18	Before	0.0	0.0	Present
+A	CPPPGO	Coproporphyrinogen Oxidase (O2 Required)	V19	After	0.0	100.0	Present
+B	PFKh	Phosphofructokinase	V12	Before	-100.0	100.0	Present
+B	PFKh	Phosphofructokinase	V13	After	0.0	100.0	Present
+B	ACGALK	N-acetylgalactosamine kinase	V12	Before	-100.0	100.0	Present
+B	ACGALK	N-acetylgalactosamine kinase	V13	After	0.0	100.0	Present

@@ -1,0 +1,197 @@
+rank	subsystem	classification	total_reaction_annotations	cytoplasm_reaction_annotations	mitochondria_reaction_annotations	endoplasmic_reticulum_reaction_annotations	peroxisome_glyoxysome_reaction_annotations	lysosome_reaction_annotations	golgi_apparatus_reaction_annotations	nucleus_reaction_annotations	extracellular_reaction_annotations	multi_compartment_reaction_annotations
+1	Transport, extracellular	technical	1950	38	7	4	3	5	1	5	10	1877
+2	ExchangeReaction	technical	1558	0	0	0	0	0	0	0	1558	0
+3	Exchanges	technical	1256	0	1	0	1	0	0	0	5	1249
+4	Fatty acid oxidation	biological	817	206	322	23	220	0	1	0	4	41
+5	Transport, mitochondrial	technical	251	7	34	2	2	2	6	4	1	193
+6	Cholesterol metabolism	biological	220	41	3	112	7	4	0	0	53	0
+7	Fatty acid synthesis	biological	202	144	12	45	0	0	0	0	1	0
+8	Glycerophospholipid metabolism	biological	192	153	9	3	0	0	1	2	24	0
+9	Drug metabolism	biological	171	19	1	79	3	0	0	0	0	69
+10	Bile acid synthesis	biological	161	78	28	27	25	0	0	1	0	2
+11	Purine metabolism	biological	150	115	19	0	1	2	1	11	0	1
+12	Tyrosine metabolism	biological	132	113	5	2	2	0	1	7	2	0
+13	Sphingolipid metabolism	biological	130	50	1	7	1	16	45	5	5	0
+14	Miscellaneous	technical	111	33	33	16	3	1	0	0	25	0
+15	Steroid hormone biosynthesis	biological	108	103	0	4	0	1	0	0	0	0
+16	Fatty acid degradation	biological	105	70	16	0	19	0	0	0	0	0
+17	Arginine and proline metabolism	biological	102	79	17	1	2	1	0	0	1	1
+18	Inositol phosphate metabolism	biological	101	77	0	5	0	0	4	15	0	0
+19	Glycolysis/gluconeogenesis	biological	99	77	13	1	5	0	0	0	2	1
+20	Pyrimidine metabolism	biological	99	74	14	0	0	1	0	10	0	0
+21	Tryptophan metabolism	biological	99	82	8	1	3	0	0	1	3	1
+22	Pyruvate metabolism	biological	84	67	12	0	1	0	0	0	1	3
+23	Nucleotide interconversion	biological	83	53	2	1	4	0	3	3	12	5
+24	Steroid metabolism	biological	83	34	11	36	0	0	0	0	1	1
+25	Fatty acid elongation	biological	82	49	20	0	13	0	0	0	0	0
+26	Keratan sulfate degradation	biological	74	0	0	0	0	73	0	0	1	0
+27	Cysteine and methionine metabolism	biological	72	65	5	0	1	0	0	1	0	0
+28	Glycine, serine and threonine metabolism	biological	70	58	9	0	3	0	0	0	0	0
+29	Glyoxylate and dicarboxylate metabolism	biological	68	55	9	0	4	0	0	0	0	0
+30	Pentose phosphate pathway	biological	64	57	2	5	0	0	0	0	0	0
+31	Starch and sucrose metabolism	biological	63	40	0	0	0	2	0	0	20	1
+32	Aminoacyl-tRNA biosynthesis	biological	62	46	16	0	0	0	0	0	0	0
+33	One carbon pool by folate	biological	60	44	15	0	1	0	0	0	0	0
+34	Fatty acid biosynthesis	biological	57	54	2	0	1	0	0	0	0	0
+35	Valine, leucine and isoleucine degradation	biological	57	47	10	0	0	0	0	0	0	0
+36	Alanine, aspartate and glutamate metabolism	biological	56	42	9	0	2	0	0	2	1	0
+37	Carbon fixation pathways in prokaryotes	biological	55	43	8	0	4	0	0	0	0	0
+38	Amino sugar and nucleotide sugar metabolism	biological	52	52	0	0	0	0	0	0	0	0
+39	Fructose and mannose metabolism	biological	52	51	1	0	0	0	0	0	0	0
+40	Propanoate metabolism	biological	52	36	12	0	2	0	1	0	0	1
+41	Nicotinate and nicotinamide metabolism	biological	50	37	8	0	1	0	0	2	2	0
+42	Galactose metabolism	biological	48	45	0	0	0	0	1	0	2	0
+43	Glycosphingolipid metabolism	biological	48	42	0	1	0	5	0	0	0	0
+44	Arachidonic acid metabolism	biological	47	38	1	4	1	0	0	1	2	0
+45	Glutathione metabolism	biological	46	38	3	0	0	0	0	0	4	1
+46	Phenylalanine metabolism	biological	46	44	2	0	0	0	0	0	0	0
+47	Butanoate metabolism	biological	44	34	7	0	2	0	0	0	0	1
+48	Blood group synthesis	biological	42	2	0	3	0	0	33	4	0	0
+49	Transport, endoplasmic reticular	technical	42	8	1	9	0	0	2	0	1	21
+50	Arginine biosynthesis	biological	41	33	7	0	1	0	0	0	0	0
+51	Chondroitin synthesis	biological	41	0	0	1	0	0	40	0	0	0
+52	Folate biosynthesis	biological	38	35	1	0	0	0	0	2	0	0
+53	Lysine degradation	biological	37	36	1	0	0	0	0	0	0	0
+54	Porphyrin metabolism	biological	37	31	6	0	0	0	0	0	0	0
+55	Valine, leucine, and isoleucine metabolism	biological	37	6	27	0	1	0	0	1	0	2
+56	beta-Alanine metabolism	biological	36	32	3	0	1	0	0	0	0	0
+57	Transport, peroxisomal	technical	36	5	0	0	0	0	0	1	0	30
+58	Histidine metabolism	biological	35	34	1	0	0	0	0	0	0	0
+59	Pantothenate and CoA biosynthesis	biological	35	26	6	0	0	0	0	0	3	0
+60	Carbon fixation in photosynthetic organisms	biological	34	29	3	0	2	0	0	0	0	0
+61	Chondroitin sulfate degradation	biological	34	0	0	0	0	34	0	0	0	0
+62	Aminosugar metabolism	biological	33	23	0	4	0	1	0	4	1	0
+63	Eicosanoid metabolism	biological	33	15	2	13	0	0	0	0	2	1
+64	Citrate cycle (TCA cycle)	biological	32	27	3	0	2	0	0	0	0	0
+65	Glycine, serine, alanine, and threonine metabolism	biological	32	17	11	0	2	0	0	1	0	1
+66	Methionine and cysteine metabolism	biological	32	21	4	0	0	0	4	1	1	1
+67	Phosphatidylinositol phosphate metabolism	biological	31	4	1	24	0	0	0	1	0	1
+68	Folate metabolism	biological	30	17	13	0	0	0	0	0	0	0
+69	Methane metabolism	biological	29	23	4	0	2	0	0	0	0	0
+70	Keratan sulfate synthesis	biological	28	1	1	0	0	0	22	0	1	3
+71	Pentose and glucuronate interconversions	biological	28	27	0	1	0	0	0	0	0	0
+72	Steroid biosynthesis	biological	28	27	0	1	0	0	0	0	0	0
+73	Transport, lysosomal	technical	28	6	3	1	1	0	2	2	0	13
+74	Urea cycle	biological	28	9	12	0	0	0	0	1	6	0
+75	Glycerolipid metabolism	biological	27	27	0	0	0	0	0	0	0	0
+76	Purine catabolism	biological	25	13	1	0	5	2	0	0	3	1
+77	Vitamin B6 metabolism	biological	23	23	0	0	0	0	0	0	0	0
+78	Primary bile acid biosynthesis	biological	22	19	1	0	2	0	0	0	0	0
+79	Pyrimidine catabolism	biological	22	12	2	0	0	3	0	1	4	0
+80	Citric acid cycle	biological	21	6	12	0	1	0	0	1	1	0
+81	Lysine metabolism	biological	21	12	6	0	1	0	0	1	0	1
+82	Terpenoid backbone biosynthesis	biological	21	20	0	0	1	0	0	0	0	0
+83	Sulfur metabolism	biological	20	17	1	0	0	0	0	2	0	0
+84	Transport, golgi apparatus	technical	20	6	1	0	1	0	0	2	0	10
+85	Androgen and estrogen synthesis and metabolism	biological	19	15	0	3	0	1	0	0	0	0
+86	Ascorbate and aldarate metabolism	biological	19	17	0	2	0	0	0	0	0	0
+87	Glycosphingolipid biosynthesis - ganglio series	biological	19	19	0	0	0	0	0	0	0	0
+88	Heparan sulfate degradation	biological	18	0	0	0	0	18	0	0	0	0
+89	Phenylpropanoid biosynthesis	biological	18	17	1	0	0	0	0	0	0	0
+90	Taurine and hypotaurine metabolism	biological	18	16	1	0	0	0	0	0	0	1
+91	NAD metabolism	biological	17	13	0	0	0	0	0	1	2	1
+92	O-Antigen nucleotide sugar biosynthesis	biological	17	17	0	0	0	0	0	0	0	0
+93	Ubiquinone synthesis	biological	17	1	12	0	1	1	0	1	1	0
+94	Nitrogen metabolism	biological	16	12	2	0	0	0	0	1	1	0
+95	Valine, leucine and isoleucine biosynthesis	biological	16	12	4	0	0	0	0	0	0	0
+96	Biosynthesis of unsaturated fatty acids	biological	15	8	1	2	1	1	0	2	0	0
+97	Ubiquinone and other terpenoid-quinone biosynthesis	biological	15	12	2	0	1	0	0	0	0	0
+98	Vitamin A metabolism	biological	15	10	0	5	0	0	0	0	0	0
+99	Alanine and aspartate metabolism	biological	14	7	3	0	2	0	0	0	0	2
+100	Glutamate metabolism	biological	14	6	8	0	0	0	0	0	0	0
+101	O-glycan metabolism	biological	14	0	1	0	0	0	12	1	0	0
+102	Benzoate degradation	biological	13	12	1	0	0	0	0	0	0	0
+103	Biotin metabolism	biological	13	11	2	0	0	0	0	0	0	0
+104	Cytochrome metabolism	biological	13	11	0	1	0	0	0	0	1	0
+105	Isoquinoline alkaloid biosynthesis	biological	13	11	1	0	1	0	0	0	0	0
+106	N-glycan degradation	biological	13	2	1	0	0	9	0	0	1	0
+107	Purine synthesis	biological	13	12	0	0	1	0	0	0	0	0
+108	Riboflavin metabolism	biological	13	11	2	0	0	0	0	0	0	0
+109	Selenocompound metabolism	biological	13	12	1	0	0	0	0	0	0	0
+110	Heme synthesis	biological	11	8	2	0	0	0	0	0	1	0
+111	Phenylalanine, tyrosine and tryptophan biosynthesis	biological	11	9	1	0	1	0	0	0	0	0
+112	Pyrimidine synthesis	biological	11	9	0	0	0	0	0	1	0	1
+113	Vitamin D metabolism	biological	11	3	5	2	0	0	1	0	0	0
+114	Beta-Alanine metabolism	biological	10	8	1	0	0	0	0	0	0	1
+115	Cyanoamino acid metabolism	biological	10	8	0	0	1	0	0	0	1	0
+116	Ether lipid metabolism	biological	10	10	0	0	0	0	0	0	0	0
+117	Styrene degradation	biological	10	9	0	0	0	0	0	1	0	0
+118	Triacylglycerol synthesis	biological	10	9	0	0	0	0	0	0	1	0
+119	CoA synthesis	biological	9	5	4	0	0	0	0	0	0	0
+120	Glycosphingolipid biosynthesis - globo and isoglobo series	biological	9	8	0	0	0	0	1	0	0	0
+121	Mucin type O-glycan biosynthesis	biological	9	9	0	0	0	0	0	0	0	0
+122	Retinol metabolism	biological	9	9	0	0	0	0	0	0	0	0
+123	D-Amino acid metabolism	biological	8	8	0	0	0	0	0	0	0	0
+124	Drug metabolism - other enzymes	biological	8	8	0	0	0	0	0	0	0	0
+125	Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate	biological	8	8	0	0	0	0	0	0	0	0
+126	Aminobenzoate degradation	biological	7	7	0	0	0	0	0	0	0	0
+127	Atrazine degradation	biological	7	5	2	0	0	0	0	0	0	0
+128	Carbapenem biosynthesis	biological	7	4	1	0	2	0	0	0	0	0
+129	Glycosaminoglycan biosynthesis - heparan sulfate / heparin	biological	7	7	0	0	0	0	0	0	0	0
+130	Leukotriene metabolism	biological	7	3	2	0	0	0	0	0	2	0
+131	Oxidative phosphorylation	biological	7	1	1	0	0	0	0	0	0	5
+132	Tropane, piperidine and pyridine alkaloid biosynthesis	biological	7	7	0	0	0	0	0	0	0	0
+133	C5-Branched dibasic acid metabolism	biological	6	5	1	0	0	0	0	0	0	0
+134	Chloroalkane and chloroalkene degradation	biological	6	6	0	0	0	0	0	0	0	0
+135	Lysine biosynthesis	biological	6	6	0	0	0	0	0	0	0	0
+136	Sesquiterpenoid and triterpenoid biosynthesis	biological	6	6	0	0	0	0	0	0	0	0
+137	Streptomycin biosynthesis	biological	6	6	0	0	0	0	0	0	0	0
+138	Tetrahydrobiopterin metabolism	biological	6	6	0	0	0	0	0	0	0	0
+139	Thiamine metabolism	biological	6	5	1	0	0	0	0	0	0	0
+140	Transport, nuclear	technical	6	3	1	0	0	0	1	0	0	1
+141	Vitamin B2 metabolism	biological	6	4	0	0	0	0	0	1	1	0
+142	Drug metabolism - cytochrome P450	biological	5	5	0	0	0	0	0	0	0	0
+143	Flavonoid biosynthesis	biological	5	5	0	0	0	0	0	0	0	0
+144	Glucosinolate biosynthesis	biological	5	4	1	0	0	0	0	0	0	0
+145	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	biological	5	5	0	0	0	0	0	0	0	0
+146	Hyaluronan metabolism	biological	5	0	0	0	0	3	0	0	0	2
+147	N-glycan synthesis	biological	5	3	0	2	0	0	0	0	0	0
+148	Biosynthesis of various plant secondary metabolites	biological	4	3	1	0	0	0	0	0	0	0
+149	C5-branched dibasic acid metabolism	biological	4	0	4	0	0	0	0	0	0	0
+150	Linoleate metabolism	biological	4	4	0	0	0	0	0	0	0	0
+151	N-Glycan biosynthesis	biological	4	4	0	0	0	0	0	0	0	0
+152	N-glycan metabolism	biological	4	1	0	1	0	0	2	0	0	0
+153	Novobiocin biosynthesis	biological	4	2	1	0	1	0	0	0	0	0
+154	Other types of O-glycan biosynthesis	biological	4	4	0	0	0	0	0	0	0	0
+155	Phosphonate and phosphinate metabolism	biological	4	4	0	0	0	0	0	0	0	0
+156	Caprolactam degradation	biological	3	3	0	0	0	0	0	0	0	0
+157	Chlorocyclohexane and chlorobenzene degradation	biological	3	3	0	0	0	0	0	0	0	0
+158	Exchange/demand reaction	technical	3	0	0	1	0	0	1	0	1	0
+159	Heme degradation	biological	3	2	0	1	0	0	0	0	0	0
+160	Limonene and pinene degradation	biological	3	3	0	0	0	0	0	0	0	0
+161	Polyketide sugar unit biosynthesis	biological	3	3	0	0	0	0	0	0	0	0
+162	Aflatoxin biosynthesis	biological	2	2	0	0	0	0	0	0	0	0
+163	Betalain biosynthesis	biological	2	2	0	0	0	0	0	0	0	0
+164	Carotenoid biosynthesis	biological	2	2	0	0	0	0	0	0	0	0
+165	CoA catabolism	biological	2	1	0	0	0	1	0	0	0	0
+166	Insect hormone biosynthesis	biological	2	2	0	0	0	0	0	0	0	0
+167	Linoleic acid metabolism	biological	2	2	0	0	0	0	0	0	0	0
+168	Lipoic acid metabolism	biological	2	2	0	0	0	0	0	0	0	0
+169	Monobactam biosynthesis	biological	2	1	0	0	0	0	0	1	0	0
+170	Nucleotide salvage pathway	biological	2	2	0	0	0	0	0	0	0	0
+171	ROS detoxification	biological	2	0	1	0	0	0	0	0	1	0
+172	Squalene and cholesterol synthesis	biological	2	1	0	1	0	0	0	0	0	0
+173	Steroid degradation	biological	2	2	0	0	0	0	0	0	0	0
+174	Teichoic acid biosynthesis	biological	2	2	0	0	0	0	0	0	0	0
+175	Acarbose and validamycin biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+176	Alkaloid synthesis	biological	1	0	0	1	0	0	0	0	0	0
+177	ATP Maintenance	technical	1	1	0	0	0	0	0	0	0	0
+178	Biomass_Reaction	technical	1	0	0	0	0	0	0	0	0	1
+179	Biosynthesis of vancomycin group antibiotics	biological	1	1	0	0	0	0	0	0	0	0
+180	D-alanine metabolism	biological	1	0	0	0	0	0	0	0	0	1
+181	Ethylbenzene degradation	biological	1	1	0	0	0	0	0	0	0	0
+182	Glycosphingolipid biosynthesis - lacto and neolacto series	biological	1	0	0	0	0	0	1	0	0	0
+183	Indole alkaloid biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+184	Lipoate metabolism	biological	1	1	0	0	0	0	0	0	0	0
+185	Mannose type O-glycan biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+186	Metabolism of xenobiotics by cytochrome P450	biological	1	1	0	0	0	0	0	0	0	0
+187	Monoterpenoid biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+188	Neomycin, kanamycin and gentamicin biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+189	Nucleotide sugar metabolism	biological	1	0	0	0	0	0	1	0	0	0
+190	Prodigiosin biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+191	R group synthesis	biological	1	0	0	0	0	0	0	0	0	1
+192	Stilbenoid, diarylheptanoid and gingerol biosynthesis	biological	1	1	0	0	0	0	0	0	0	0
+193	Vitamin B12 metabolism	biological	1	1	0	0	0	0	0	0	0	0
+194	Vitamin C metabolism	biological	1	1	0	0	0	0	0	0	0	0
+195	Vitamin E metabolism	biological	1	1	0	0	0	0	0	0	0	0
+196	Zeatin biosynthesis	biological	1	1	0	0	0	0	0	0	0	0

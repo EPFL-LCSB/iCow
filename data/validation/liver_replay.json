@@ -1,0 +1,29 @@
+{
+  "tissue": "liver",
+  "matches_release": true,
+  "differences": [],
+  "expected_accepted": true,
+  "freeze_status": "finalized",
+  "tasks_checked": 21,
+  "milps_checked": 2,
+  "counts": {
+    "reactions": 8296,
+    "metabolites": 6106,
+    "genes": 2479
+  },
+  "model_structure_differences": {},
+  "reload_check": {
+    "mat": {
+      "reactions": 8296,
+      "metabolites": 6106,
+      "genes": 2479
+    },
+    "sbml": {
+      "reactions": 8296,
+      "metabolites": 6106,
+      "genes": 2479
+    },
+    "dimensions_match": true
+  },
+  "reference_model_sha256": "e71f805c9bf5b94e02c415c7b857f2d69eb0431be3323e09b0f3591919222809"
+}

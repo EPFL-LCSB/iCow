@@ -1,0 +1,144 @@
+species_name	reaction_id	reaction_name	provenance	primary_subsystem	all_subsystems	gpr	gene_count	contains_old_human_placeholder	same_stoichiometry_different_id	equivalent_reaction_ids	interpretation_class
+Brown Swiss	34DHXMANDACOX_NADP	3, 4-Dihydroxymandelaldehyde:NADP+ Oxidoreductase	Strict homology seed	Tyrosine metabolism	Tyrosine metabolism	OLD_hsa_NP_001276988.1 or egapxtmp_009348	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO1g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO2g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO3g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO4g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO6g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO7g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO8g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ABO9g	Abo Blood Group (Transferase A, Alpha 1-3-N-Acetylgalactosaminyltransferase	Strict homology seed	Blood group synthesis	Blood group synthesis	egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CBPPer	Carbamoyl Phosphate Phosphotransferase, Endoplasmic Reticulum	Strict homology seed	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	OLD_hsa_NP_001257326.1 or OLD_hsa_NP_001075155.1 or egapxtmp_019065	3	1	0		Unmatched stoichiometry at V3
+Brown Swiss	CHTNASEe	Chitinase, Extracellular	Strict homology seed	Aminosugar metabolism	Aminosugar metabolism	egapxtmp_008006	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CITtam	Citrate Transport, Mitochondrial	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CITtbm	Citrate Transport, Mitochondrial	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CMPACNAtg	Transport of Cytidine-5'-Monophosphate-N-Acetyl-Beta-Neuraminate via CMP Antiport, Golgi Apparatus	Strict homology seed	Transport, golgi apparatus	Transport, golgi apparatus	egapxtmp_022783	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	COQ6m	Ubiquinone Biosynthesis Monooxgenase Coq6	Strict homology seed	Ubiquinone synthesis	Ubiquinone synthesis	egapxtmp_013170 or egapxtmp_013170	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CORE4GTg	Core 4 Beta6-Galnac-Transferase, Golgi Apparatus	Strict homology seed	O-glycan metabolism	O-glycan metabolism	egapxtmp_006813	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	DALAOXx	D-Alanine Oxidase, Peroxisomal	Strict homology seed	D-alanine metabolism	D-alanine metabolism	egapxtmp_013918	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	DHCR71r	7-Dehydrocholesterol Reductase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_009713	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	DHCR72r	7-Dehydrocholesterol Reductase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_009713	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC11	Beta Oxidation of Long Chain Fatty Acid	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_004811	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC170m	Beta Oxidation of Long Chain Fatty Acid (Odd Chain)	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_004811	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GBGT1	Globoside Alpha-1, 3-N-Acetylgalactosaminyltransferase 1	Strict homology seed	Sphingolipid metabolism	Sphingolipid metabolism	egapxtmp_013404	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GDPFUCtg	Transport of Guanosine-5'-Diphosphate-L-Fucose via CMP Antiport, Golgi Apparatus	Strict homology seed	Transport, golgi apparatus	Transport, golgi apparatus	egapxtmp_005423	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF5GLUe	Gamma-Glutamyl Hydrolase (10Fthf5Glu), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF5GLUl	Gamma-Glutamyl Hydrolase (10Fthf5Glu), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF6GLUe	Gamma-Glutamyl Hydrolase (10Fthf6Glu), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF6GLUl	Gamma-Glutamyl Hydrolase (10Fthf6Glu), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF7GLUe	Gamma-Glutamyl Hydrolase (10Fthf7Glu), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_10FTHF7GLUl	Gamma-Glutamyl Hydrolase (10Fthf7Glu), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_5DHFe	Gamma-Glutamyl Hydrolase (5Dhf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_5DHFl	Gamma-Glutamyl Hydrolase (5Dhf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_5THFe	Gamma-Glutamyl Hydrolase (5Thf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_5THFl	Gamma-Glutamyl Hydrolase (5Thf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_6DHFe	Gamma-Glutamyl Hydrolase (6Dhf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_6DHFl	Gamma-Glutamyl Hydrolase (6Dhf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_6THFe	Gamma-Glutamyl Hydrolase (6Thf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_6THFl	Gamma-Glutamyl Hydrolase (6Thf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_7DHFe	Gamma-Glutamyl Hydrolase (7Dhf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_7DHFl	Gamma-Glutamyl Hydrolase (7Dhf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_7THFe	Gamma-Glutamyl Hydrolase (7Thf), Extracellular	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GGH_7THFl	Gamma-Glutamyl Hydrolase (7Thf), Lysosomal	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GLDBRAN	Glycogen Debranching Enzyme	Strict homology seed	Starch and sucrose metabolism	Starch and sucrose metabolism	egapxtmp_008021 or egapxtmp_008021 or egapxtmp_008021 or egapxtmp_008021 or egapxtmp_008021 or egapxtmp_008021	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	GLXO2p	Glyoxylate Oxidase, Peroxisomal	Strict homology seed	Glyoxylate and dicarboxylate metabolism	Glyoxylate and dicarboxylate metabolism	egapxtmp_010288 or OLD_hsa_NP_001364401.1 or OLD_hsa_NP_001364401.1	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	GTHO	Glutathione Oxidoreductase	Strict homology seed	Glutamate metabolism	Glutamate metabolism	egapxtmp_003020	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	L_LACtcm	Transport of L-Lactate via Diffusion, Mitochondrial	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_005841	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	MGCHrm	Methylglutaconyl Coenzyme A Hydratase (Reversible), Mitochondrial	Strict homology seed	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	egapxtmp_010532	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	P45039A1r	Oxysterol 7-Alpha-Hydroxylase	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_006332	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	P4508B11r	Sterol 12-Alpha-Hydroxylase	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	P4508B13r	Sterol 12-Alpha-Hydroxylase (NADH)	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	PPAer	Inorganic Diphosphatase, Endoplasmic Reticulum	Strict homology seed	Miscellaneous	Miscellaneous	OLD_hsa_NP_001257326.1 or egapxtmp_019065 or OLD_hsa_NP_001075155.1	3	1	0		Unmatched stoichiometry at V3
+Brown Swiss	RAI3	13-Cis-Retinoic Acid Isomerase	Strict homology seed	Vitamin A metabolism	Vitamin A metabolism	egapxtmp_008222 or egapxtmp_008222	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	RBK_D	D-Ribulokinase	Strict homology seed	Pentose phosphate pathway	Pentose phosphate pathway	egapxtmp_002692	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	S2T4g	Uronyl 2-Sulfotransferase, Golgi	Strict homology seed	Chondroitin synthesis	Chondroitin synthesis	egapxtmp_004694	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	SRTNACT	Acetyl Coenzyme A:Aralkylamine N-Acetyltransferase	Strict homology seed	Tryptophan metabolism	Tryptophan metabolism	egapxtmp_024116	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ST6GALNAC31	Alpha-N-Acetylgalactosaminide Alpha-2, 6-Sialyltransferase 3	Strict homology seed	Sphingolipid metabolism	Sphingolipid metabolism	egapxtmp_004754 or egapxtmp_015463 or OLD_hsa_NP_001307203.1	3	1	0		Unmatched stoichiometry at V3
+Brown Swiss	UREAtm	Urea Transport via Diffusion	Strict homology seed	Urea cycle	Urea cycle	egapxtmp_005841	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0021	Glutathione:NAD+ Oxidoreductase	Strict homology seed	Glutathione metabolism	Glutathione metabolism	egapxtmp_003020	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0022	Glutathione:NAD+ Oxidoreductase	Strict homology seed	Glutathione metabolism	Glutathione metabolism	egapxtmp_003020	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0170	Farnesyl-Diphosphate:Farnesyl-Diphosphate Farnesyltransferase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_010924	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0391	Nicotinate D-Ribonucleotide:Pyrophosphate Phosphoribosyltransferase	Strict homology seed	NAD metabolism	NAD metabolism	egapxtmp_020557 or OLD_hsa_NP_001305179.2	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	r0575	Presqualene Diphosphate:Farnesyl-Diphosphate Farnesyltransferase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_010924	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0615	Trans-4-Hydroxy-L-Proline:NAD+ 5-Oxidoreductase	Strict homology seed	Arginine and proline metabolism	Arginine and proline metabolism	OLD_hsa_NP_001258610.1 or egapxtmp_014049	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	r0616	Trans-4-Hydroxy-L-Proline:NAD+ 5-Oxidoreductase	Strict homology seed	Arginine and proline metabolism	Arginine and proline metabolism	OLD_hsa_NP_001258610.1 or egapxtmp_014049	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	r0617	Trans-4-Hydroxy-L-Proline:NADP+ 5-Oxidoreductase	Strict homology seed	Arginine and proline metabolism	Arginine and proline metabolism	OLD_hsa_NP_001258610.1 or egapxtmp_014049	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	r0618	Trans-4-Hydroxy-L-Proline:NADP+ 5-Oxidoreductase	Strict homology seed	Arginine and proline metabolism	Arginine and proline metabolism	OLD_hsa_NP_001258610.1 or egapxtmp_014049	2	1	0		Unmatched stoichiometry at V3
+Brown Swiss	r0845	DrugMetabolite Transporter (Dmt) Tcdb:2.A.7.12.7	Strict homology seed	Transport, endoplasmic reticular	Transport, endoplasmic reticular	egapxtmp_008197	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0913	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0915	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0917	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r1147	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r1383	Gamma-Glutamyl Hydrolase	Strict homology seed	Folate metabolism	Folate metabolism	egapxtmp_013414	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r1391	Amylo-1, 6-Glucosidase, 4-Alpha-Glucanotransferase	Strict homology seed	Miscellaneous	Miscellaneous	egapxtmp_008021	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r1392	Amylo-1, 6-Glucosidase, 4-Alpha-Glucanotransferase	Strict homology seed	Miscellaneous	Miscellaneous	egapxtmp_008021	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2371	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2372	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2373	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2374	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2375	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2376	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2377	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2378	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2379	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2380	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2381	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2382	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2384	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2385	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2386	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2387	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2388	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2389	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2390	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2391	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2392	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2393	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2394	Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2517	ATP-Binding Cassette (ABC) Tcdb:3.A.1.203.1	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_008007	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2518	ATP-Binding Cassette (ABC) Tcdb:3.A.1.203.1	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_008007	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r2520	Mitochondrial Carrier (Mc) Tcdb:2.A.29.2.1	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_018381	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	RE2636R	RE2636R	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC102C103m	Fatty Acid Beta Oxidation (C10:2->C10:3), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_004811	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC102m	Isomerization (C10:2), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC122m	Isomerization (C12:2), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC123m	Isomerization (C12:3), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC163Gm	Isomerization (C16:3), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC164m	Isomerization (C16:4), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC184m	Isomerization of (C18:4), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC185m	Isomerization (C18:5), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC225m	Isomerization (C22:5), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC226m	Isomerization (C22:6), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXC61m	Isomerization (C6:1), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXTC101TC102m	Fatty Acid Beta Oxidation Trans (C10:1->C10:2), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_004811	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	FAOXTC122m	Isomerization Trans (C12:2), Mitochondrial	Strict homology seed	Fatty acid oxidation	Fatty acid oxidation	egapxtmp_020931	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	PRISTCOAtcx	Transport of Pristanoylcoa from Cytosol to Peroxisomes.	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_008007	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	SCP21cx	Transport of Phytanoylcoa from Cytosol to Peroxisomes.	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_008007	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	MEVK1c	Mevalonate Kinase (ATP) Cytosol	Strict homology seed	Squalene and cholesterol synthesis	Squalene and cholesterol synthesis	egapxtmp_013875	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	RETABCtc	Vitamin Transport by ABCa4	Strict homology seed	Transport, extracellular	Transport, extracellular	egapxtmp_000700 or egapxtmp_008090 or egapxtmp_010732	3	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ALAR	Alanine Racemase	Strict homology seed	Alanine and aspartate metabolism	Alanine and aspartate metabolism	egapxtmp_002986	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	DHPR	6, 7-Dihydropteridine Reductase	Strict homology seed	Tetrahydrobiopterin metabolism	Tetrahydrobiopterin metabolism	egapxtmp_010000	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	r0398	NADPH:6, 7-Dihydropteridine Oxidoreductase Ec:1.5.1.34	Strict homology seed	Tetrahydrobiopterin metabolism	Tetrahydrobiopterin metabolism	egapxtmp_010000	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	RBK	Ribokinase	Strict homology seed	Pentose phosphate pathway	Pentose phosphate pathway	egapxtmp_002692	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	CITL	Citrate Lyase	Strict homology seed	Citric acid cycle	Citric acid cycle	egapxtmp_009820 or egapxtmp_009820	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	T4HCINNMte	Transport of Trans-4-Coumarate, Extracellular	Strict homology seed	Transport, extracellular	Transport, extracellular	egapxtmp_009720	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	ACER31r	Alkaline Ceramidase 3 (Acer3)	Strict homology seed	Sphingolipid metabolism	Sphingolipid metabolism	egapxtmp_005538	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0019	HMR_0019	Strict homology seed	Transport, extracellular	Transport, extracellular	egapxtmp_006154	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0810	Globoside Alpha-N-Acetylgalactosaminyltransferase	Strict homology seed	Glycosphingolipid metabolism	Glycosphingolipid metabolism	egapxtmp_013404	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0823	HMR_0823	Strict homology seed	Glycosphingolipid metabolism	Glycosphingolipid metabolism	OLD_hsa_NP_001307203.1 or egapxtmp_015477 or egapxtmp_015463 or egapxtmp_004754	4	1	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0848	HMR_0848	Strict homology seed	Glycosphingolipid metabolism	Glycosphingolipid metabolism	egapxtmp_015463	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0867	HMR_0867	Strict homology seed	Glycosphingolipid metabolism	Glycosphingolipid metabolism	egapxtmp_013470 or egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_0868	Fucosylgalactoside 3-Alpha-Galactosyltransferase	Strict homology seed	Glycosphingolipid metabolism	Glycosphingolipid metabolism	egapxtmp_013470 or egapxtmp_013470	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1465	Farnesyl-Diphosphate:Farnesyl-Diphosphate Farnesyltransferase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_010924	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1565	Cholesterol:NADP+ Delta7-Oxidoreductase	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_009713	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1629	7Alpha-Hydroxycholest-4-En-3-One 12Alpha-Hydroxylase	Strict homology seed	Transport, peroxisomal	Transport, peroxisomal	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1630	7Alpha-Hydroxycholest-4-En-3-One 12Alpha-Hydroxylase	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1631	7Alpha-Hydroxycholest-4-En-3-One 12Alpha-Hydroxylase	Strict homology seed	Transport, endoplasmic reticular	Transport, endoplasmic reticular	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1737	24-Hydroxycholesterol 7Alpha-Hydroxylase	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_006332	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1739	7Alpha-Hydroxycholest-4-En-3-One 12Alpha-Hydroxylase	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_1767	7Alpha-Hydroxycholest-4-En-3-One 12Alpha-Hydroxylase	Strict homology seed	Bile acid synthesis	Bile acid synthesis	egapxtmp_001219	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_4964	HMR_4964	Strict homology seed	Transport, mitochondrial	Transport, mitochondrial	egapxtmp_021166	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_6907	HMR_6907	Strict homology seed	Ubiquinone synthesis	Ubiquinone synthesis	egapxtmp_013170	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_7256	Dolichyl-Diphosphate Phosphohydrolase	Strict homology seed	N-glycan metabolism	N-glycan metabolism	egapxtmp_013338	1	0	0		Unmatched stoichiometry at V3
+Brown Swiss	HMR_7703	Glycolate:Oxygen 2-Oxidoreductase	Strict homology seed	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	egapxtmp_010288 or OLD_hsa_NP_001364401.1	2	1	1	GLYCTO1	Same stoichiometry under another reaction ID
+Brown Swiss	HMR_1467	Presqualene-Diphosphate Diphosphate-Lyase (Reducing, Squalene-Forming)	Strict homology seed	Cholesterol metabolism	Cholesterol metabolism	egapxtmp_010924	1	0	0		Unmatched stoichiometry at V3

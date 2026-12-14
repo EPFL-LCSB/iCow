@@ -1,0 +1,1076 @@
+Reaction ID	Membership	Structural class	iCow source annotation	Human source annotation	Selected pathways	iCow lower bound	iCow upper bound	Human lower bound	Human upper bound	iCow stored equation	Human stored equation	Stoichiometry comparison	Identical bounds	Occurs in iCowV22 parent
+ACOAH	iCow only	Biochemical	PyruvateMetabolism		Pyruvate metabolism	-100.0	100.0			1 ac_c + 1 coa_c + 1 h_c → 1 accoa_c + 1 h2o_c				True
+ACODA_1	iCow only	Biochemical	ArginineBiosynthesis			-100.0	100.0			1 acorn_c + 1 h2o_c → 1 ac_c + 1 orn__L_c				True
+AGPOPm	iCow only	Biochemical				0.0	100.0			1 dgdp_m + 2 h_m + 1 pep_m → 1 dgtp_m + 1 pyr_m				True
+AHCi	iCow only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine	-100.0	100.0			1 ahcys_c + 1 h2o_c → 1 adn_c + 1 hcys__L_c				True
+ALATA_Lm	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;CarbonFixationInPhotosyntheticOrganisms		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			1 akg_m + 1 ala__L_m → 1 glu__L_m + 1 pyr_m				True
+ALCD2ir	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 acald_c + 1 h_c + 1 nadh_c → 1 etoh_c + 1 nad_c				True
+ALCD2x	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 etoh_c + 1 nad_c → 1 acald_c + 1 h_c + 1 nadh_c				True
+ALCD2y	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 etoh_c + 1 nadp_c → 1 acald_c + 1 h_c + 1 nadph_c				True
+ALDD2ym	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 acald_m + 1 h2o_m + 1 nadp_m → 1 ac_m + 2 h_m + 1 nadph_m				True
+ARGN_1	iCow only	Biochemical	ArginineBiosynthesis;ArginineAndProlineMetabolism		Arginine / proline metabolism	-100.0	100.0			1 arg__L_c + 1 h2o_c → 1 orn__L_c + 1 urea_c				True
+ASAPT	iCow only	Biochemical	CysteineAndMethionineMetabolism;ArginineAndProlineMetabolism;GlutathioneMetabolism		Arginine / proline metabolism | Glutathione / ROS metabolism | Methionine / cysteine	-100.0	100.0			1 h_c + 1 sprm_c + 1 x5mta_c → 1 ametam_c + 1 spmd_c				True
+ATDGDm	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 atp_m + 1 dgdp_m + 1 h_m → 1 adp_m + 1 dgtp_m				True
+ATGDm	iCow only	Biochemical	PurineMetabolism		Purine metabolism	-100.0	100.0			1 atp_m + 1 gdp_m + 1 h_m → 1 adp_m + 1 gtp_m				True
+ATPPHm	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 atp_m + 1 h2o_m → 1 adp_m + 1 h_m + 1 pi_m				True
+ATPS	iCow only	Transport / translocation	PurineMetabolism		Purine metabolism	0.0	100.0			1 atp_c + 1 h2o_c → 1 adp_c + 1 h_e + 1 pi_c				True
+BETALDHx	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 betald_c + 1 h2o_c + 1 nad_c → 1 glyb_c + 2 h_c + 1 nadh_c				True
+BETALDHy	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 betald_c + 1 h2o_c + 1 nadp_c → 1 glyb_c + 2 h_c + 1 nadph_c				True
+CAT	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	0.0	0.0			2 h2o2_c → 2 h2o_c + 1 o2_c				True
+CPS	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			2 atp_c + 1 co2_c + 1 h2o_c + 1 nh4_c → 2 adp_c + 1 cbp_c + 3 h_c + 1 pi_c				True
+CS	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate | TCA cycle	-100.0	100.0			1 accoa_c + 1 h2o_c + 1 oaa_c → 1 cit_c + 1 coa_c + 1 h_c				True
+DAPOP	iCow only	Biochemical				-100.0	100.0			1 dadp_m + 1 h_m + 1 pep_m → 1 datp_m + 1 pyr_m				True
+DATPtm	iCow only	Transport / translocation	Exchanges			-50.0	50.0			1 datp_c → 1 datp_m				True
+DGTPtm	iCow only	Transport / translocation	Exchanges			-50.0	50.0			1 dgtp_c → 1 dgtp_m				True
+DNDPt11m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 dadp_c + 1 dgdp_m → 1 dadp_m + 1 dgdp_c				True
+DNDPt12m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 adp_m + 1 dadp_c → 1 adp_c + 1 dadp_m				True
+DNDPt13m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 atp_m + 1 dadp_c → 1 atp_c + 1 dadp_m				True
+DNDPt1m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 adp_m + 1 datp_c → 1 adp_c + 1 datp_m				True
+DNDPt2m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 atp_m + 1 datp_c → 1 atp_c + 1 datp_m				True
+DNDPt32m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 atp_m + 1 dgdp_c → 1 atp_c + 1 dgdp_m				True
+DNDPt57m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 atp_m + 1 dgtp_c → 1 atp_c + 1 dgtp_m				True
+DNDPt58m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 adp_m + 1 dgtp_c → 1 adp_c + 1 dgtp_m				True
+DNDPt59m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 dadp_m + 1 dgtp_c → 1 dadp_c + 1 dgtp_m				True
+DNDPt62m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 dgdp_m + 1 dgtp_c → 1 dgdp_c + 1 dgtp_m				True
+DNDPt6m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 datp_c + 1 dgdp_m → 1 datp_m + 1 dgdp_c				True
+DNDPt7m	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 dadp_m + 1 datp_c → 1 dadp_c + 1 datp_m				True
+FADRx2	iCow only	Biochemical	RiboflavinMetabolism			-100.0	100.0			1 fad_c + 1 h_c + 1 nadph_c → 1 fadh2_c + 1 nadp_c				True
+G3PD	iCow only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism	-100.0	100.0			1 fad_c + 1 glyc3p_c → 1 dhap_c + 1 fadh2_c				True
+G3PD1ir	iCow only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism	-100.0	100.0			1 dhap_c + 1 h_c + 1 nadh_c → 1 glyc3p_c + 1 nad_c				True
+G6PDA_1	iCow only	Biochemical	AminoSugarAndNucleotideSugarMetabolism			-0.0	100.0			1 gam6p_c + 1 h2o_c → 1 f6p_B_c + 1 nh4_c				True
+GDHm	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;TaurineAndHypotaurineMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			1 glu__L_m + 1 h2o_m + 1 nad_m → 1 akg_m + 1 h_m + 1 nadh_m + 1 nh4_m				True
+GLYCL	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	-100.0	100.0			1 gly_c + 1 nad_c + 1 thf_c → 1 co2_c + 1 mlthf_c + 1 nadh_c + 1 nh4_c				True
+GLYCL_2	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	-100.0	100.0			1 co2_c + 1 mlthf_c + 1 nadh_c + 1 nh4_c → 1 gly_c + 1 nad_c + 1 thf_c				True
+GLYCLm	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	-100.0	100.0			1 gly_m + 1 nad_m + 1 thf_m → 1 co2_m + 1 mlthf_m + 1 nadh_m + 1 nh4_m				True
+GLYDHD	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 gly_m + 1 lpro_m → 1 alpro_m + 1 co2_m				True
+GLYTA_1	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;GlyoxylateAndDicarboxylateMetabolism		Glycine / serine / threonine | Glyoxylate / dicarboxylate	-100.0	100.0			1 glu__L_m + 1 glx_m → 1 akg_m + 1 gly_m				True
+GMPS	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 atp_c + 1 nh4_c + 1 xmp_c → 1 amp_c + 1 gmp_c + 2 h_c + 1 ppi_c				True
+GTPOPm	iCow only	Biochemical				-100.0	100.0			1 gdp_m + 2 h_m + 1 pep_m → 1 gtp_m + 1 pyr_m				True
+HCYSMT	iCow only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine	-100.0	100.0			1 amet_c + 1 hcys__L_c → 1 ahcys_c + 1 h_c + 1 met__L_c				True
+HKYNH	iCow only	Biochemical	Tryptophan metabolism		Tryptophan metabolism	0.0	100.0			1 h2o_c + 1 hLkynr_c → 1 3hanthrn_c + 1 ala_L_c + 1 h_c				True
+ICDHx	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29		TCA cycle	-100.0	100.0			1 icit_c + 1 nad_c → 1 akg_c + 1 co2_c + 1 nadh_c				True
+ICDHym	iCow only	Biochemical	GlutathioneMetabolism;CarbonFixationPathwaysInProkaryotes		Glutathione / ROS metabolism	-100.0	100.0			1 icit_m + 1 nadp_m → 1 akg_m + 1 co2_m + 1 nadph_m				True
+ICDHyr	iCow only	Biochemical	GlutathioneMetabolism;CarbonFixationPathwaysInProkaryotes		Glutathione / ROS metabolism	-100.0	100.0			1 icit_c + 1 nadp_c → 1 akg_c + 1 co2_c + 1 nadph_c				True
+MTAM_nh4	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;OneCarbonPoolByFolate		Glycine / serine / threonine	-100.0	100.0			1 alpro_m + 1 h_m + 1 thf_m → 1 dhlpro_m + 1 mlthf_m + 1 nh4_m				True
+NADKm	iCow only	Biochemical	NicotinateAndNicotinamideMetabolism			-100.0	100.0			1 atp_m + 1 nad_m → 1 adp_m + 1 h_m + 1 nadp_m				True
+NADTRHD	iCow only	Biochemical	NicotinateAndNicotinamideMetabolism			-100.0	100.0			1 nad_c + 1 nadph_c → 1 nadh_c + 1 nadp_c				True
+NDP1	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 adp_c + 1 h2o_c → 1 amp_c + 1 h_c + 1 pi_c				True
+NDP3	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 gdp_c + 1 h2o_c → 1 gmp_c + 1 h_c + 1 pi_c				True
+NDPK5m	iCow only	Biochemical	SphingolipidMetabolism			0.0	100.0			1 atp_m + 1 dgdp_m → 1 adp_m + 1 dgtp_m				True
+NDPK8m	iCow only	Biochemical	LysineMetabolism		Lysine metabolism	0.0	100.0			1 atp_m + 1 dadp_m → 1 adp_m + 1 datp_m				True
+NNOR	iCow only	Biochemical	NicotinateAndNicotinamideMetabolism			-100.0	100.0			1 nad_m + 1 nadph_m → 1 nadh_m + 1 nadp_m				True
+NTP10	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 h2o_c + 1 itp_c → 1 h_c + 1 idp_c + 1 pi_c				True
+NTP3	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 gtp_c + 1 h2o_c → 1 gdp_c + 1 h_c + 1 pi_c				True
+NTP5	iCow only	Biochemical	PyrimidineMetabolism			0.0	100.0			1 ctp_c + 1 h2o_c → 1 cdp_c + 1 h_c + 1 pi_c				True
+NTP7	iCow only	Biochemical	PyrimidineMetabolism			0.0	100.0			1 h2o_c + 1 utp_c → 1 h_c + 1 pi_c + 1 udp_c				True
+NTP9	iCow only	Biochemical	PyrimidineMetabolism			0.0	100.0			1 dttp_c + 1 h2o_c → 1 dtdp_c + 1 h_c + 1 pi_c				True
+NTPP2	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 gtp_c + 1 h2o_c → 1 gmp_c + 1 h_c + 1 ppi_c				True
+NTPP6	iCow only	Biochemical	PurineMetabolism		Purine metabolism	0.0	100.0			1 atp_c + 1 h2o_c → 1 amp_c + 1 h_c + 1 ppi_c				True
+PC	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;PyruvateMetabolism;CarbonFixationPathwaysInProkaryotes		Pyruvate metabolism | TCA cycle	-100.0	100.0			1 atp_c + 1 hco3_c + 1 pyr_c → 1 adp_c + 1 h_c + 1 oaa_c + 1 pi_c				True
+PDH	iCow only	Biochemical				0.0	100.0			1 coa_c + 1 nad_c + 1 pyr_c → 1 accoa_c + 1 co2_c + 1 nadh_c				True
+POLYAO3	iCow only	Biochemical	ArginineAndProlineMetabolism;beta0x2DAlanineMetabolism;PantothenateAndCoABiosynthesis		Arginine / proline metabolism	-100.0	100.0			1 h2o_c + 1 o2_c + 1 sprm_c → 1 aproa_c + 1 h2o2_c + 1 spmd_c				True
+PYKm	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 adp_m + 1 h_m + 1 pep_m → 1 atp_m + 1 pyr_m				True
+R00132	iCow only	Biochemical	PorphyrinMetabolism			-100.0	100.0			1 hco3_c → 1 co2_c + 1 h2o_c				True
+R00157	iCow only	Biochemical	PorphyrinMetabolism			-100.0	100.0			1 amp_c + 1 utp_c → 1 adp_c + 1 udp_c				True
+R00367	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			1 amet_c + 1 gly_c → 1 ahcys_c + 1 sarcs_c				True
+R00565	iCow only	Biochemical	CysteineAndMethionineMetabolism;BiosynthesisOfVariousPlantSecondaryMetabolites		Methionine / cysteine	-100.0	100.0			1 arg__L_c + 1 gly_c → 1 gudac_c + 1 orn_c				True
+R00571	iCow only	Biochemical	CysteineAndMethionineMetabolism;ArginineAndProlineMetabolism		Arginine / proline metabolism | Methionine / cysteine	0.0	100.0			1 atp_c + 1 nh4_c + 1 utp_c → 1 adp_c + 1 ctp_c + 1 pi_c				True
+R00597	iCow only	Biochemical	PurineMetabolism		Purine metabolism	-100.0	100.0			1 C01977_c + 1 amet_c → 1 C04157_c + 1 ahcys_c				True
+R00611	iCow only	Biochemical	PurineMetabolism		Purine metabolism	-100.0	100.0			1 C04253_c + 1 sarcs_c + 1 thf_c → 1 C04570_c + 1 gly_c + 1 mlthf_c				True
+R00670	iCow only	Biochemical	CysteineAndMethionineMetabolism		Methionine / cysteine	-100.0	100.0			1 orn_c → 1 co2_c + 1 ptrc_c				True
+R00710	iCow only	Biochemical	Valine0x2CLeucineAndIsoleucineBiosynthesis;ButanoateMetabolism;C50x2DBranchedDibasicAcidMetabolism;PantothenateAndCoABiosynthesis		Branched-chain amino acids	-100.0	100.0			1 acald_c + 1 h2o_c + 1 nad_c → 1 ac_c + 1 h_c + 1 nadh_c				True
+R00726	iCow only	Biochemical	beta0x2DAlanineMetabolism;PropanoateMetabolism			0.0	100.0			1 itp_c + 1 oaa_c → 1 co2_c + 1 idp_c + 1 pep_c				True
+R00756	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;TaurineAndHypotaurineMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			1 C00085_c + 1 atp_c → 1 adp_c + 1 fdp_c				True
+R00762	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	0.0	100.0			1 fdp_c + 1 h2o_c → 1 C00085_c + 1 pi_c				True
+R00771	iCow only	Biochemical	ArginineBiosynthesis;Alanine0x2CAspartateAndGlutamateMetabolism;GlyoxylateAndDicarboxylateMetabolism;NitrogenMetabolism		Alanine / aspartate metabolism | Glutamate metabolism | Glyoxylate / dicarboxylate	-100.0	100.0			1 g6p_c → 1 C00085_c				True
+R00945	iCow only	Biochemical	StarchAndSucroseMetabolism;StreptomycinBiosynthesis;Neomycin0x2CKanamycinAndGentamicinBiosynthesis			-100.0	100.0			1 gly_c + 1 h2o_c + 1 mlthf_c → 1 ser__L_c + 1 thf_c				True
+R01025	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;PyruvateMetabolism;CarbonFixationPathwaysInProkaryotes		Pyruvate metabolism | TCA cycle	-100.0	100.0			1 C00028_c + 1 chol_c → 1 C00030_c + 1 betald_c				True
+R01049	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate | TCA cycle	-100.0	100.0			1 atp_c + 1 r5p_c → 1 amp_c + 1 prpp_c				True
+R01058	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 g3p_c + 1 h2o_c + 1 nadp_c → 1 3pg_c + 1 h_c + 1 nadph_c				True
+R01067	iCow only	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism		Alanine / aspartate metabolism | Glutamate metabolism	-100.0	100.0			1 C00085_c + 1 g3p_c → 1 e4p_c + 1 xu5p__D_c				True
+R01153	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	-100.0	100.0			1 amet_c + 1 ptrc_c → 1 ahcys_c + 1 nmptrc_c				True
+R01269	iCow only	Biochemical	PurineMetabolism;SulfurMetabolism		Purine metabolism	-100.0	100.0			1 amet_c + 1 h_c + 1 ncam_c → 1 1mncam_c + 1 ahcys_c				True
+R01516	iCow only	Biochemical	AscorbateAndAldarateMetabolism			-100.0	100.0			1 23dpg_c + 1 C00615_c → 1 3pg_c + 1 C04262_c				True
+R01564	iCow only	Biochemical	PyrimidineMetabolism			0.0	0.0			1 dmgly_c + 1 o2_c + 1 thf_c → 1 h2o2_c + 1 mlthf_c + 1 sarcs_c				True
+R01565	iCow only	Biochemical	ArginineAndProlineMetabolism		Arginine / proline metabolism	-100.0	100.0			1 C04253_c + 1 dmgly_c + 1 thf_c → 1 C04570_c + 1 mlthf_c + 1 sarcs_c				True
+R01641	iCow only	Biochemical	PhenylalanineMetabolism			-100.0	100.0			1 g3p_c + 1 s7p_c → 1 r5p_c + 1 xu5p__D_c				True
+R01660	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism	-100.0	100.0			1 13dpg_c + 1 g1p_c → 1 3pg_c + 1 C01231_c				True
+R01662	iCow only	Biochemical	beta0x2DAlanineMetabolism;InositolPhosphateMetabolism;PropanoateMetabolism			-100.0	100.0			1 13dpg_c → 1 23dpg_c				True
+R01881	iCow only	Biochemical				-100.0	100.0			1 atp_c + 1 creat_c → 1 adp_c + 1 pcreat_c				True
+R01883	iCow only	Biochemical	PhenylalanineMetabolism;BenzoateDegradation			-100.0	100.0			1 amet_c + 1 gudac_c → 1 ahcys_c + 1 creat_c				True
+R01942	iCow only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism	-100.0	100.0			1 amet_c + 1 caffcoa_c → 1 ahcys_c + 1 ferulcoa_c				True
+R01960	iCow only	Biochemical	FructoseAndMannoseMetabolism			0.0	100.0			1 Lkynr_c + 1 h_c + 1 nadph_c + 1 o2_c → 1 h2o_c + 1 hLkynr_c + 1 nadp_c				True
+R01989	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 4abut_c + 1 arg__L_c → 1 4gudbutn_c + 1 orn_c				True
+R02055	iCow only	Biochemical	beta0x2DAlanineMetabolism;PropanoateMetabolism			-100.0	100.0			1 ps_hs_c → 1 co2_c + 1 pe_hs_c				True
+R02056	iCow only	Biochemical	beta0x2DAlanineMetabolism			-100.0	100.0			1 amet_c + 1 pe_hs_c → 1 ahcys_c + 1 ptdmeeta_SC_c				True
+R02144	iCow only	Biochemical	OneCarbonPoolByFolate			-100.0	100.0			1 C00386_c + 1 amet_c → 1 ahcys_c + 1 ans_c				True
+R02174	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism;CyanoaminoAcidMetabolism;GlyoxylateAndDicarboxylateMetabolism;OneCarbonPoolByFolate;MethaneMetabolism		Glycine / serine / threonine | Glyoxylate / dicarboxylate	-100.0	100.0			1 amet_c + 1 trypta_c → 1 C06213_c + 1 ahcys_c				True
+R02320	iCow only	Biochemical	GlycerolipidMetabolism			-100.0	100.0			1 C00201_c + 1 pyr_c → 1 C00454_c + 1 pep_c				True
+R02533	iCow only	Biochemical	TerpenoidBackboneBiosynthesis			-100.0	100.0			1 amet_c + 1 nrpphr_c → 1 adrnl_c + 1 ahcys_c				True
+R02534	iCow only	Biochemical	PurineMetabolism		Purine metabolism	-100.0	100.0			1 amet_c + 1 nrpphr_c → 1 ahcys_c + 1 normete__L_c				True
+R02668	iCow only	Biochemical	AscorbateAndAldarateMetabolism;InositolPhosphateMetabolism			-100.0	100.0			1 h2o_c + 1 hLkynr_c → 1 3hanthrn_c + 1 ala__L_c				True
+R02671	iCow only	Biochemical	InositolPhosphateMetabolism			-0.0	100.0			1 3hanthrn_c + 1 amet_c → 1 C05831_c + 1 ahcys_c				True
+R02821	iCow only	Biochemical	FattyAcidElongation		Fatty-acid metabolism	-100.0	100.0			1 glyb_c + 1 hcys__L_c → 1 dmgly_c + 1 met__L_c				True
+R02910	iCow only	Biochemical				-0.0	100.0			1 amet_c + 1 srtn_c → 1 ahcys_c + 1 nmthsrtn_c				True
+R02911	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;GlyoxylateAndDicarboxylateMetabolism;CarbonFixationPathwaysInProkaryotes		Glyoxylate / dicarboxylate | TCA cycle	-100.0	100.0			1 accoa_c + 1 srtn_c → 1 Nacsertn_c + 1 coa_c				True
+R02920	iCow only	Biochemical	GlyoxylateAndDicarboxylateMetabolism		Glyoxylate / dicarboxylate	-100.0	100.0			1 adrnl_c + 1 amet_c → 1 ahcys_c + 1 mepi_c				True
+R03130	iCow only	Biochemical	AminobenzoateDegradation			-100.0	100.0			1 Nacsertn_c + 1 amet_c → 1 ahcys_c + 1 melatn_c				True
+R03304	iCow only	Biochemical	SphingolipidMetabolism			-100.0	100.0			1 34dhpha_c + 1 amet_c → 1 ahcys_c + 1 homoval_c				True
+R03805	iCow only	Biochemical	PentoseAndGlucuronateInterconversions			-100.0	100.0			1 C02031_c + 1 amet_c + 1 h_c → 1 C02339_c + 1 ahcys_c				True
+R03875	iCow only	Biochemical	TyrosineMetabolism		Tyrosine metabolism	-100.0	100.0			1 amet_c + 1 peplys_c → 1 C05544_c + 1 ahcys_c				True
+R03922	iCow only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway	-100.0	100.0			1 C02339_c + 1 amet_c → 1 C04802_c + 1 ahcys_c				True
+R03955	iCow only	Biochemical	SteroidHormoneBiosynthesis			-0.0	100.0			1 C02470_c + 1 amet_c → 1 C05830_c + 1 ahcys_c				True
+R04301	iCow only	Biochemical	PhenylpropanoidBiosynthesis			-100.0	100.0			1 amet_c + 1 dopa_c → 1 3moxtyr_c + 1 ahcys_c				True
+R04496	iCow only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway	-100.0	100.0			1 C04506_c + 1 amet_c → 1 C04748_c + 1 ahcys_c				True
+R04866	iCow only	Biochemical	GlycerolipidMetabolism			-100.0	100.0			1 C05544_c + 1 amet_c → 1 Ndmelys_c + 1 ahcys_c				True
+R04881	iCow only	Biochemical	ArachidonicAcidMetabolism			-100.0	100.0			1 34dhoxpeg_c + 1 amet_c → 1 C05594_c + 1 ahcys_c				True
+R04887	iCow only	Biochemical	ArachidonicAcidMetabolism			-100.0	100.0			1 34dhoxmand_c + 1 amet_c → 1 3mox4hoxm_c + 1 ahcys_c				True
+R04905	iCow only	Biochemical	LysineDegradation		Lysine metabolism	-0.0	100.0			1 5hoxindoa_c + 1 amet_c → 1 5moxact_c + 1 ahcys_c				True
+R05179	iCow only	Biochemical	C50x2DBranchedDibasicAcidMetabolism			-100.0	100.0			1 C06403_c + 3 amet_c + 1 h_c → 1 C06404_c + 3 ahcys_c				True
+R06578	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 C12203_c + 1 amet_c → 1 C00411_c + 1 ahcys_c				True
+R06590	iCow only	Biochemical	Glycolysis0x2Fgluconeogenesis;CitrateCycle0x28TCACycle0x29;PyruvateMetabolism		Glycolysis / gluconeogenesis | Pyruvate metabolism | TCA cycle	-100.0	100.0			1 C12214_c + 1 r5p_c → 1 C12215_c + 1 s7p_c				True
+R08147	iCow only	Biochemical	IsoquinolineAlkaloidBiosynthesis			-0.0	100.0			1 C16502_c + 1 amet_c → 1 C16503_c + 1 ahcys_c				True
+R08236	iCow only	Biochemical	Aminoacyl0x2DtRNABiosynthesis			-0.0	100.0			1 6mpur_c + 1 amet_c → 1 C16614_c + 1 ahcys_c				True
+R08238	iCow only	Biochemical	Aminoacyl0x2DtRNABiosynthesis			-0.0	100.0			1 C16614_c + 1 prpp_c → 1 C16615_c + 1 ppi_c				True
+R08239	iCow only	Biochemical	Aminoacyl0x2DtRNABiosynthesis			-0.0	100.0			1 6tins5mp_c + 1 amet_c → 1 C16615_c + 1 ahcys_c				True
+R08246	iCow only	Biochemical	Aminoacyl0x2DtRNABiosynthesis			-0.0	100.0			1 6tgsnmp_c + 1 amet_c → 1 C16620_c + 1 ahcys_c				True
+R09077	iCow only	Biochemical	PhosphonateAndPhosphinateMetabolism			0.0	0.0			1 h2o_c + 1 o2_c + 1 spmd_c → 1 aproa_c + 1 h2o2_c + 1 ptrc_c				True
+R09370	iCow only	Biochemical	OneCarbonPoolByFolate			-100.0	100.0			1 C02535_c + 1 amet_c → 1 C18872_c + 1 ahcys_c				True
+R09532	iCow only	Biochemical	EtherLipidMetabolism			-100.0	100.0			1 23dpg_c + 1 h2o_c → 1 2pg_c + 1 pi_c				True
+R10056	iCow only	Biochemical	FattyAcidElongation		Fatty-acid metabolism	0.0	0.0			1 Ndmelys_c + 2 akg_c + 2 o2_c → 2 co2_c + 2 fald_c + 1 peplys_c + 2 succ_c				True
+R10455	iCow only	Biochemical	PrimaryBileAcidBiosynthesis			-100.0	100.0			1 C20663_c + 1 amet_c → 1 5mta_c + 1 caphis_c				True
+R10586	iCow only	Biochemical	PrimaryBileAcidBiosynthesis			-100.0	100.0			1 C20649_c + 1 amet_c → 1 C20659_c + 1 ahcys_c				True
+R10587	iCow only	Biochemical	PrimaryBileAcidBiosynthesis			-100.0	100.0			1 C20659_c + 1 amet_c + 1 co2_c → 1 C20660_c + 1 ahcys_c				True
+R10619	iCow only	Empty	PrimaryBileAcidBiosynthesis			-100.0	100.0							True
+R10649	iCow only	Biochemical	SteroidHormoneBiosynthesis			-100.0	100.0			1 C17023_c + 1 C20751_c + 2 amet_c → 1 C20752_c + 1 ahcys_c + 1 dad_5_c + 1 met__L_c				True
+R10652	iCow only	Biochemical	SteroidHormoneBiosynthesis			-100.0	100.0			1 C17023_c + 1 C20756_c + 2 amet_c → 1 C20758_c + 1 ahcys_c + 1 dad_5_c + 1 met__L_c				True
+R10806	iCow only	Biochemical				-100.0	100.0			1 C02583_c + 1 amet_c → 1 C20858_c + 1 ahcys_c				True
+R10812	iCow only	Biochemical				-100.0	100.0			1 C04802_c + 1 amet_c → 1 C20862_c + 1 ahcys_c				True
+R10992	iCow only	Biochemical	TryptophanMetabolism		Tryptophan metabolism	-100.0	100.0			1 2obut_c + 1 ala__L_c → 1 C02356_c + 1 pyr_c				True
+R11165	iCow only	Biochemical				-100.0	100.0			4 amet_c + 1 caphis_c → 1 C21151_c + 4 ahcys_c				True
+R11216	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C00613_c + 1 amet_c → 1 C04143_c + 1 ahcys_c				True
+R11217	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C04143_c + 1 amet_c → 1 C21188_c + 1 ahcys_c				True
+R11218	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C04143_c + 1 amet_c → 1 C21189_c + 1 ahcys_c				True
+R11219	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C00613_c + 2 amet_c → 1 C21188_c + 2 ahcys_c				True
+R11220	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C00613_c + 2 amet_c → 1 C21189_c + 2 ahcys_c				True
+R11221	iCow only	Biochemical	FattyAcidBiosynthesis		Fatty-acid metabolism	-100.0	100.0			1 C00613_c + 1 amet_c → 1 C21190_c + 1 ahcys_c				True
+R11593	iCow only	Biochemical	VitaminB6Metabolism			-100.0	100.0			1 C01087_c + 1 pyr_c → 1 akg_c + 1 lac__D_c				True
+R11934	iCow only	Biochemical	AminobenzoateDegradation			-100.0	100.0			1 C21778_c + 2 amet_c → 1 C07576_c + 2 ahcys_c				True
+R11935	iCow only	Biochemical				-100.0	100.0			1 C21778_c + 1 amet_c → 1 C21779_c + 1 ahcys_c				True
+R11936	iCow only	Biochemical				-100.0	100.0			1 C21779_c + 1 amet_c → 1 C07576_c + 1 ahcys_c				True
+R12011	iCow only	Biochemical	SteroidBiosynthesis			-100.0	100.0			1 C21844_c + 1 amet_c → 1 C21845_c + 1 ahcys_c				True
+RE0066C	iCow only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism	-100.0	100.0			1 C01241_c + 1 amet_c → 1 C04308_c + 1 ahcys_c + 2 h_c				True
+RE3511C	iCow only	Biochemical	GlycerophospholipidMetabolism		Glycerophospholipid metabolism	-100.0	100.0			1 C04308_c + 1 amet_c → 1 ahcys_c + 1 pchol_c				True
+SARCOX	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	0.0	0.0			1 h2o_c + 1 o2_c + 1 sarcs_c → 1 fald_c + 1 gly_c + 1 h2o2_c				True
+SERD_L	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 ser__L_c → 1 nh4_c + 1 pyr_c				True
+SPTc	iCow only	Biochemical	Glycine0x2CSerineAndThreonineMetabolism		Glycine / serine / threonine	-100.0	100.0			1 pyr_c + 1 ser__L_c → 1 ala__L_c + 1 hpyr_c				True
+SRTNACT	iCow only	Biochemical	Transport0x2CPeroxisomal			0.0	100.0			1 accoa_c + 1 srtn_c → 1 Nacsertn_c + 1 coa_c + 1 h_c				True
+SSALxm	iCow only	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism;TyrosineMetabolism;ButanoateMetabolism;NicotinateAndNicotinamideMetabolism		Alanine / aspartate metabolism | Glutamate metabolism | Tyrosine metabolism	-100.0	100.0			1 h2o_m + 1 nad_m + 1 sucsal_m → 2 h_m + 1 nadh_m + 1 succ_m				True
+SUCLm	iCow only	Biochemical	CitrateCycle0x28TCACycle0x29;PropanoateMetabolism;CarbonFixationPathwaysInProkaryotes		TCA cycle	-100.0	100.0			1 atp_m + 1 coa_m + 1 h_m + 1 succ_m → 1 adp_m + 1 pi_m + 1 succoa_m				True
+SULO	iCow only	Biochemical	SulfurMetabolism			0.0	0.0			1 h2o_c + 1 o2_c + 1 so3_c → 1 h2o2_c + 1 h_c + 1 so4_c				True
+TAh	iCow only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway	-100.0	100.0			1 g3p_c + 1 s7p_c → 1 e4p_c + 1 f6p_B_c				True
+TKT2h	iCow only	Biochemical	PentosePhosphatePathway		Pentose phosphate pathway	-100.0	100.0			1 e4p_c + 1 xu5p__D_c → 1 f6p_B_c + 1 g3p_c				True
+r2425	iCow only	Transport / translocation	Transport, mitochondrial			0.0	100.0			1 adp_m + 1 dgdp_c → 1 adp_c + 1 dgdp_m				True
+2AMACHYD	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 2amac_c + 1 h2o_c → 1 nh4_c + 1 pyr_c	1 2amac_c + 1 h2o_c → 1 nh4_c + 1 pyr_c	Identical	True	True
+2AMADPTm	Shared	Transport / translocation	Lysine metabolism	Lysine metabolism	Lysine metabolism	0.0	100.0	0.0	100.0	1 L2aadp_c + 1 akg_m → 1 L2aadp_m + 1 akg_c	1 L2aadp_c + 1 akg_m → 1 L2aadp_m + 1 akg_c	Identical	True	True
+2OXOADPTm	Shared	Transport / translocation	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	-100.0	100.0	-100.0	100.0	1 2oxoadp_c + 1 akg_m → 1 2oxoadp_m + 1 akg_c	1 2oxoadp_c + 1 akg_m → 1 2oxoadp_m + 1 akg_c	Identical	True	True
+34DHPHAMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	100.0	0.0	100.0	1 34dhpha_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 homoval_c	1 34dhpha_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 homoval_c	Identical	True	True
+3AIBTm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 2mop_m + 1 glu_L_m → 1 3aib_m + 1 akg_m	1 2mop_m + 1 glu_L_m → 1 3aib_m + 1 akg_m	Identical	True	True
+3HKYNAKGAT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	0.0	100.0	0.0	100.0	1 akg_c + 1 hLkynr_c → 1 42A3HP24DB_c + 1 glu_L_c	1 akg_c + 1 hLkynr_c → 1 42A3HP24DB_c + 1 glu_L_c	Identical	True	True
+3MOBt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 3mob_c + 1 h_c → 1 3mob_m + 1 h_m	1 3mob_c + 1 h_c → 1 3mob_m + 1 h_m	Identical	False	True
+3MOPt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 3mop_c + 1 h_c → 1 3mop_m + 1 h_m	1 3mop_c + 1 h_c → 1 3mop_m + 1 h_m	Identical	False	True
+3SALAASPm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 3sala_m + 1 asp_L_c → 1 3sala_c + 1 asp_L_m	1 3sala_m + 1 asp_L_c → 1 3sala_c + 1 asp_L_m	Identical	True	True
+3SALATAi	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 3sala_c + 1 akg_c → 1 3snpyr_c + 1 glu_L_c	1 3sala_c + 1 akg_c → 1 3snpyr_c + 1 glu_L_c	Identical	True	True
+3SALATAim	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 3sala_m + 1 akg_m → 1 3snpyr_m + 1 glu_L_m	1 3sala_m + 1 akg_m → 1 3snpyr_m + 1 glu_L_m	Identical	True	True
+4ABUTtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	0.0	-100.0	100.0	1 4abut_c → 1 4abut_m	1 4abut_c → 1 4abut_m	Identical	False	True
+4MOPt2im	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 4mop_c + 1 h_c → 1 4mop_m + 1 h_m	1 4mop_c + 1 h_c → 1 4mop_m + 1 h_m	Identical	False	True
+AATAi	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	-100.0	100.0	-100.0	100.0	1 L2aadp_c + 1 akg_c → 1 2oxoadp_c + 1 glu_L_c	1 L2aadp_c + 1 akg_c → 1 2oxoadp_c + 1 glu_L_c	Identical	True	True
+ABTArm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	-100.0	100.0	-100.0	100.0	1 4abut_m + 1 akg_m → 1 glu_L_m + 1 sucsal_m	1 4abut_m + 1 akg_m → 1 glu_L_m + 1 sucsal_m	Identical	True	True
+ACGSm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 accoa_m + 1 glu_L_m → 1 acglu_m + 1 coa_m + 1 h_m	1 accoa_m + 1 glu_L_m → 1 acglu_m + 1 coa_m + 1 h_m	Identical	True	True
+ACITL	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 atp_c + 1 cit_c + 1 coa_c → 1 accoa_c + 1 adp_c + 1 oaa_c + 1 pi_c	1 atp_c + 1 cit_c + 1 coa_c → 1 accoa_c + 1 adp_c + 1 h_c + 1 oaa_c + 1 pi_c	Proton terms only	True	True
+ACOAHi	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 accoa_c + 1 h2o_c → 1 ac_c + 1 coa_c + 1 h_c	1 accoa_c + 1 h2o_c → 1 ac_c + 1 coa_c + 1 h_c	Identical	True	True
+ACODA	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 acorn_c + 1 h2o_c → 1 ac_c + 1 orn_c	1 acorn_c + 1 h2o_c → 1 ac_c + 1 orn_c	Identical	True	True
+ACONT	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 cit_c → 1 icit_c	1 cit_c → 1 icit_c	Identical	True	True
+ACONTm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 cit_m → 1 icit_m	1 cit_m → 1 icit_m	Identical	True	True
+ACS	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 ac_c + 1 atp_c + 1 coa_c → 1 accoa_c + 1 amp_c + 1 h_c + 1 ppi_c	1 ac_c + 1 atp_c + 1 coa_c → 1 accoa_c + 1 amp_c + 1 h_c + 1 ppi_c	Identical	True	True
+ACSRTNMT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	0.0	100.0	0.0	100.0	1 Nacsertn_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 melatn_c	1 Nacsertn_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 melatn_c	Identical	True	True
+ACSm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 ac_m + 1 atp_m + 1 coa_m → 1 accoa_m + 1 amp_m + 1 h_m + 1 ppi_m	1 ac_m + 1 atp_m + 1 coa_m → 1 accoa_m + 1 amp_m + 1 h_m + 1 ppi_m	Identical	True	True
+ACYP	Shared	Biochemical	Transport0x2CExtracellular	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 13dpg_c + 1 h2o_c → 1 3pg_c + 1 h_c + 1 pi_c	1 13dpg_c + 1 h2o_c → 1 3pg_c + 1 h_c + 1 pi_c	Identical	True	True
+ACt2m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 ac_c + 1 h_c → 1 ac_m + 1 h_m	1 ac_c + 1 h_c → 1 ac_m + 1 h_m	Identical	False	True
+ACt2r	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 ac_e + 1 h_e → 1 ac_c + 1 h_c	1 ac_e + 1 h_e → 1 ac_c + 1 h_c	Identical	False	True
+ADK1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 amp_c + 1 atp_c + 1 h_c → 2 adp_c	1 amp_c + 1 atp_c → 2 adp_c + 1 h_c	Proton terms only	True	True
+ADK1m	Shared	Biochemical	PurineMetabolism	Nucleotide interconversion	Purine metabolism	-100.0	100.0	-100.0	100.0	1 amp_m + 1 atp_m → 2 adp_m	1 amp_m + 1 atp_m → 2 adp_m + 1 h_m	Proton terms only	True	True
+ADK3	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 amp_c + 1 gtp_c + 1 h_c → 1 adp_c + 1 gdp_c	1 amp_c + 1 gtp_c → 1 adp_c + 1 gdp_c	Proton terms only	True	True
+ADK3m	Shared	Biochemical	VitaminDMetabolism	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 amp_m + 1 gtp_m + 1 h_m → 1 adp_m + 1 gdp_m	1 amp_m + 1 gtp_m → 1 adp_m + 1 gdp_m	Proton terms only	True	True
+ADMDC	Shared	Biochemical	Transport0x2CExtracellular	Arginine and proline metabolism	Arginine / proline metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 h_c → 1 ametam_c + 1 co2_c	1 amet_c + 1 h_c → 1 ametam_c + 1 co2_c	Identical	True	True
+ADNK1	Shared	Biochemical	PurineMetabolism	Nucleotide interconversion	Purine metabolism	0.0	100.0	0.0	100.0	1 adn_c + 1 atp_c → 1 adp_c + 1 amp_c + 1 h_c	1 adn_c + 1 atp_c → 1 adp_c + 1 amp_c + 1 h_c	Identical	True	True
+AGTim	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	0.0	100.0	0.0	100.0	1 ala_L_m + 1 glx_m → 1 gly_m + 1 pyr_m	1 ala_L_m + 1 glx_m → 1 gly_m + 1 pyr_m	Identical	True	True
+AGTix	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	0.0	100.0	0.0	100.0	1 ala_L_x + 1 glx_x → 1 gly_x + 1 pyr_x	1 ala_L_x + 1 glx_x → 1 gly_x + 1 pyr_x	Identical	True	True
+AHC	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	-100.0	100.0	-100.0	100.0	1 ahcys_c + 1 h2o_c → 1 adn_c + 1 hcys_L_c	1 ahcys_c + 1 h2o_c → 1 adn_c + 1 hcys_L_c	Identical	True	True
+AKGDm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 akg_m + 1 coa_m + 1 nad_m → 1 co2_m + 1 h_m + 1 nadh_m + 1 succoa_m	1 akg_m + 1 coa_m + 1 nad_m → 1 co2_m + 1 h_m + 1 nadh_m + 1 succoa_m	Identical	True	True
+AKGMALtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 akg_m + 1 mal_L_c → 1 akg_c + 1 mal_L_m	1 akg_m + 1 mal_L_c → 1 akg_c + 1 mal_L_m	Identical	True	True
+AKGt4_3	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 akg_e + 3 na1_e → 1 akg_c + 3 na1_c	1 akg_e + 3 na1_e → 1 akg_c + 3 na1_c	Identical	True	True
+AKGtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 akg_c → 1 akg_x	1 akg_c → 1 akg_x	Identical	False	True
+ALAGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 gln_L_c + 1 na1_e → 1 ala_L_c + 1 gln_L_e + 1 na1_c	1 ala_L_e + 1 gln_L_c + 1 na1_e → 1 ala_L_c + 1 gln_L_e + 1 na1_c	Identical	True	True
+ALAGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 gln_L_c → 1 ala_L_c + 1 gln_L_e	1 ala_L_e + 1 gln_L_c → 1 ala_L_c + 1 gln_L_e	Identical	True	True
+ALAGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 gly_c → 1 ala_L_c + 1 gly_e	1 ala_L_e + 1 gly_c → 1 ala_L_c + 1 gly_e	Identical	True	True
+ALAPAT4te	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e → 1 ala_L_c	1 ala_L_e → 1 ala_L_c	Identical	True	True
+ALASERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 na1_e + 1 ser_L_c → 1 ala_L_c + 1 na1_c + 1 ser_L_e	1 ala_L_e + 1 na1_e + 1 ser_L_c → 1 ala_L_c + 1 na1_c + 1 ser_L_e	Identical	True	True
+ALASm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 gly_m + 1 h_m + 1 succoa_m → 1 5aop_m + 1 co2_m + 1 coa_m	1 gly_m + 1 h_m + 1 succoa_m → 1 5aop_m + 1 co2_m + 1 coa_m	Identical	True	True
+ALATA_L	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	-100.0	100.0	-100.0	100.0	1 akg_c + 1 ala_L_c → 1 glu_L_c + 1 pyr_c	1 akg_c + 1 ala_L_c → 1 glu_L_c + 1 pyr_c	Identical	True	True
+ALATHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 na1_e + 1 thr_L_c → 1 ala_L_c + 1 na1_c + 1 thr_L_e	1 ala_L_e + 1 na1_e + 1 thr_L_c → 1 ala_L_c + 1 na1_c + 1 thr_L_e	Identical	True	True
+ALAt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 h_e → 1 ala_L_c + 1 h_c	1 ala_L_e + 1 h_e → 1 ala_L_c + 1 h_c	Identical	True	True
+ALAt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 na1_e → 1 ala_L_c + 1 na1_c	1 ala_L_e + 1 na1_e → 1 ala_L_c + 1 na1_c	Identical	True	True
+ALAtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 h_c + 2 na1_e → 1 ala_L_c + 1 h_e + 2 na1_c	1 ala_L_e + 1 h_c + 2 na1_e → 1 ala_L_c + 1 h_e + 2 na1_c	Identical	True	True
+ALAyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 arg_L_c + 1 h_e → 1 ala_L_c + 1 arg_L_e + 1 h_c	1 ala_L_e + 1 arg_L_c + 1 h_e → 1 ala_L_c + 1 arg_L_e + 1 h_c	Identical	True	True
+ALCD2if	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 etoh_c + 1 nad_c → 1 acald_c + 2 h_c + 1 nadh_c	1 etoh_c + 1 nad_c → 1 acald_c + 2 h_c + 1 nadh_c	Identical	True	True
+ALCD2yf	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 etoh_c + 1 nadp_c → 1 acald_c + 2 h_c + 1 nadph_c	1 etoh_c + 1 nadp_c → 1 acald_c + 2 h_c + 1 nadph_c	Identical	True	True
+ALDD2x	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 acald_c + 1 h2o_c + 1 nad_c → 1 ac_c + 3 h_c + 1 nadh_c	1 acald_c + 1 h2o_c + 1 nad_c → 1 ac_c + 3 h_c + 1 nadh_c	Identical	True	True
+ALDD2xm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 acald_m + 1 h2o_m + 1 nad_m → 1 ac_m + 3 h_m + 1 nadh_m	1 acald_m + 1 h2o_m + 1 nad_m → 1 ac_m + 3 h_m + 1 nadh_m	Identical	True	True
+ALDD2y	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 acald_c + 1 h2o_c + 1 nadp_c → 1 ac_c + 3 h_c + 1 nadph_c	1 acald_c + 1 h2o_c + 1 nadp_c → 1 ac_c + 3 h_c + 1 nadph_c	Identical	True	True
+AMETt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 ahcys_m + 1 amet_c → 1 ahcys_c + 1 amet_m	1 ahcys_m + 1 amet_c → 1 ahcys_c + 1 amet_m	Identical	True	True
+APAT2rm	Shared	Biochemical	Beta-Alanine metabolism	Beta-Alanine metabolism		-100.0	100.0	-100.0	100.0	1 akg_m + 1 ala_B_m → 1 glu_L_m + 1 msa_m	1 akg_m + 1 ala_B_m → 1 glu_L_m + 1 msa_m	Identical	True	True
+ARABR	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 arab_L_c + 2 h_c + 1 nadph_c → 1 abt_c + 1 nadp_c	1 arab_L_c + 2 h_c + 1 nadph_c → 1 abt_c + 1 nadp_c	Identical	True	True
+ARGN	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 arg_L_c + 1 h2o_c → 1 orn_c + 1 urea_c	1 arg_L_c + 1 h2o_c → 1 orn_c + 1 urea_c	Identical	True	True
+ARGNm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 arg_L_m + 1 h2o_m → 1 orn_m + 1 urea_m	1 arg_L_m + 1 h2o_m → 1 orn_m + 1 urea_m	Identical	True	True
+ARGt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 na1_e → 1 arg_L_c + 1 na1_c	1 arg_L_e + 1 na1_e → 1 arg_L_c + 1 na1_c	Identical	True	True
+ARGtD	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 arg_L_e → 1 arg_L_c	1 arg_L_e → 1 arg_L_c	Identical	True	True
+ARGtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 arg_L_c + 1 h_m → 1 arg_L_m + 1 h_c	1 arg_L_c + 1 h_m → 1 arg_L_m + 1 h_c	Identical	True	True
+ASNS1	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	0.0	100.0	0.0	100.0	1 asp_L_c + 1 atp_c + 1 gln_L_c + 1 h2o_c → 1 amp_c + 1 asn_L_c + 1 glu_L_c + 2 h_c + 1 ppi_c	1 asp_L_c + 1 atp_c + 1 gln_L_c + 1 h2o_c → 1 amp_c + 1 asn_L_c + 1 glu_L_c + 2 h_c + 1 ppi_c	Identical	True	True
+ASPGLUm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 asp_L_m + 1 glu_L_c + 1 h_c → 1 asp_L_c + 1 glu_L_m + 1 h_m	1 asp_L_m + 1 glu_L_c + 1 h_c → 1 asp_L_c + 1 glu_L_m + 1 h_m	Identical	True	True
+ASPTA	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	-100.0	100.0	-100.0	100.0	1 akg_c + 1 asp_L_c → 1 glu_L_c + 1 oaa_c	1 akg_c + 1 asp_L_c → 1 glu_L_c + 1 oaa_c	Identical	True	True
+ASPTAm	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	-100.0	100.0	-100.0	100.0	1 akg_m + 1 asp_L_m → 1 glu_L_m + 1 oaa_m	1 akg_m + 1 asp_L_m → 1 glu_L_m + 1 oaa_m	Identical	True	True
+ATPM	Shared	Biochemical	ATPMaintenance	Exchange/demand reaction		1.07	50.0	0.0	100.0	1 atp_c + 1 h2o_c → 1 adp_c + 1 h_c + 1 pi_c	1 atp_c + 1 h2o_c → 1 adp_c + 2 h_c + 1 pi_c	Proton terms only	False	True
+ATPS4mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	1 adp_m + 4 h_i + 1 pi_m → 1 atp_m + 1 h2o_m + 3 h_m	1 adp_m + 2 h_c + 4 h_i + 1 pi_m → 1 atp_m + 1 h2o_m + 3 h_m	Proton terms only	True	True
+ATPtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 adp_c + 1 atp_m → 1 adp_m + 1 atp_c	1 adp_c + 1 atp_m → 1 adp_m + 1 atp_c	Identical	True	True
+BHMT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 glyb_c + 1 hcys_L_c → 1 dmgly_c + 1 met_L_c	1 glyb_c + 1 hcys_L_c → 1 dmgly_c + 1 met_L_c	Identical	True	True
+CAT2p	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 etoh_x + 1 h2o2_x → 1 acald_x + 2 h2o_x	1 etoh_x + 1 h2o2_x → 1 acald_x + 2 h2o_x	Identical	True	True
+CATm	Shared	Biochemical	ROS detoxification	ROS detoxification	Glutathione / ROS metabolism	0.0	100.0	0.0	100.0	2 h2o2_m → 2 h2o_m + 1 o2_m	2 h2o2_m → 2 h2o_m + 1 o2_m	Identical	True	True
+CATp	Shared	Biochemical	Miscellaneous	Miscellaneous		0.0	100.0	0.0	100.0	2 h2o2_x → 2 h2o_x + 1 o2_x	2 h2o2_x → 2 h2o_x + 1 o2_x	Identical	True	True
+CBPS	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		0.0	100.0	0.0	100.0	2 atp_c + 1 gln_L_c + 1 h2o_c + 1 hco3_c → 2 adp_c + 1 cbp_c + 1 glu_L_c + 2 h_c + 1 pi_c	2 atp_c + 1 gln_L_c + 1 h2o_c + 1 hco3_c → 2 adp_c + 1 cbp_c + 1 glu_L_c + 4 h_c + 1 pi_c	Proton terms only	True	True
+CBPSam	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	2 atp_m + 1 hco3_m + 1 nh4_m → 2 adp_m + 1 cbp_m + 2 h_m + 1 pi_m	2 atp_m + 1 hco3_m + 1 nh4_m → 2 adp_m + 1 cbp_m + 4 h_m + 1 pi_m	Proton terms only	True	True
+CHLtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 chol_c → 1 chol_m	1 chol_c → 1 chol_m	Identical	False	True
+CHOLD2m	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 chol_m + 1 fad_m + 1 h_m → 1 betald_m + 1 fadh2_m	1 chol_m + 1 fad_m + 2 h_m → 1 betald_m + 1 fadh2_m	Proton terms only	True	True
+CITRtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 citr_L_m → 1 citr_L_c	1 citr_L_m → 1 citr_L_c	Identical	True	True
+CITtam	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 cit_c + 1 mal_L_m → 1 cit_m + 1 mal_L_c	1 cit_c + 1 mal_L_m → 1 cit_m + 1 mal_L_c	Identical	False	True
+CITtbm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 cit_c + 1 pep_m → 1 cit_m + 1 pep_c	1 cit_c + 1 pep_m → 1 cit_m + 1 pep_c	Identical	False	True
+CK	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 atp_m + 1 creat_m → 1 adp_m + 1 h_m + 1 pcreat_m	1 atp_m + 1 creat_m → 1 adp_m + 2 h_m + 1 pcreat_m	Proton terms only	True	True
+CKc	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 atp_c + 1 creat_c → 1 adp_c + 1 h_c + 1 pcreat_c	1 atp_c + 1 creat_c → 1 adp_c + 2 h_c + 1 pcreat_c	Proton terms only	True	True
+CO2ter	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	-100.0	100.0	1 co2_c → 1 co2_r	1 co2_c → 1 co2_r	Identical	False	True
+CO2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 co2_c → 1 co2_m	1 co2_c → 1 co2_m	Identical	False	True
+CO2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 co2_c → 1 co2_x	1 co2_c → 1 co2_x	Identical	False	True
+COAtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 coa_c → 1 coa_m	1 coa_c → 1 coa_m	Identical	False	True
+CREATtmdiffir	Shared	Transport / translocation	Exchanges	Urea cycle	Urea cycle	-50.0	50.0	0.0	100.0	1 creat_c → 1 creat_m	1 creat_c → 1 creat_m	Identical	False	True
+CSm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 accoa_m + 1 h2o_m + 1 oaa_m → 1 cit_m + 1 coa_m + 1 h_m	1 accoa_m + 1 h2o_m + 1 oaa_m → 1 cit_m + 1 coa_m + 1 h_m	Identical	True	True
+CTPS1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		0.0	100.0	0.0	100.0	1 atp_c + 1 nh4_c + 1 utp_c → 1 adp_c + 1 ctp_c + 2 h_c + 1 pi_c	1 atp_c + 1 nh4_c + 1 utp_c → 1 adp_c + 1 ctp_c + 3 h_c + 1 pi_c	Proton terms only	True	True
+CTPS2	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		0.0	100.0	0.0	100.0	1 atp_c + 1 gln_L_c + 1 h2o_c + 1 utp_c → 1 adp_c + 1 ctp_c + 1 glu_L_c + 2 h_c + 1 pi_c	1 atp_c + 1 gln_L_c + 1 h2o_c + 1 utp_c → 1 adp_c + 1 ctp_c + 1 glu_L_c + 3 h_c + 1 pi_c	Proton terms only	True	True
+CYOOm2i	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	4 focytC_m + 8 h_m + 1 o2_m → 4 ficytC_m + 2 h2o_m + 4 h_i	4 focytC_m + 8 h_m + 1 o2_m → 4 ficytC_m + 2 h2o_m + 4 h_i	Identical	True	True
+CYOR_u10mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	0.0	0.0	100.0	2 ficytC_m + 2 h_m + 1 q10h2_m → 2 focytC_m + 4 h_i + 1 q10_m	2 ficytC_m + 2 h_m + 1 q10h2_m → 2 focytC_m + 4 h_i + 1 q10_m	Identical	False	True
+CYSO	Shared	Biochemical	VitaminDMetabolism	Taurine and hypotaurine metabolism		0.0	100.0	0.0	100.0	1 cys_L_c + 1 o2_c → 1 3sala_c + 1 h_c	1 cys_L_c + 1 o2_c → 1 3sala_c + 1 h_c	Identical	True	True
+CYSTA	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	-100.0	100.0	-100.0	100.0	1 akg_c + 1 cys_L_c → 1 glu_L_c + 1 mercppyr_c	1 akg_c + 1 cys_L_c → 1 glu_L_c + 1 mercppyr_c	Identical	True	True
+D3AIBTm	Shared	Biochemical	Pyrimidine catabolism	Pyrimidine catabolism		-100.0	100.0	-100.0	100.0	1 3aib_D_m + 1 pyr_m → 1 2mop_m + 1 ala_L_m	1 3aib_D_m + 1 pyr_m → 1 2mop_m + 1 ala_L_m	Identical	True	True
+DMGDHm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 dmgly_m + 1 fad_m + 1 h2o_m + 1 h_m → 1 fadh2_m + 1 fald_m + 1 sarcs_m	1 dmgly_m + 1 fad_m + 1 h2o_m + 2 h_m → 1 fadh2_m + 1 fald_m + 1 sarcs_m	Proton terms only	True	True
+DMGtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 dmgly_c → 1 dmgly_m	1 dmgly_c → 1 dmgly_m	Identical	False	True
+DOPAMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 dopa_c → 1 3moxtyr_c + 1 ahcys_c + 2 h_c	1 amet_c + 1 dopa_c → 1 3moxtyr_c + 1 ahcys_c + 2 h_c	Identical	True	True
+DPGM	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 13dpg_c → 1 23dpg_c + 1 h_c	1 13dpg_c → 1 23dpg_c + 1 h_c	Identical	True	True
+DPGase	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 23dpg_c + 1 h2o_c → 1 3pg_c + 1 pi_c	1 23dpg_c + 1 h2o_c → 1 3pg_c + 1 pi_c	Identical	True	True
+DRPA	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 2dr5p_c → 1 acald_c + 1 g3p_c	1 2dr5p_c → 1 acald_c + 1 g3p_c	Identical	True	True
+EHGLAT2m	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	0.0	100.0	0.0	100.0	1 e4hglu_m + 1 oaa_m → 1 4h2oglt_m + 1 asp_L_m	1 e4hglu_m + 1 oaa_m → 1 4h2oglt_m + 1 asp_L_m	Identical	True	True
+EHGLATm	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	0.0	100.0	0.0	100.0	1 akg_m + 1 e4hglu_m → 1 4h2oglt_m + 1 glu_L_m	1 akg_m + 1 e4hglu_m → 1 4h2oglt_m + 1 glu_L_m	Identical	True	True
+ENO	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 2pg_c → 1 h2o_c + 1 pep_c	1 2pg_c → 1 h2o_c + 1 pep_c	Identical	True	True
+ETOHMO	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 etoh_c + 2 h_c + 1 nadph_c + 1 o2_c → 1 acald_c + 2 h2o_c + 1 nadp_c	1 etoh_c + 2 h_c + 1 nadph_c + 1 o2_c → 1 acald_c + 2 h2o_c + 1 nadp_c	Identical	True	True
+ETOHtx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 etoh_c → 1 etoh_x	1 etoh_c → 1 etoh_x	Identical	False	True
+EX_CE1935_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 CE1935_e → 	1 CE1935_e → 	Identical	False	True
+EX_CE1936_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 CE1936_e → 	1 CE1936_e → 	Identical	False	True
+EX_CE1939_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 CE1939_e → 	1 CE1939_e → 	Identical	False	True
+EX_CE1940_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 CE1940_e → 	1 CE1940_e → 	Identical	False	True
+EX_CE1943_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 CE1943_e → 	1 CE1943_e → 	Identical	False	True
+EX_ac_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 ac_e → 	1 ac_e → 	Identical	False	True
+EX_akg_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 akg_e → 	1 akg_e → 	Identical	False	True
+EX_ala_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 ala_L_e → 	1 ala_L_e → 	Identical	False	True
+EX_arg_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 arg_L_e → 	1 arg_L_e → 	Identical	False	True
+EX_gln_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 gln_L_e → 	1 gln_L_e → 	Identical	False	True
+EX_gly_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 gly_e → 	1 gly_e → 	Identical	False	True
+EX_h2o2_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 h2o2_e → 	1 h2o2_e → 	Identical	False	True
+EX_h2o_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 h2o_e → 	1 h2o_e → 	Identical	False	True
+EX_h_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 h_e → 	1 h_e → 	Identical	False	True
+EX_lac_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 lac_L_e → 	1 lac_L_e → 	Identical	False	True
+EX_met_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 met_L_e → 	1 met_L_e → 	Identical	False	True
+EX_na1_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 na1_e → 	1 na1_e → 	Identical	False	True
+EX_nh4_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 nh4_e → 	1 nh4_e → 	Identical	False	True
+EX_o2_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 o2_e → 	1 o2_e → 	Identical	False	True
+EX_o2s_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 o2s_e → 	1 o2s_e → 	Identical	False	True
+EX_orn_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 orn_e → 	1 orn_e → 	Identical	False	True
+EX_ptrc_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 ptrc_e → 	1 ptrc_e → 	Identical	False	True
+EX_pyr_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 pyr_e → 	1 pyr_e → 	Identical	False	True
+EX_ser_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 ser_L_e → 	1 ser_L_e → 	Identical	False	True
+EX_spmd_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 spmd_e → 	1 spmd_e → 	Identical	False	True
+EX_sprm_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		0.0	50.0	-100.0	100.0	1 sprm_e → 	1 sprm_e → 	Identical	False	True
+EX_thr_L_e	Shared	Exchange / demand	ExchangeReaction	Exchange/demand reaction		-20.0	50.0	-100.0	100.0	1 thr_L_e → 	1 thr_L_e → 	Identical	False	True
+FADH2ETC	Shared	Biochemical	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	1 fadh2_m + 1 q10_m → 1 fad_m + 1 h_m + 1 q10h2_m	1 fadh2_m + 1 q10_m → 1 fad_m + 2 h_m + 1 q10h2_m	Proton terms only	True	True
+FALDtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 fald_m → 1 fald_c	1 fald_m → 1 fald_c	Identical	False	True
+FBA	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 fdp_c → 1 dhap_c + 1 g3p_c	1 fdp_c → 1 dhap_c + 1 g3p_c	Identical	True	True
+FBP	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 fdp_c + 1 h2o_c → 1 f6p_c + 1 pi_c	1 fdp_c + 1 h2o_c → 1 f6p_c + 1 pi_c	Identical	True	True
+FUM	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	0.0	-100.0	100.0	1 fum_c + 1 h2o_c → 1 mal_L_c	1 fum_c + 1 h2o_c → 1 mal_L_c	Identical	False	True
+FUMSO3tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 so3_m → 1 fum_m + 1 so3_c	1 fum_c + 1 so3_m → 1 fum_m + 1 so3_c	Identical	True	True
+FUMSO4tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 so4_m → 1 fum_m + 1 so4_c	1 fum_c + 1 so4_m → 1 fum_m + 1 so4_c	Identical	True	True
+FUMTSULtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 tsul_m → 1 fum_m + 1 tsul_c	1 fum_c + 1 tsul_m → 1 fum_m + 1 tsul_c	Identical	True	True
+FUMm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	0.0	-100.0	100.0	1 fum_m + 1 h2o_m → 1 mal_L_m	1 fum_m + 1 h2o_m → 1 mal_L_m	Identical	False	True
+FUMtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 pi_m → 1 fum_m + 1 pi_c	1 fum_c + 1 pi_m → 1 fum_m + 1 pi_c	Identical	True	True
+G3PD1	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	-100.0	100.0	-100.0	100.0	1 glyc3p_c + 1 nad_c → 1 dhap_c + 2 h_c + 1 nadh_c	1 glyc3p_c + 1 nad_c → 1 dhap_c + 2 h_c + 1 nadh_c	Identical	True	True
+G3PD2m	Shared	Transport / translocation	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 fad_m + 1 glyc3p_c + 1 h_c → 1 dhap_c + 1 fadh2_m	1 fad_m + 1 glyc3p_c + 2 h_c → 1 dhap_c + 1 fadh2_m	Proton terms only	True	True
+G5SDym	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 glu5p_m + 2 h_m + 1 nadph_m → 1 glu5sa_m + 1 nadp_m + 1 pi_m	1 glu5p_m + 2 h_m + 1 nadph_m → 1 glu5sa_m + 1 nadp_m + 1 pi_m	Identical	True	True
+G6PDA	Shared	Biochemical	Aminosugar metabolism	Aminosugar metabolism		0.0	100.0	0.0	100.0	1 gam6p_c + 1 h2o_c → 1 f6p_c + 1 nh4_c	1 gam6p_c + 1 h2o_c → 1 f6p_c + 1 nh4_c	Identical	True	True
+G6PDH1rer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 g6p_r + 1 nad_r → 1 6pgl_r + 2 h_r + 1 nadh_r	1 g6p_r + 1 nad_r → 1 6pgl_r + 2 h_r + 1 nadh_r	Identical	True	True
+G6PDH2c	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	3 g6p_c + 3 nadp_c → 3 6pgl_c + 6 h_c + 3 nadph_c	3 g6p_c + 3 nadp_c → 3 6pgl_c + 6 h_c + 3 nadph_c	Identical	True	True
+G6PDH2r	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 g6p_c + 1 nadp_c → 1 6pgl_c + 2 h_c + 1 nadph_c	1 g6p_c + 1 nadp_c → 1 6pgl_c + 2 h_c + 1 nadph_c	Identical	True	True
+G6PDH2rer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 g6p_r + 1 nadp_r → 1 6pgl_r + 2 h_r + 1 nadph_r	1 g6p_r + 1 nadp_r → 1 6pgl_r + 2 h_r + 1 nadph_r	Identical	True	True
+G6Pter	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		-100.0	100.0	-100.0	100.0	1 g6p_c → 1 g6p_r	1 g6p_c → 1 g6p_r	Identical	True	True
+GACMTRc	Shared	Biochemical	TyrosineMetabolism	Urea cycle	Tyrosine metabolism | Urea cycle	-100.0	100.0	-100.0	100.0	1 amet_c + 1 gudac_c → 1 ahcys_c + 1 creat_c + 2 h_c	1 amet_c + 1 gudac_c → 1 ahcys_c + 1 creat_c + 2 h_c	Identical	True	True
+GAPD	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 g3p_c + 1 nad_c + 1 pi_c → 1 13dpg_c + 2 h_c + 1 nadh_c	1 g3p_c + 1 nad_c + 1 pi_c → 1 13dpg_c + 2 h_c + 1 nadh_c	Identical	True	True
+GCC2am	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 gly_m + 1 h_m + 1 lpam_m → 1 alpam_m + 1 co2_m	1 gly_m + 1 h_m + 1 lpam_m → 1 alpam_m + 1 co2_m	Identical	True	True
+GCC2bim	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 alpam_m + 1 thf_m → 1 dhlam_m + 1 mlthf_m + 1 nh4_m	1 alpam_m + 1 thf_m → 1 dhlam_m + 1 mlthf_m + 1 nh4_m	Identical	True	True
+GCC2cm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 dhlam_m + 1 nad_m → 2 h_m + 1 lpam_m + 1 nadh_m	1 dhlam_m + 1 nad_m → 2 h_m + 1 lpam_m + 1 nadh_m	Identical	True	True
+GCCam	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 gly_m + 1 h_m + 1 lpro_m → 1 alpro_m + 1 co2_m	1 gly_m + 1 h_m + 1 lpro_m → 1 alpro_m + 1 co2_m	Identical	True	True
+GCCbim	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 alpro_m + 1 thf_m → 1 dhlpro_m + 1 mlthf_m + 1 nh4_m	1 alpro_m + 1 thf_m → 1 dhlpro_m + 1 mlthf_m + 1 nh4_m	Identical	True	True
+GCCcm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 dhlpro_m + 1 nad_m → 1 h_m + 1 lpro_m + 1 nadh_m	1 dhlpro_m + 1 nad_m → 1 h_m + 1 lpro_m + 1 nadh_m	Identical	True	True
+GF6PTA	Shared	Biochemical	Aminosugar metabolism	Aminosugar metabolism		0.0	100.0	0.0	100.0	1 f6p_c + 1 gln_L_c → 1 gam6p_c + 1 glu_L_c	1 f6p_c + 1 gln_L_c → 1 gam6p_c + 1 glu_L_c	Identical	True	True
+GHMT2r	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 ser_L_c + 1 thf_c → 1 gly_c + 1 h2o_c + 1 mlthf_c	1 ser_L_c + 1 thf_c → 1 gly_c + 1 h2o_c + 1 mlthf_c	Identical	True	True
+GHMT2rm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 ser_L_m + 1 thf_m → 1 gly_m + 1 h2o_m + 1 mlthf_m	1 ser_L_m + 1 thf_m → 1 gly_m + 1 h2o_m + 1 mlthf_m	Identical	True	True
+GK1	Shared	Biochemical	Transport0x2CMitochondrial	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 gmp_c + 1 h_c → 1 adp_c + 1 gdp_c	1 atp_c + 1 gmp_c → 1 adp_c + 1 gdp_c	Proton terms only	True	True
+GLNALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 gln_L_e + 1 na1_e → 1 ala_L_e + 1 gln_L_c + 1 na1_c	1 ala_L_c + 1 gln_L_e + 1 na1_e → 1 ala_L_e + 1 gln_L_c + 1 na1_c	Identical	True	True
+GLNS	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 atp_c + 1 glu_L_c + 1 nh4_c → 1 adp_c + 1 gln_L_c + 1 h_c + 1 pi_c	1 atp_c + 1 glu_L_c + 1 nh4_c → 1 adp_c + 1 gln_L_c + 2 h_c + 1 pi_c	Proton terms only	True	True
+GLNSERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 na1_e + 1 ser_L_c → 1 gln_L_c + 1 na1_c + 1 ser_L_e	1 gln_L_e + 1 na1_e + 1 ser_L_c → 1 gln_L_c + 1 na1_c + 1 ser_L_e	Identical	True	True
+GLNTHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 na1_e + 1 thr_L_c → 1 gln_L_c + 1 na1_c + 1 thr_L_e	1 gln_L_e + 1 na1_e + 1 thr_L_c → 1 gln_L_c + 1 na1_c + 1 thr_L_e	Identical	True	True
+GLNt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 na1_e → 1 gln_L_c + 1 na1_c	1 gln_L_e + 1 na1_e → 1 gln_L_c + 1 na1_c	Identical	True	True
+GLNtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_e + 1 h_c + 2 na1_e → 1 gln_L_c + 1 h_e + 2 na1_c	1 gln_L_e + 1 h_c + 2 na1_e → 1 gln_L_c + 1 h_e + 2 na1_c	Identical	True	True
+GLNtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 gln_L_c → 1 gln_L_m	1 gln_L_c → 1 gln_L_m	Identical	False	True
+GLNyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 gln_L_e + 1 h_e → 1 arg_L_e + 1 gln_L_c + 1 h_c	1 arg_L_c + 1 gln_L_e + 1 h_e → 1 arg_L_e + 1 gln_L_c + 1 h_c	Identical	True	True
+GLU5Km	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 atp_m + 1 glu_L_m → 1 adp_m + 1 glu5p_m	1 atp_m + 1 glu_L_m → 1 adp_m + 1 glu5p_m + 1 h_m	Proton terms only	True	True
+GLUDC	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 glu_L_c + 1 h_c → 1 4abut_c + 1 co2_c	1 glu_L_c + 1 h_c → 1 4abut_c + 1 co2_c	Identical	True	True
+GLUDxm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	-100.0	100.0	-100.0	100.0	1 glu_L_m + 1 h2o_m + 1 nad_m → 1 akg_m + 2 h_m + 1 nadh_m + 1 nh4_m	1 glu_L_m + 1 h2o_m + 1 nad_m → 1 akg_m + 2 h_m + 1 nadh_m + 1 nh4_m	Identical	True	True
+GLUDym	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	-100.0	100.0	-100.0	100.0	1 glu_L_m + 1 h2o_m + 1 nadp_m → 1 akg_m + 2 h_m + 1 nadph_m + 1 nh4_m	1 glu_L_m + 1 h2o_m + 1 nadp_m → 1 akg_m + 2 h_m + 1 nadph_m + 1 nh4_m	Identical	True	True
+GLUNm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 gln_L_m + 1 h2o_m → 1 glu_L_m + 1 nh4_m	1 gln_L_m + 1 h2o_m → 1 glu_L_m + 1 nh4_m	Identical	True	True
+GLUPRT	Shared	Biochemical	Purine synthesis	Purine synthesis	Purine metabolism	0.0	100.0	0.0	100.0	1 gln_L_c + 1 h2o_c + 1 prpp_c → 1 glu_L_c + 1 h_c + 1 ppi_c + 1 pram_c	1 gln_L_c + 1 h2o_c + 1 prpp_c → 1 glu_L_c + 1 h_c + 1 ppi_c + 1 pram_c	Identical	True	True
+GLUt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 glu_L_c + 1 h_c → 1 glu_L_m + 1 h_m	1 glu_L_c + 1 h_c → 1 glu_L_m + 1 h_m	Identical	True	True
+GLYAMDTRc	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	-100.0	100.0	-100.0	100.0	1 arg_L_c + 1 gly_c → 1 gudac_c + 1 orn_c	1 arg_L_c + 1 gly_c → 1 gudac_c + 1 orn_c	Identical	True	True
+GLYATm	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 accoa_m + 1 gly_m → 1 2aobut_m + 1 coa_m	1 accoa_m + 1 gly_m → 1 2aobut_m + 1 coa_m	Identical	True	True
+GLYSNAT5tc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gly_e + 1 h_c + 1 na1_e → 1 gly_c + 1 h_e + 1 na1_c	1 gly_e + 1 h_c + 1 na1_e → 1 gly_c + 1 h_e + 1 na1_c	Identical	True	True
+GLYVESSEC	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 atp_c + 1 gly_c + 1 h2o_c → 1 adp_c + 1 gly_e + 1 h_c + 1 pi_c	1 atp_c + 1 gly_c + 1 h2o_c → 1 adp_c + 1 gly_e + 2 h_c + 1 pi_c	Proton terms only	True	True
+GLYt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gly_e + 1 h_e → 1 gly_c + 1 h_c	1 gly_e + 1 h_e → 1 gly_c + 1 h_c	Identical	True	True
+GLYt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_e + 1 na1_e → 1 gly_c + 1 na1_c	1 gly_e + 1 na1_e → 1 gly_c + 1 na1_c	Identical	True	True
+GLYtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 gly_c → 1 gly_m	1 gly_c → 1 gly_m	Identical	False	True
+GLYtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 gly_c → 1 gly_x	1 gly_c → 1 gly_x	Identical	False	True
+GMPS2	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		0.0	100.0	0.0	100.0	1 atp_c + 1 gln_L_c + 1 h2o_c + 1 xmp_c → 1 amp_c + 1 glu_L_c + 1 gmp_c + 3 h_c + 1 ppi_c	1 atp_c + 1 gln_L_c + 1 h2o_c + 1 xmp_c → 1 amp_c + 1 glu_L_c + 1 gmp_c + 3 h_c + 1 ppi_c	Identical	True	True
+GND	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 6pgc_c + 1 nadp_c → 1 co2_c + 1 h_c + 1 nadph_c + 1 ru5p_D_c	1 6pgc_c + 1 nadp_c → 1 co2_c + 1 h_c + 1 nadph_c + 1 ru5p_D_c	Identical	True	True
+GNDc	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	3 6pgc_c + 3 nadp_c → 3 co2_c + 3 h_c + 3 nadph_c + 3 ru5p_D_c	3 6pgc_c + 3 nadp_c → 3 co2_c + 3 h_c + 3 nadph_c + 3 ru5p_D_c	Identical	True	True
+GNDer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 6pgc_r + 1 nadp_r → 1 co2_r + 1 h_r + 1 nadph_r + 1 ru5p_D_r	1 6pgc_r + 1 nadp_r → 1 co2_r + 1 h_r + 1 nadph_r + 1 ru5p_D_r	Identical	True	True
+GNMT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 amet_c + 1 gly_c → 1 ahcys_c + 2 h_c + 1 sarcs_c	1 amet_c + 1 gly_c → 1 ahcys_c + 2 h_c + 1 sarcs_c	Identical	True	True
+GTHRDt	Shared	Transport / translocation	Exchanges	Glutathione metabolism	Glutathione / ROS metabolism	0.0	50.0	0.0	100.0	1 atp_c + 1 gthrd_c + 1 h2o_c → 1 adp_c + 1 gthrd_m + 1 h_c + 1 pi_c	1 atp_c + 1 gthrd_c + 1 h2o_c → 1 adp_c + 1 gthrd_m + 2 h_c + 1 pi_c	Proton terms only	False	True
+H2CO3D	Shared	Biochemical	Miscellaneous	Miscellaneous		-100.0	100.0	-100.0	100.0	1 co2_c + 1 h2o_c → 1 h_c + 1 hco3_c	1 co2_c + 1 h2o_c → 1 h_c + 1 hco3_c	Identical	True	True
+H2CO3Dm	Shared	Biochemical	Miscellaneous	Miscellaneous		0.0	100.0	0.0	100.0	1 co2_m + 1 h2o_m → 1 h_m + 1 hco3_m	1 co2_m + 1 h2o_m → 1 h_m + 1 hco3_m	Identical	True	True
+H2O2syn	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	0.0	0.0	100.0	2 h_c + 1 nadph_c + 1 o2_c → 1 h2o2_c + 1 nadp_c	2 h_c + 1 nadph_c + 1 o2_c → 1 h2o2_c + 1 nadp_c	Identical	False	True
+H2O2t	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 h2o2_e → 1 h2o2_c	1 h2o2_e → 1 h2o2_c	Identical	False	True
+H2O2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 h2o2_c → 1 h2o2_m	1 h2o2_c → 1 h2o2_m	Identical	False	True
+H2O2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		0.0	50.0	-100.0	100.0	1 h2o2_c → 1 h2o2_x	1 h2o2_c → 1 h2o2_x	Identical	False	True
+H2Ot	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h2o_e → 1 h2o_c	1 h2o_e → 1 h2o_c	Identical	True	True
+H2Oter	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	-100.0	100.0	1 h2o_c → 1 h2o_r	1 h2o_c → 1 h2o_r	Identical	False	True
+H2Otm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 h2o_c → 1 h2o_m	1 h2o_c → 1 h2o_m	Identical	True	True
+H2Otp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		0.0	50.0	-100.0	100.0	1 h2o_c → 1 h2o_x	1 h2o_c → 1 h2o_x	Identical	False	True
+HEX1	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 atp_c + 1 glc_D_c → 1 adp_c + 1 g6p_c + 1 h_c	1 atp_c + 1 glc_D_c → 1 adp_c + 1 g6p_c + 2 h_c	Proton terms only	True	True
+HISDC	Shared	Biochemical	Histidine metabolism	Histidine metabolism		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_c → 1 co2_c + 1 hista_c	1 h_c + 1 his_L_c → 1 co2_c + 1 hista_c	Identical	True	True
+HMR_0478	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	0.0	100.0	0.0	100.0	1 dhap_c + 2 h_c + 1 nadph_c → 1 glyc3p_c + 1 nadp_c	1 dhap_c + 2 h_c + 1 nadph_c → 1 glyc3p_c + 1 nadp_c	Identical	True	True
+HMR_0482	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	-100.0	0.0	-100.0	0.0	1 dhap_c + 1 fadh2_c → 1 fad_c + 1 glyc3p_c + 1 h_c	1 dhap_c + 1 fadh2_c → 1 fad_c + 1 glyc3p_c + 2 h_c	Proton terms only	True	True
+HMR_3831	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 asp_L_c → 1 fum_c + 1 nh4_c	1 asp_L_c → 1 fum_c + 1 nh4_c	Identical	True	True
+HMR_3864	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 3sala_m + 1 glu_L_c + 1 h_c → 1 3sala_c + 1 glu_L_m + 1 h_m	1 3sala_m + 1 glu_L_c + 1 h_c → 1 3sala_c + 1 glu_L_m + 1 h_m	Identical	True	True
+HMR_3915	Shared	Biochemical	ArginineAndProlineMetabolism	Methionine and cysteine metabolism	Arginine / proline metabolism | Methionine / cysteine	0.0	100.0	0.0	100.0	1 amet_c + 1 thf_c → 1 5mthf_c + 1 ahcys_c + 2 h_c	1 amet_c + 1 thf_c → 1 5mthf_c + 1 ahcys_c + 2 h_c	Identical	True	True
+HMR_3966	Shared	Biochemical	Transport0x2CExtracellular	Nucleotide metabolism		0.0	100.0	0.0	100.0	1 atp_m + 1 h2o_m → 1 amp_m + 2 h_m + 1 ppi_m	1 atp_m + 1 h2o_m → 1 amp_m + 2 h_m + 1 ppi_m	Identical	True	True
+HMR_4261	Shared	Biochemical	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 atp_c + 1 dnad_c + 1 nh4_c → 1 amp_c + 2 h_c + 1 nad_c + 1 ppi_c	1 atp_c + 1 dnad_c + 1 nh4_c → 1 amp_c + 2 h_c + 1 nad_c + 1 ppi_c	Identical	True	True
+HMR_4270	Shared	Biochemical	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 h2o_c + 1 nadp_c → 1 nad_c + 1 pi_c	1 h2o_c + 1 nadp_c → 1 nad_c + 1 pi_c	Identical	True	True
+HMR_4592	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	2 h_c + 1 nadph_c + 1 xyl_D_c → 1 nadp_c + 1 xylt_c	2 h_c + 1 nadph_c + 1 xyl_D_c → 1 nadp_c + 1 xylt_c	Identical	True	True
+HMR_4696	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 chol_c + 1 nad_c → 1 betald_c + 2 h_c + 1 nadh_c	1 chol_c + 1 nad_c → 1 betald_c + 2 h_c + 1 nadh_c	Identical	True	True
+HMR_4700	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 fald_c + 2 h_c + 1 nadph_c + 1 sarcs_c → 1 dmgly_c + 1 h2o_c + 1 nadp_c	1 fald_c + 2 h_c + 1 nadph_c + 1 sarcs_c → 1 dmgly_c + 1 h2o_c + 1 nadp_c	Identical	True	True
+HMR_4701	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 ahcys_c + 1 dmgly_c + 2 h_c → 1 amet_c + 1 sarcs_c	1 ahcys_c + 1 dmgly_c + 2 h_c → 1 amet_c + 1 sarcs_c	Identical	True	True
+HMR_4777	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	0.0	100.0	0.0	100.0	1 akg_m + 1 o2_m + 1 pro_L_m → 1 4hpro_LT_m + 1 co2_m + 1 succ_m	1 akg_m + 1 o2_m + 1 pro_L_m → 1 4hpro_LT_m + 1 co2_m + 1 succ_m	Identical	True	True
+HMR_6511	Shared	Biochemical	Vitamin B2 metabolism	Vitamin B2 metabolism		0.0	100.0	0.0	100.0	1 fad_c + 3 h_c + 1 nadph_c → 1 fadh2_c + 1 nadp_c	1 fad_c + 4 h_c + 1 nadph_c → 1 fadh2_c + 1 nadp_c	Proton terms only	True	True
+HMR_6515	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 mercppyr_c + 1 so3_c → 1 pyr_c + 1 tsul_c	1 mercppyr_c + 1 so3_c → 1 pyr_c + 1 tsul_c	Identical	True	True
+HMR_6755	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		-100.0	100.0	-100.0	100.0	1 34dhoxmand_c + 1 amet_c → 1 3mox4hoxm_c + 1 ahcys_c + 2 h_c	1 34dhoxmand_c + 1 amet_c → 1 3mox4hoxm_c + 1 ahcys_c + 2 h_c	Identical	True	True
+HMR_6770	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		0.0	100.0	0.0	100.0	1 h2o_c + 1 o2_c + 1 tyr_L_c → 1 34hpp_c + 1 h2o2_c + 1 nh4_c	1 h2o_c + 1 o2_c + 1 tyr_L_c → 1 34hpp_c + 1 h2o2_c + 1 nh4_c	Identical	True	True
+HMR_6975	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 peplys_c → 1 M00213_c + 1 ahcys_c	1 amet_c + 1 peplys_c → 1 M00213_c + 1 ahcys_c	Identical	True	True
+HMR_6976	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	0.0	100.0	0.0	100.0	1 M00213_c + 1 amet_c → 1 Ndmelys_c + 1 ahcys_c	1 M00213_c + 1 amet_c → 1 Ndmelys_c + 1 ahcys_c	Identical	True	True
+HMR_6977	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	0.0	100.0	0.0	100.0	1 Ndmelys_c + 1 amet_c → 1 Ntmelys_c + 1 ahcys_c	1 Ndmelys_c + 1 amet_c → 1 Ntmelys_c + 1 ahcys_c	Identical	True	True
+HMR_7748	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 M01389_c → 1 g6p_c	1 M01389_c → 1 g6p_c	Identical	True	True
+HMR_7749	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 M01389_c → 1 f6p_c	1 M01389_c → 1 f6p_c	Identical	True	True
+HMR_8585	Shared	Biochemical	Starch and sucrose metabolism	Starch and sucrose metabolism		0.0	100.0	0.0	100.0	1 13dpg_c + 1 g1p_c → 1 3pg_c + 1 M01966_c + 1 h_c	1 13dpg_c + 1 g1p_c → 1 3pg_c + 1 M01966_c + 1 h_c	Identical	True	True
+HMR_9605	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 h_c + 1 na1_e → 1 ala_L_c + 1 h_e + 1 na1_c	1 ala_L_e + 1 h_c + 1 na1_e → 1 ala_L_c + 1 h_e + 1 na1_c	Identical	True	True
+HMR_9802	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 gln_L_c + 1 h2o_c → 1 glu_L_c + 1 nh4_c	1 gln_L_c + 1 h2o_c → 1 glu_L_c + 1 nh4_c	Identical	True	True
+HPYRtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 hpyr_c → 1 hpyr_x	1 hpyr_c → 1 hpyr_x	Identical	False	True
+Htmi	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_i → 1 h_m	1 h_i → 1 h_m	Identical	True	True
+Htr	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	-100.0	100.0	1 h_c → 1 h_r	1 h_c → 1 h_r	Identical	False	True
+Htx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 h_c → 1 h_x	1 h_c → 1 h_x	Identical	False	True
+ICDHxm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 icit_m + 1 nad_m → 1 akg_m + 1 co2_m + 1 h_m + 1 nadh_m	1 icit_m + 1 nad_m → 1 akg_m + 1 co2_m + 1 h_m + 1 nadh_m	Identical	True	True
+ICDHy	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 icit_c + 1 nadp_c → 1 akg_c + 1 co2_c + 1 h_c + 1 nadph_c	1 icit_c + 1 nadp_c → 1 akg_c + 1 co2_c + 1 h_c + 1 nadph_c	Identical	True	True
+ICDHyp	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 icit_x + 1 nadp_x → 1 akg_x + 1 co2_x + 1 h_x + 1 nadph_x	1 icit_x + 1 nadp_x → 1 akg_x + 1 co2_x + 1 h_x + 1 nadph_x	Identical	True	True
+ICDHyrm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 icit_m + 1 nadp_m → 1 akg_m + 1 co2_m + 1 h_m + 1 nadph_m	1 icit_m + 1 nadp_m → 1 akg_m + 1 co2_m + 1 h_m + 1 nadph_m	Identical	True	True
+ILETA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_c + 1 ile_L_c → 1 3mop_c + 1 glu_L_c	1 akg_c + 1 ile_L_c → 1 3mop_c + 1 glu_L_c	Identical	True	True
+ILETAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_m + 1 ile_L_m → 1 3mop_m + 1 glu_L_m	1 akg_m + 1 ile_L_m → 1 3mop_m + 1 glu_L_m	Identical	True	True
+ILEt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 ile_L_c → 1 ile_L_m	1 ile_L_c → 1 ile_L_m	Identical	False	True
+KYN3OX	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	0.0	100.0	0.0	100.0	1 Lkynr_c + 2 h_c + 1 nadph_c + 1 o2_c → 1 h2o_c + 1 hLkynr_c + 1 nadp_c	1 Lkynr_c + 2 h_c + 1 nadph_c + 1 o2_c → 1 h2o_c + 1 hLkynr_c + 1 nadp_c	Identical	True	True
+KYNAKGAT	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	0.0	100.0	0.0	100.0	1 Lkynr_c + 1 akg_c → 1 4aphdob_c + 1 glu_L_c	1 Lkynr_c + 1 akg_c → 1 4aphdob_c + 1 glu_L_c	Identical	True	True
+LACLt	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	0.0	100.0	1 lac_L_x → 1 lac_L_c	1 lac_L_x → 1 lac_L_c	Identical	False	True
+LCYSTAT	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	-100.0	100.0	-100.0	100.0	1 Lcyst_c + 1 akg_c → 1 3spyr_c + 1 glu_L_c	1 Lcyst_c + 1 akg_c → 1 3spyr_c + 1 glu_L_c	Identical	True	True
+LDH_L	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 lac_L_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 pyr_c	1 lac_L_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 pyr_c	Identical	True	True
+LEUTA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_c + 1 leu_L_c → 1 4mop_c + 1 glu_L_c	1 akg_c + 1 leu_L_c → 1 4mop_c + 1 glu_L_c	Identical	True	True
+LEUTAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_m + 1 leu_L_m → 1 4mop_m + 1 glu_L_m	1 akg_m + 1 leu_L_m → 1 4mop_m + 1 glu_L_m	Identical	True	True
+LEUt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 leu_L_c → 1 leu_L_m	1 leu_L_c → 1 leu_L_m	Identical	False	True
+LYStm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 h_m + 1 lys_L_c → 1 h_c + 1 lys_L_m	1 h_m + 1 lys_L_c → 1 h_c + 1 lys_L_m	Identical	True	True
+L_LACt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h_e + 1 lac_L_e → 1 h_c + 1 lac_L_c	1 h_e + 1 lac_L_e → 1 h_c + 1 lac_L_c	Identical	True	True
+L_LACt4r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 lac_L_e + 1 na1_e → 1 lac_L_c + 1 na1_c	1 lac_L_e + 1 na1_e → 1 lac_L_c + 1 na1_c	Identical	True	True
+MALOAtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 mal_L_m + 1 oaa_c → 1 mal_L_c + 1 oaa_m	1 mal_L_m + 1 oaa_c → 1 mal_L_c + 1 oaa_m	Identical	False	True
+MALSO3tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 mal_L_c + 1 so3_m → 1 mal_L_m + 1 so3_c	1 mal_L_c + 1 so3_m → 1 mal_L_m + 1 so3_c	Identical	True	True
+MALSO4tm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 mal_L_c + 1 so4_m → 1 mal_L_m + 1 so4_c	1 mal_L_c + 1 so4_m → 1 mal_L_m + 1 so4_c	Identical	True	True
+MALTSULtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 mal_L_c + 1 tsul_m → 1 mal_L_m + 1 tsul_c	1 mal_L_c + 1 tsul_m → 1 mal_L_m + 1 tsul_c	Identical	True	True
+MALtm	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 mal_L_c + 1 pi_m → 1 mal_L_m + 1 pi_c	1 mal_L_c + 1 pi_m → 1 mal_L_m + 1 pi_c	Identical	True	True
+MDH	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 mal_L_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 oaa_c	1 mal_L_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 oaa_c	Identical	True	True
+MDHm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 mal_L_m + 1 nad_m → 2 h_m + 1 nadh_m + 1 oaa_m	1 mal_L_m + 1 nad_m → 2 h_m + 1 nadh_m + 1 oaa_m	Identical	True	True
+ME1m	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 mal_L_m + 1 nad_m → 1 co2_m + 1 h_m + 1 nadh_m + 1 pyr_m	1 mal_L_m + 1 nad_m → 1 co2_m + 1 h_m + 1 nadh_m + 1 pyr_m	Identical	True	True
+ME2	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 mal_L_c + 1 nadp_c → 1 co2_c + 1 h_c + 1 nadph_c + 1 pyr_c	1 mal_L_c + 1 nadp_c → 1 co2_c + 1 h_c + 1 nadph_c + 1 pyr_c	Identical	True	True
+ME2m	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 mal_L_m + 1 nadp_m → 1 co2_m + 1 h_m + 1 nadph_m + 1 pyr_m	1 mal_L_m + 1 nadp_m → 1 co2_m + 1 h_m + 1 nadph_m + 1 pyr_m	Identical	True	True
+METAT	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 atp_c + 1 h2o_c + 1 met_L_c → 1 amet_c + 1 pi_c + 1 ppi_c	1 atp_c + 1 h2o_c + 1 met_L_c → 1 amet_c + 1 h_c + 1 pi_c + 1 ppi_c	Proton terms only	True	True
+METS	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 5mthf_c + 1 hcys_L_c → 1 met_L_c + 1 thf_c	1 5mthf_c + 1 hcys_L_c → 1 met_L_c + 1 thf_c	Identical	True	True
+METt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_e + 1 na1_e → 1 met_L_c + 1 na1_c	1 met_L_e + 1 na1_e → 1 met_L_c + 1 na1_c	Identical	True	True
+METtec	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 met_L_e → 1 met_L_c	1 met_L_e → 1 met_L_c	Identical	True	True
+METyLATthc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 h_e + 1 met_L_e → 1 arg_L_e + 1 h_c + 1 met_L_c	1 arg_L_c + 1 h_e + 1 met_L_e → 1 arg_L_e + 1 h_c + 1 met_L_c	Identical	True	True
+MLTHFtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 mlthf_c → 1 mlthf_m	1 mlthf_c → 1 mlthf_m	Identical	False	True
+MMSAD3m	Shared	Biochemical	Propanoate metabolism	Propanoate metabolism		0.0	100.0	0.0	100.0	1 coa_m + 1 msa_m + 1 nad_m → 1 accoa_m + 1 co2_m + 1 h_m + 1 nadh_m	1 coa_m + 1 msa_m + 1 nad_m → 1 accoa_m + 1 co2_m + 1 h_m + 1 nadh_m	Identical	True	True
+MTHFR3	Shared	Biochemical	Folate metabolism	Folate metabolism		0.0	100.0	0.0	100.0	2 h_c + 1 mlthf_c + 1 nadph_c → 1 5mthf_c + 1 nadp_c	2 h_c + 1 mlthf_c + 1 nadph_c → 1 5mthf_c + 1 nadp_c	Identical	True	True
+NADH2_u10mi	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	6 h_m + 1 nadh_m + 1 q10_m → 4 h_i + 1 nad_m + 1 q10h2_m	6 h_m + 1 nadh_m + 1 q10_m → 4 h_i + 1 nad_m + 1 q10h2_m	Identical	True	True
+NADHtpu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	0.0	100.0	1 nadh_c → 1 nadh_x	1 nadh_c → 1 nadh_x	Identical	False	True
+NADHtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	0.0	100.0	1 nadh_c → 1 nadh_r	1 nadh_c → 1 nadh_r	Identical	False	True
+NADK	Shared	Biochemical	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 atp_c + 1 nad_c → 1 adp_c + 1 h_c + 1 nadp_c	1 atp_c + 1 nad_c → 1 adp_c + 2 h_c + 1 nadp_c	Proton terms only	True	True
+NADPHtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	0.0	100.0	1 nadph_c → 1 nadph_r	1 nadph_c → 1 nadph_r	Identical	False	True
+NADPHtxu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	0.0	100.0	1 nadph_c → 1 nadph_x	1 nadph_c → 1 nadph_x	Identical	False	True
+NADPtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	0.0	100.0	1 nadp_r → 1 nadp_c	1 nadp_r → 1 nadp_c	Identical	False	True
+NADPtxu	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	0.0	100.0	1 nadp_x → 1 nadp_c	1 nadp_x → 1 nadp_c	Identical	False	True
+NADS2	Shared	Biochemical	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 atp_c + 1 dnad_c + 1 gln_L_c + 1 h2o_c → 1 amp_c + 1 glu_L_c + 2 h_c + 1 nad_c + 1 ppi_c	1 atp_c + 1 dnad_c + 1 gln_L_c + 1 h2o_c → 1 amp_c + 1 glu_L_c + 2 h_c + 1 nad_c + 1 ppi_c	Identical	True	True
+NADtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 nad_c → 1 nad_m	1 nad_c → 1 nad_m	Identical	False	True
+NADtru	Shared	Transport / translocation	Exchanges	Transport, endoplasmic reticular		-50.0	50.0	0.0	100.0	1 nad_r → 1 nad_c	1 nad_r → 1 nad_c	Identical	False	True
+NADtx	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 nad_c → 1 nad_x	1 nad_c → 1 nad_x	Identical	False	True
+NAt	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 na1_e → 1 na1_c	1 na1_e → 1 na1_c	Identical	True	True
+NAt3_1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h_e + 1 na1_c → 1 h_c + 1 na1_e	1 h_e + 1 na1_c → 1 h_c + 1 na1_e	Identical	True	True
+NAt5	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 na1_c + 1 nh4_e → 1 na1_e + 1 nh4_c	1 na1_c + 1 nh4_e → 1 na1_e + 1 nh4_c	Identical	True	True
+NDPK1	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 gdp_c → 1 adp_c + 1 gtp_c	1 atp_c + 1 gdp_c → 1 adp_c + 1 gtp_c + 1 h_c	Proton terms only	True	True
+NDPK1m	Shared	Biochemical	Transport0x2CEndoplasmicReticular	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_m + 1 gdp_m → 1 adp_m + 1 gtp_m	1 atp_m + 1 gdp_m → 1 adp_m + 1 gtp_m + 1 h_m	Proton terms only	True	True
+NDPK2	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 udp_c → 1 adp_c + 1 utp_c	1 atp_c + 1 udp_c → 1 adp_c + 1 h_c + 1 utp_c	Proton terms only	True	True
+NDPK3	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 cdp_c → 1 adp_c + 1 ctp_c	1 atp_c + 1 cdp_c → 1 adp_c + 1 ctp_c + 1 h_c	Proton terms only	True	True
+NDPK4	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 dtdp_c → 1 adp_c + 1 dttp_c	1 atp_c + 1 dtdp_c → 1 adp_c + 1 dttp_c + 1 h_c	Proton terms only	True	True
+NDPK5	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 dgdp_c → 1 adp_c + 1 dgtp_c	1 atp_c + 1 dgdp_c → 1 adp_c + 1 dgtp_c + 1 h_c	Proton terms only	True	True
+NDPK8	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 dadp_c → 1 adp_c + 1 datp_c	1 atp_c + 1 dadp_c → 1 adp_c + 1 datp_c	Identical	True	True
+NDPK9	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		-100.0	100.0	-100.0	100.0	1 atp_c + 1 idp_c → 1 adp_c + 1 itp_c	1 atp_c + 1 idp_c → 1 adp_c + 1 h_c + 1 itp_c	Proton terms only	True	True
+NH4t3r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h_e + 1 nh4_c → 1 h_c + 1 nh4_e	1 h_e + 1 nh4_c → 1 h_c + 1 nh4_e	Identical	True	True
+NH4tb	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 nh4_e → 1 nh4_c	1 nh4_e → 1 nh4_c	Identical	False	True
+NNMT	Shared	Biochemical	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 amet_c + 1 ncam_c → 1 1mncam_c + 1 ahcys_c	1 amet_c + 1 ncam_c → 1 1mncam_c + 1 ahcys_c	Identical	True	True
+NORANMT	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 nrpphr_c → 1 adrnl_c + 1 ahcys_c + 2 h_c	1 amet_c + 1 nrpphr_c → 1 adrnl_c + 1 ahcys_c + 2 h_c	Identical	True	True
+NTD7	Shared	Biochemical	Nucleotide interconversion	Nucleotide interconversion		0.0	100.0	0.0	100.0	1 amp_c + 1 h2o_c → 1 adn_c + 1 pi_c	1 amp_c + 1 h2o_c → 1 adn_c + 1 h_c + 1 pi_c	Proton terms only	True	True
+O2t	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 o2_e → 1 o2_c	1 o2_e → 1 o2_c	Identical	False	True
+O2tm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 o2_c → 1 o2_m	1 o2_c → 1 o2_m	Identical	False	True
+O2tp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 o2_c → 1 o2_x	1 o2_c → 1 o2_x	Identical	False	True
+OCBTm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 cbp_m + 1 orn_m → 1 citr_L_m + 1 h_m + 1 pi_m	1 cbp_m + 1 orn_m → 1 citr_L_m + 1 h_m + 1 pi_m	Identical	True	True
+ORNALArBATtc	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 orn_e → 1 ala_L_e + 1 orn_c	1 ala_L_c + 1 orn_e → 1 ala_L_e + 1 orn_c	Identical	True	True
+ORNDC	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 h_c + 1 orn_c → 1 co2_c + 1 ptrc_c	1 h_c + 1 orn_c → 1 co2_c + 1 ptrc_c	Identical	True	True
+ORNTArm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	-100.0	100.0	1 akg_m + 1 orn_m → 1 glu5sa_m + 1 glu_L_m	1 akg_m + 1 orn_m → 1 glu5sa_m + 1 glu_L_m	Identical	False	True
+ORNt3m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 h_c + 1 orn_m → 1 h_m + 1 orn_c	1 h_c + 1 orn_m → 1 h_m + 1 orn_c	Identical	True	True
+ORNt4m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 citr_L_c + 1 h_c + 1 orn_m → 1 citr_L_m + 1 h_m + 1 orn_c	1 citr_L_c + 1 h_c + 1 orn_m → 1 citr_L_m + 1 h_m + 1 orn_c	Identical	True	True
+ORNtiDF	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 orn_e → 1 orn_c	1 orn_e → 1 orn_c	Identical	True	True
+P5CDm	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	0.0	100.0	0.0	100.0	1 1pyr5c_m + 2 h2o_m + 1 nad_m → 1 glu_L_m + 2 h_m + 1 nadh_m	1 1pyr5c_m + 2 h2o_m + 1 nad_m → 1 glu_L_m + 2 h_m + 1 nadh_m	Identical	True	True
+P5CRm	Shared	Biochemical	GlutamateMetabolism	Arginine and proline metabolism	Arginine / proline metabolism | Glutamate metabolism	0.0	100.0	0.0	100.0	1 1pyr5c_m + 3 h_m + 1 nadph_m → 1 nadp_m + 1 pro_L_m	1 1pyr5c_m + 3 h_m + 1 nadph_m → 1 nadp_m + 1 pro_L_m	Identical	True	True
+P5CRxm	Shared	Biochemical	PentosePhosphatePathway	Arginine and proline metabolism	Arginine / proline metabolism | Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 1pyr5c_m + 3 h_m + 1 nadh_m → 1 nad_m + 1 pro_L_m	1 1pyr5c_m + 3 h_m + 1 nadh_m → 1 nad_m + 1 pro_L_m	Identical	True	True
+PCREATtmdiffir	Shared	Transport / translocation	Exchanges	Urea cycle	Urea cycle	-50.0	50.0	0.0	100.0	1 pcreat_m → 1 pcreat_c	1 pcreat_m → 1 pcreat_c	Identical	False	True
+PCm	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 atp_m + 1 hco3_m + 1 pyr_m → 1 adp_m + 1 h_m + 1 oaa_m + 1 pi_m	1 atp_m + 1 hco3_m + 1 pyr_m → 1 adp_m + 2 h_m + 1 oaa_m + 1 pi_m	Proton terms only	True	True
+PDHm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 coa_m + 1 nad_m + 1 pyr_m → 1 accoa_m + 1 co2_m + 1 h_m + 1 nadh_m	1 coa_m + 1 nad_m + 1 pyr_m → 1 accoa_m + 1 co2_m + 1 h_m + 1 nadh_m	Identical	True	True
+PEPCK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 gtp_c + 1 oaa_c → 1 co2_c + 1 gdp_c + 1 pep_c	1 gtp_c + 1 oaa_c → 1 co2_c + 1 gdp_c + 1 pep_c	Identical	True	True
+PEPCKm	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 gtp_m + 1 oaa_m → 1 co2_m + 1 gdp_m + 1 pep_m	1 gtp_m + 1 oaa_m → 1 co2_m + 1 gdp_m + 1 pep_m	Identical	True	True
+PFK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 atp_c + 1 f6p_c → 1 adp_c + 1 fdp_c + 1 h_c	1 atp_c + 1 f6p_c → 1 adp_c + 1 fdp_c + 2 h_c	Proton terms only	True	True
+PGCD	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 3pg_c + 1 nad_c → 1 3php_c + 2 h_c + 1 nadh_c	1 3pg_c + 1 nad_c → 1 3php_c + 2 h_c + 1 nadh_c	Identical	True	True
+PGI	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 g6p_c → 1 f6p_c	1 g6p_c → 1 f6p_c	Identical	True	True
+PGK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	-100.0	100.0	1 3pg_c + 1 atp_c → 1 13dpg_c + 1 adp_c	1 3pg_c + 1 atp_c → 1 13dpg_c + 1 adp_c + 1 h_c	Proton terms only	False	True
+PGL	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 6pgl_c + 1 h2o_c → 1 6pgc_c + 1 h_c	1 6pgl_c + 1 h2o_c → 1 6pgc_c + 1 h_c	Identical	True	True
+PGLc	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	3 6pgl_c + 3 h2o_c → 3 6pgc_c + 3 h_c	3 6pgl_c + 3 h2o_c → 3 6pgc_c + 3 h_c	Identical	True	True
+PGLer	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 6pgl_r + 1 h2o_r → 1 6pgc_r + 1 h_r	1 6pgl_r + 1 h2o_r → 1 6pgc_r + 1 h_r	Identical	True	True
+PGM	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 2pg_c → 1 3pg_c	1 2pg_c → 1 3pg_c	Identical	True	True
+PGMT	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 g1p_c → 1 g6p_c	1 g1p_c → 1 g6p_c	Identical	True	True
+PHETA1	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		-100.0	100.0	-100.0	100.0	1 akg_c + 1 phe_L_c → 1 glu_L_c + 1 phpyr_c	1 akg_c + 1 phe_L_c → 1 glu_L_c + 1 phpyr_c	Identical	True	True
+PHETA1m	Shared	Biochemical	Phenylalanine metabolism	Phenylalanine metabolism		-100.0	100.0	-100.0	100.0	1 akg_m + 1 phe_L_m → 1 glu_L_m + 1 phpyr_m	1 akg_m + 1 phe_L_m → 1 glu_L_m + 1 phpyr_m	Identical	True	True
+PHPYRtm	Shared	Transport / translocation	PyruvateMetabolism	Transport, mitochondrial	Pyruvate metabolism	-100.0	100.0	-100.0	100.0	1 h_m + 1 phpyr_m → 1 h_c + 1 phpyr_c	1 h_m + 1 phpyr_m → 1 h_c + 1 phpyr_c	Identical	True	True
+PIter	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		-100.0	100.0	-100.0	100.0	1 pi_r → 1 pi_c	1 pi_r → 1 pi_c	Identical	True	True
+PPA	Shared	Biochemical	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	1 h2o_c + 1 ppi_c → 1 h_c + 2 pi_c	1 h2o_c + 1 ppi_c → 1 h_c + 2 pi_c	Identical	True	True
+PPAm	Shared	Biochemical	FattyAcidOxidation	ETC_Rxns	Electron transport chain | Fatty-acid metabolism	0.0	100.0	0.0	100.0	1 h2o_m + 1 ppi_m → 1 h_m + 2 pi_m	1 h2o_m + 1 ppi_m → 1 h_m + 2 pi_m	Identical	True	True
+PPItm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 ppi_c → 1 ppi_m	1 ppi_c → 1 ppi_m	Identical	False	True
+PPM	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 r1p_c → 1 r5p_c	1 r1p_c → 1 r5p_c	Identical	True	True
+PRFGS	Shared	Biochemical	Purine synthesis	Purine synthesis	Purine metabolism	0.0	100.0	0.0	100.0	1 atp_c + 1 fgam_c + 1 gln_L_c + 1 h2o_c → 1 adp_c + 1 fpram_c + 1 glu_L_c + 1 h_c + 1 pi_c	1 atp_c + 1 fgam_c + 1 gln_L_c + 1 h2o_c → 1 adp_c + 1 fpram_c + 1 glu_L_c + 2 h_c + 1 pi_c	Proton terms only	True	True
+PROD2m	Shared	Biochemical	Arginine and proline metabolism	Arginine and proline metabolism	Arginine / proline metabolism	0.0	100.0	0.0	100.0	1 fad_m + 1 pro_L_m → 1 1pyr5c_m + 1 fadh2_m	1 fad_m + 1 h_m + 1 pro_L_m → 1 1pyr5c_m + 1 fadh2_m	Proton terms only	True	True
+PRPPS	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	0.0	100.0	0.0	100.0	1 atp_c + 1 r5p_c → 1 amp_c + 1 h_c + 1 prpp_c	1 atp_c + 1 r5p_c → 1 amp_c + 1 h_c + 1 prpp_c	Identical	True	True
+PSERT	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 3php_c + 1 glu_L_c → 1 akg_c + 1 pser_L_c	1 3php_c + 1 glu_L_c → 1 akg_c + 1 pser_L_c	Identical	True	True
+PSP_L	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 h2o_c + 1 pser_L_c → 1 pi_c + 1 ser_L_c	1 h2o_c + 1 pser_L_c → 1 pi_c + 1 ser_L_c	Identical	True	True
+PSSA1_hs	Shared	Biochemical	Glycerophospholipid metabolism	Glycerophospholipid metabolism	Glycerophospholipid metabolism	-100.0	100.0	-100.0	100.0	1 pchol_hs_c + 1 ser_L_c → 1 chol_c + 1 ps_hs_c	1 pchol_hs_c + 1 ser_L_c → 1 chol_c + 1 ps_hs_c	Identical	True	True
+PTRCARGte	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 ptrc_c → 1 arg_L_c + 1 ptrc_e	1 arg_L_e + 1 ptrc_c → 1 arg_L_c + 1 ptrc_e	Identical	True	True
+PYK	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 adp_c + 1 h_c + 1 pep_c → 1 atp_c + 1 pyr_c	1 adp_c + 2 h_c + 1 pep_c → 1 atp_c + 1 pyr_c	Proton terms only	True	True
+PYRSMCT1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 na1_e + 1 pyr_e → 1 na1_c + 1 pyr_c	1 na1_e + 1 pyr_e → 1 na1_c + 1 pyr_c	Identical	True	True
+PYRt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 pyr_c → 1 h_m + 1 pyr_m	1 h_c + 1 pyr_c → 1 h_m + 1 pyr_m	Identical	True	True
+PYRt2p	Shared	Transport / translocation	D-alanine metabolism	D-alanine metabolism		-100.0	100.0	-100.0	100.0	1 h_c + 1 pyr_c → 1 h_x + 1 pyr_x	1 h_c + 1 pyr_c → 1 h_x + 1 pyr_x	Identical	True	True
+PYRt2r	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h_e + 1 pyr_e → 1 h_c + 1 pyr_c	1 h_e + 1 pyr_e → 1 h_c + 1 pyr_c	Identical	True	True
+RE0688E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 h2o_e + 1 o2_e + 1 sprm_e → 1 CE1935_e + 1 h2o2_e + 1 nh4_e	1 h2o_e + 1 o2_e + 1 sprm_e → 1 CE1935_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RE0689E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 h2o_e + 1 o2_e + 1 spmd_e → 1 CE1940_e + 1 h2o2_e + 1 nh4_e	1 h2o_e + 1 o2_e + 1 spmd_e → 1 CE1940_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RE0690E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 CE1940_e + 1 h2o_e + 1 o2_e → 1 CE1943_e + 1 h2o2_e + 1 nh4_e	1 CE1940_e + 1 h2o_e + 1 o2_e → 1 CE1943_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RE0827E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 CE1935_e + 1 h2o_e + 1 o2_e → 1 CE1936_e + 1 h2o2_e + 1 nh4_e	1 CE1935_e + 1 h2o_e + 1 o2_e → 1 CE1936_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RE0828E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 h2o_e + 1 o2_e + 1 spmd_e → 1 CE1939_e + 1 h2o2_e + 1 nh4_e	1 h2o_e + 1 o2_e + 1 spmd_e → 1 CE1939_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RE1233C	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	-100.0	100.0	-100.0	100.0	1 Lkynr_c + 1 akg_c → 1 glu_L_c + 1 h2o_c + 1 kynate_c	1 Lkynr_c + 1 akg_c → 1 glu_L_c + 1 h2o_c + 1 kynate_c	Identical	True	True
+RE1630C	Shared	Biochemical	SteroidHormoneBiosynthesis	Androgen and estrogen synthesis and metabolism		-0.0	100.0	-100.0	100.0	1 C05298_c + 1 amet_c → 1 C05299_c + 1 ahcys_c + 1 h_c	1 C05298_c + 1 amet_c → 1 C05299_c + 1 ahcys_c + 2 h_c	Proton terms only	False	True
+RE2349C	Shared	Biochemical	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	-100.0	100.0	-100.0	100.0	1 akg_c + 1 hLkynr_c → 1 C02470_c + 1 glu_L_c + 1 h2o_c	1 akg_c + 1 hLkynr_c → 1 C02470_c + 1 glu_L_c + 1 h2o_c	Identical	True	True
+RE2386C	Shared	Biochemical	SteroidHormoneBiosynthesis	Androgen and estrogen synthesis and metabolism		-0.0	100.0	-100.0	100.0	1 C05301_c + 1 amet_c → 1 C05302_c + 1 ahcys_c + 1 h_c	1 C05301_c + 1 amet_c → 1 C05302_c + 1 ahcys_c + 2 h_c	Proton terms only	False	True
+RE2954C	Shared	Biochemical	Pyrimidine synthesis	Pyrimidine synthesis		-100.0	100.0	-100.0	100.0	1 dtdp_c + 1 h_c + 1 pep_c → 1 dttp_c + 1 pyr_c	1 dtdp_c + 1 h_c + 1 pep_c → 1 dttp_c + 1 pyr_c	Identical	True	True
+RE3367E	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 CE1939_e + 1 h2o_e + 1 o2_e → 1 CE1943_e + 1 h2o2_e + 1 nh4_e	1 CE1939_e + 1 h2o_e + 1 o2_e → 1 CE1943_e + 1 h2o2_e + 1 nh4_e	Identical	True	True
+RPE	Shared	Biochemical	BileAcidSynthesis	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 ru5p_D_c → 1 xu5p_D_c	1 ru5p_D_c → 1 xu5p_D_c	Identical	True	True
+RPEc	Shared	Biochemical	TriacylglycerolSynthesis	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	2 ru5p_D_c → 2 xu5p_D_c	2 ru5p_D_c → 2 xu5p_D_c	Identical	True	True
+RPI	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 r5p_c → 1 ru5p_D_c	1 r5p_c → 1 ru5p_D_c	Identical	True	True
+SALMCOM	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 nrpphr_c → 1 ahcys_c + 2 h_c + 1 normete_L_c	1 amet_c + 1 nrpphr_c → 1 ahcys_c + 2 h_c + 1 normete_L_c	Identical	True	True
+SALMCOM2	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	0.0	100.0	0.0	100.0	1 adrnl_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 mepi_c	1 adrnl_c + 1 amet_c → 1 ahcys_c + 2 h_c + 1 mepi_c	Identical	True	True
+SAMHISTA	Shared	Biochemical	FattyAcidOxidation	Histidine metabolism	Fatty-acid metabolism	0.0	100.0	0.0	100.0	1 amet_c + 1 hista_c → 1 ahcys_c + 2 h_c + 1 mhista_c	1 amet_c + 1 hista_c → 1 ahcys_c + 1 h_c + 1 mhista_c	Proton terms only	True	True
+SARCOXp	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 h2o_x + 1 o2_x + 1 sarcs_x → 1 fald_x + 1 gly_x + 1 h2o2_x	1 h2o_x + 1 o2_x + 1 sarcs_x → 1 fald_x + 1 gly_x + 1 h2o2_x	Identical	True	True
+SARCStm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 sarcs_c → 1 sarcs_m	1 sarcs_c → 1 sarcs_m	Identical	False	True
+SARCStp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	0.0	100.0	1 sarcs_c → 1 sarcs_x	1 sarcs_c → 1 sarcs_x	Identical	False	True
+SARDHm	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 fad_m + 1 h_m + 1 sarcs_m + 1 thf_m → 1 fadh2_m + 1 gly_m + 1 mlthf_m	1 fad_m + 2 h_m + 1 sarcs_m + 1 thf_m → 1 fadh2_m + 1 gly_m + 1 mlthf_m	Proton terms only	True	True
+SERALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 na1_e + 1 ser_L_e → 1 ala_L_e + 1 na1_c + 1 ser_L_c	1 ala_L_c + 1 na1_e + 1 ser_L_e → 1 ala_L_e + 1 na1_c + 1 ser_L_c	Identical	True	True
+SERGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_c + 1 na1_e + 1 ser_L_e → 1 gln_L_e + 1 na1_c + 1 ser_L_c	1 gln_L_c + 1 na1_e + 1 ser_L_e → 1 gln_L_e + 1 na1_c + 1 ser_L_c	Identical	True	True
+SERGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_c + 1 ser_L_e → 1 gln_L_e + 1 ser_L_c	1 gln_L_c + 1 ser_L_e → 1 gln_L_e + 1 ser_L_c	Identical	True	True
+SERGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gly_c + 1 ser_L_e → 1 gly_e + 1 ser_L_c	1 gly_c + 1 ser_L_e → 1 gly_e + 1 ser_L_c	Identical	True	True
+SERHL	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 ser_L_c → 1 2amac_c + 1 h2o_c	1 ser_L_c → 1 2amac_c + 1 h2o_c	Identical	True	True
+SERTHRNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 ser_L_e + 1 thr_L_c → 1 na1_c + 1 ser_L_c + 1 thr_L_e	1 na1_e + 1 ser_L_e + 1 thr_L_c → 1 na1_c + 1 ser_L_c + 1 thr_L_e	Identical	True	True
+SERt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 ser_L_e → 1 na1_c + 1 ser_L_c	1 na1_e + 1 ser_L_e → 1 na1_c + 1 ser_L_c	Identical	True	True
+SERtN1	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 h_c + 2 na1_e + 1 ser_L_e → 1 h_e + 2 na1_c + 1 ser_L_c	1 h_c + 2 na1_e + 1 ser_L_e → 1 h_e + 2 na1_c + 1 ser_L_c	Identical	True	True
+SERtp	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 ser_L_c → 1 ser_L_x	1 ser_L_c → 1 ser_L_x	Identical	False	True
+SPMS	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 ametam_c + 1 ptrc_c → 1 5mta_c + 2 h_c + 1 spmd_c	1 ametam_c + 1 ptrc_c → 1 5mta_c + 2 h_c + 1 spmd_c	Identical	True	True
+SPODMe	Shared	Biochemical	ROS detoxification	ROS detoxification	Glutathione / ROS metabolism	0.0	100.0	0.0	100.0	2 h_e + 2 o2s_e → 1 h2o2_e + 1 o2_e	2 h_e + 2 o2s_e → 1 h2o2_e + 1 o2_e	Identical	True	True
+SPRMS	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 ametam_c + 1 spmd_c → 1 5mta_c + 2 h_c + 1 sprm_c	1 ametam_c + 1 spmd_c → 1 5mta_c + 2 h_c + 1 sprm_c	Identical	True	True
+SPRMTDe	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 sprm_e → 1 sprm_c	1 sprm_e → 1 sprm_c	Identical	True	True
+SPRMt2r	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 h_c + 1 sprm_e → 1 h_e + 1 sprm_c	1 h_c + 1 sprm_e → 1 h_e + 1 sprm_c	Identical	False	True
+SPTix	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 pyr_x + 1 ser_L_x → 1 ala_L_x + 1 hpyr_x	1 pyr_x + 1 ser_L_x → 1 ala_L_x + 1 hpyr_x	Identical	True	True
+SUCCt2m	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 pi_m + 1 succ_c → 1 pi_c + 1 succ_m	1 pi_m + 1 succ_c → 1 pi_c + 1 succ_m	Identical	True	True
+SUCD1m	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 fad_m + 1 h_m + 1 succ_m → 1 fadh2_m + 1 fum_m	1 fad_m + 2 h_m + 1 succ_m → 1 fadh2_m + 1 fum_m	Proton terms only	True	True
+SUCOAS1m	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 coa_m + 1 gtp_m + 1 succ_m → 1 gdp_m + 1 pi_m + 1 succoa_m	1 coa_m + 1 gtp_m + 1 succ_m → 1 gdp_m + 1 pi_m + 1 succoa_m	Identical	True	True
+SUCOASm	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 atp_m + 1 coa_m + 1 succ_m → 1 adp_m + 1 pi_m + 1 succoa_m	1 atp_m + 1 coa_m + 1 succ_m → 1 adp_m + 1 h_m + 1 pi_m + 1 succoa_m	Proton terms only	True	True
+SULFOX	Shared	Transport / translocation	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	2 ficytC_m + 1 h2o_c + 1 so3_c → 2 focytC_m + 2 h_c + 1 so4_c	2 ficytC_m + 1 h2o_c + 1 so3_c → 2 focytC_m + 2 h_c + 1 so4_c	Identical	True	True
+TALA	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 g3p_c + 1 s7p_c → 1 e4p_c + 1 f6p_c	1 g3p_c + 1 s7p_c → 1 e4p_c + 1 f6p_c	Identical	True	True
+THD1m	Shared	Transport / translocation	NAD metabolism	NAD metabolism		0.0	100.0	0.0	100.0	1 h_c + 1 nadh_m + 1 nadp_m → 1 h_m + 1 nad_m + 1 nadph_m	1 h_c + 1 nadh_m + 1 nadp_m → 1 h_m + 1 nad_m + 1 nadph_m	Identical	True	True
+THFtm	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 thf_c → 1 thf_m	1 thf_c → 1 thf_m	Identical	False	True
+THRALANaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 na1_e + 1 thr_L_e → 1 ala_L_e + 1 na1_c + 1 thr_L_c	1 ala_L_c + 1 na1_e + 1 thr_L_e → 1 ala_L_e + 1 na1_c + 1 thr_L_c	Identical	True	True
+THRD_L	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 thr_L_c → 1 2obut_c + 1 nh4_c	1 thr_L_c → 1 2obut_c + 1 nh4_c	Identical	True	True
+THRGLNNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_c + 1 na1_e + 1 thr_L_e → 1 gln_L_e + 1 na1_c + 1 thr_L_c	1 gln_L_c + 1 na1_e + 1 thr_L_e → 1 gln_L_e + 1 na1_c + 1 thr_L_c	Identical	True	True
+THRGLNexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_c + 1 thr_L_e → 1 gln_L_e + 1 thr_L_c	1 gln_L_c + 1 thr_L_e → 1 gln_L_e + 1 thr_L_c	Identical	True	True
+THRGLYexR	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gly_c + 1 thr_L_e → 1 gly_e + 1 thr_L_c	1 gly_c + 1 thr_L_e → 1 gly_e + 1 thr_L_c	Identical	True	True
+THRS	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 h2o_c + 1 phom_c → 1 pi_c + 1 thr_L_c	1 h2o_c + 1 phom_c → 1 pi_c + 1 thr_L_c	Identical	True	True
+THRSERNaEx	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 ser_L_c + 1 thr_L_e → 1 na1_c + 1 ser_L_e + 1 thr_L_c	1 na1_e + 1 ser_L_c + 1 thr_L_e → 1 na1_c + 1 ser_L_e + 1 thr_L_c	Identical	True	True
+THRt4	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 thr_L_e → 1 na1_c + 1 thr_L_c	1 na1_e + 1 thr_L_e → 1 na1_c + 1 thr_L_c	Identical	True	True
+TKT1	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 r5p_c + 1 xu5p_D_c → 1 g3p_c + 1 s7p_c	1 r5p_c + 1 xu5p_D_c → 1 g3p_c + 1 s7p_c	Identical	True	True
+TKT2	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 e4p_c + 1 xu5p_D_c → 1 f6p_c + 1 g3p_c	1 e4p_c + 1 xu5p_D_c → 1 f6p_c + 1 g3p_c	Identical	True	True
+TPI	Shared	Biochemical	Transport0x2CExtracellular	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	-100.0	100.0	1 dhap_c → 1 g3p_c	1 dhap_c → 1 g3p_c	Identical	False	True
+TYRTA	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	-100.0	100.0	-100.0	100.0	1 akg_c + 1 tyr_L_c → 1 34hpp_c + 1 glu_L_c	1 akg_c + 1 tyr_L_c → 1 34hpp_c + 1 glu_L_c	Identical	True	True
+TYRTAm	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	-100.0	100.0	-100.0	100.0	1 akg_m + 1 tyr_L_m → 1 34hpp_m + 1 glu_L_m	1 akg_m + 1 tyr_L_m → 1 34hpp_m + 1 glu_L_m	Identical	True	True
+UREAtm	Shared	Transport / translocation	PhosphatidylinositolPhosphateMetabolism	Urea cycle	Urea cycle	-100.0	100.0	-100.0	100.0	1 urea_c → 1 urea_m	1 urea_c → 1 urea_m	Identical	True	True
+VALTA	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_c + 1 val_L_c → 1 3mob_c + 1 glu_L_c	1 akg_c + 1 val_L_c → 1 3mob_c + 1 glu_L_c	Identical	True	True
+VALTAm	Shared	Biochemical	Valine, leucine, and isoleucine metabolism	Valine, leucine, and isoleucine metabolism	Branched-chain amino acids	-100.0	100.0	-100.0	100.0	1 akg_m + 1 val_L_m → 1 3mob_m + 1 glu_L_m	1 akg_m + 1 val_L_m → 1 3mob_m + 1 glu_L_m	Identical	True	True
+VALt5m	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	-100.0	100.0	1 val_L_c → 1 val_L_m	1 val_L_c → 1 val_L_m	Identical	False	True
+VANILPYRc	Shared	Biochemical	Tyrosine metabolism	Tyrosine metabolism	Tyrosine metabolism	-100.0	100.0	-100.0	100.0	1 CE2176_c + 1 akg_c → 1 glu_L_c + 1 vanilpyr_c	1 CE2176_c + 1 akg_c → 1 glu_L_c + 1 vanilpyr_c	Identical	True	True
+r0028	Shared	Biochemical	Purine catabolism	Purine catabolism	Purine metabolism	0.0	100.0	0.0	100.0	1 adp_c + 1 h2o_c → 1 amp_c + 2 h_c + 1 pi_c	1 adp_c + 1 h2o_c → 1 amp_c + 1 h_c + 1 pi_c	Proton terms only	True	True
+r0034	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	2 atp_m + 1 co2_m + 1 h2o_m + 1 nh4_m → 2 adp_m + 1 cbp_m + 3 h_m + 1 pi_m	2 atp_m + 1 co2_m + 1 h2o_m + 1 nh4_m → 2 adp_m + 1 cbp_m + 5 h_m + 1 pi_m	Proton terms only	True	True
+r0060	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 ser_L_c → 1 nh4_c + 1 pyr_c	1 ser_L_c → 1 nh4_c + 1 pyr_c	Identical	True	True
+r0062	Shared	Biochemical	Pyruvate metabolism	Pyruvate metabolism	Pyruvate metabolism	0.0	100.0	0.0	100.0	1 accoa_m + 1 h2o_m → 1 ac_m + 1 coa_m + 1 h_m	1 accoa_m + 1 h2o_m → 1 ac_m + 1 coa_m + 1 h_m	Identical	True	True
+r0074	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	-100.0	100.0	-100.0	100.0	1 glu5sa_m + 1 h2o_m + 1 nad_m → 1 glu_L_m + 3 h_m + 1 nadh_m	1 glu5sa_m + 1 h2o_m + 1 nad_m → 1 glu_L_m + 3 h_m + 1 nadh_m	Identical	True	True
+r0081	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	-100.0	100.0	-100.0	100.0	1 akg_m + 1 ala_L_m → 1 glu_L_m + 1 pyr_m	1 akg_m + 1 ala_L_m → 1 glu_L_m + 1 pyr_m	Identical	True	True
+r0085	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 HC00591_c + 1 h2o_c → 1 akg_c + 1 nh4_c	1 HC00591_c + 1 h2o_c → 1 akg_c + 1 nh4_c	Identical	True	True
+r0086	Shared	Biochemical	Urea cycle	Urea cycle	Urea cycle	0.0	100.0	0.0	100.0	1 HC00591_m + 1 h2o_m → 1 akg_m + 1 nh4_m	1 HC00591_m + 1 h2o_m → 1 akg_m + 1 nh4_m	Identical	True	True
+r0119	Shared	Biochemical	Transport0x2CExtracellular	Purine catabolism	Purine metabolism	0.0	100.0	0.0	100.0	1 gtp_c + 1 h2o_c → 1 gmp_c + 2 h_c + 1 ppi_c	1 gtp_c + 1 h2o_c → 1 gmp_c + 2 h_c + 1 ppi_c	Identical	True	True
+r0122	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 gdp_c + 1 h_c + 1 pep_c → 1 gtp_c + 1 pyr_c	1 gdp_c + 1 h_c + 1 pep_c → 1 gtp_c + 1 pyr_c	Identical	True	True
+r0127	Shared	Biochemical	Alanine and aspartate metabolism	Alanine and aspartate metabolism	Alanine / aspartate metabolism	0.0	100.0	0.0	100.0	1 asn_L_c + 1 h2o_c → 1 asp_L_c + 1 nh4_c	1 asn_L_c + 1 h2o_c → 1 asp_L_c + 1 nh4_c	Identical	True	True
+r0142	Shared	Biochemical	Methionine and cysteine metabolism	Methionine and cysteine metabolism	Methionine / cysteine	0.0	100.0	0.0	100.0	1 h2o_m + 1 o2_m + 1 so3_m → 1 h2o2_m + 1 h_m + 1 so4_m	1 h2o_m + 1 o2_m + 1 so3_m → 1 h2o2_m + 1 h_m + 1 so4_m	Identical	True	True
+r0153	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 cdp_c + 1 h_c + 1 pep_c → 1 ctp_c + 1 pyr_c	1 cdp_c + 1 h_c + 1 pep_c → 1 ctp_c + 1 pyr_c	Identical	True	True
+r0160	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	0.0	100.0	0.0	100.0	1 pyr_c + 1 ser_L_c → 1 ala_L_c + 1 hpyr_c	1 pyr_c + 1 ser_L_c → 1 ala_L_c + 1 hpyr_c	Identical	True	True
+r0165	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 h_c + 1 pep_c + 1 udp_c → 1 pyr_c + 1 utp_c	1 h_c + 1 pep_c + 1 udp_c → 1 pyr_c + 1 utp_c	Identical	True	True
+r0173	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 lac_L_x + 1 nad_x → 2 h_x + 1 nadh_x + 1 pyr_x	1 lac_L_x + 1 nad_x → 2 h_x + 1 nadh_x + 1 pyr_x	Identical	True	True
+r0178	Shared	Biochemical	Glutamate metabolism	Glutamate metabolism	Glutamate metabolism	-100.0	100.0	-100.0	100.0	1 h2o_m + 1 nad_m + 1 sucsal_m → 3 h_m + 1 nadh_m + 1 succ_m	1 h2o_m + 1 nad_m + 1 sucsal_m → 3 h_m + 1 nadh_m + 1 succ_m	Identical	True	True
+r0179	Shared	Biochemical	Alanine0x2CAspartateAndGlutamateMetabolism;TyrosineMetabolism;ButanoateMetabolism;NicotinateAndNicotinamideMetabolism	Glutamate metabolism	Alanine / aspartate metabolism | Glutamate metabolism | Tyrosine metabolism	-100.0	100.0	0.0	100.0	1 h2o_m + 1 nadp_m + 1 sucsal_m → 2 h_m + 1 nadph_m + 1 succ_m	1 h2o_m + 1 nadp_m + 1 sucsal_m → 3 h_m + 1 nadph_m + 1 succ_m	Proton terms only	False	True
+r0191	Shared	Biochemical	Fructose and mannose metabolism	Fructose and mannose metabolism		0.0	100.0	0.0	100.0	1 f6p_c + 1 utp_c → 1 fdp_c + 1 h_c + 1 udp_c	1 f6p_c + 1 utp_c → 1 fdp_c + 1 h_c + 1 udp_c	Identical	True	True
+r0202	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	-100.0	100.0	-100.0	100.0	1 glyc3p_x + 1 nad_x → 1 dhap_x + 2 h_x + 1 nadh_x	1 glyc3p_x + 1 nad_x → 1 dhap_x + 2 h_x + 1 nadh_x	Identical	True	True
+r0205	Shared	Transport / translocation	ETC_Rxns	ETC_Rxns	Electron transport chain	0.0	100.0	0.0	100.0	1 glyc3p_c + 1 q10_m → 1 dhap_c + 1 q10h2_m	1 glyc3p_c + 1 q10_m → 1 dhap_c + 1 q10h2_m	Identical	True	True
+r0249	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	100.0	-100.0	100.0	1 r5p_r → 1 ru5p_D_r	1 r5p_r → 1 ru5p_D_r	Identical	True	True
+r0280	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 dadp_c + 1 h_c + 1 pep_c → 1 datp_c + 1 pyr_c	1 dadp_c + 2 h_c + 1 pep_c → 1 datp_c + 1 pyr_c	Proton terms only	True	True
+r0295	Shared	Biochemical	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 co2_m + 1 h_m + 1 mlthf_m + 1 nadh_m + 1 nh4_m → 1 gly_m + 1 nad_m + 1 thf_m	1 co2_m + 1 h_m + 1 mlthf_m + 1 nadh_m + 1 nh4_m → 1 gly_m + 1 nad_m + 1 thf_m	Identical	True	True
+r0301	Shared	Biochemical	Bile acid synthesis	Bile acid synthesis		0.0	100.0	0.0	100.0	1 atp_c + 1 nh4_c + 1 xmp_c → 1 amp_c + 1 gmp_c + 3 h_c + 1 ppi_c	1 atp_c + 1 nh4_c + 1 xmp_c → 1 amp_c + 1 gmp_c + 3 h_c + 1 ppi_c	Identical	True	True
+r0354	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 glc_D_c + 1 itp_c → 1 g6p_c + 1 h_c + 1 idp_c	1 glc_D_c + 1 itp_c → 1 g6p_c + 1 h_c + 1 idp_c	Identical	True	True
+r0355	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 datp_c + 1 glc_D_c → 1 dadp_c + 1 g6p_c + 1 h_c	1 datp_c + 1 glc_D_c → 1 dadp_c + 1 g6p_c + 2 h_c	Proton terms only	True	True
+r0413	Shared	Biochemical	Glycolysis/gluconeogenesis	Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis	0.0	100.0	0.0	100.0	1 dgdp_c + 1 h_c + 1 pep_c → 1 dgtp_c + 1 pyr_c	1 dgdp_c + 1 h_c + 1 pep_c → 1 dgtp_c + 1 pyr_c	Identical	True	True
+r0450	Shared	Biochemical	Lysine metabolism	Lysine metabolism	Lysine metabolism	-100.0	100.0	-100.0	100.0	1 L2aadp_m + 1 akg_m → 1 2oxoadp_m + 1 glu_L_m	1 L2aadp_m + 1 akg_m → 1 2oxoadp_m + 1 glu_L_m	Identical	True	True
+r0483	Shared	Biochemical	Pyrimidine catabolism	Pyrimidine catabolism		-100.0	100.0	-100.0	100.0	1 3aib_D_m + 1 akg_m → 1 2mop_m + 1 glu_L_m	1 3aib_D_m + 1 akg_m → 1 2mop_m + 1 glu_L_m	Identical	True	True
+r0509	Shared	Biochemical	Citric acid cycle	Citric acid cycle	TCA cycle	0.0	100.0	0.0	100.0	1 q10_m + 1 succ_m → 1 fum_m + 1 q10h2_m	1 q10_m + 1 succ_m → 1 fum_m + 1 q10h2_m	Identical	True	True
+r0552	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 betald_c + 1 h2o_c + 1 nad_c → 1 glyb_c + 3 h_c + 1 nadh_c	1 betald_c + 1 h2o_c + 1 nad_c → 1 glyb_c + 3 h_c + 1 nadh_c	Identical	True	True
+r0553	Shared	Biochemical	Glycine, serine, alanine, and threonine metabolism	Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine	-100.0	100.0	-100.0	100.0	1 betald_c + 1 h2o_c + 1 nadp_c → 1 glyb_c + 3 h_c + 1 nadph_c	1 betald_c + 1 h2o_c + 1 nadp_c → 1 glyb_c + 3 h_c + 1 nadph_c	Identical	True	True
+r0570	Shared	Biochemical	Pentose phosphate pathway	Pentose phosphate pathway	Pentose phosphate pathway	-100.0	0.0	-100.0	100.0	1 2dr1p_c → 1 2dr5p_c	1 2dr1p_c → 1 2dr5p_c	Identical	False	True
+r0792	Shared	Biochemical	Folate metabolism	Folate metabolism		-100.0	100.0	-100.0	100.0	1 5mthf_c + 1 nad_c → 2 h_c + 1 mlthf_c + 1 nadh_c	1 5mthf_c + 1 nad_c → 2 h_c + 1 mlthf_c + 1 nadh_c	Identical	True	True
+r0801	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 gdp_m + 1 gtp_c → 1 gdp_c + 1 gtp_m	1 gdp_m + 1 gtp_c → 1 gdp_c + 1 gtp_m	Identical	True	True
+r0819	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 akg_c + 1 succ_m → 1 akg_m + 1 succ_c	1 akg_c + 1 succ_m → 1 akg_m + 1 succ_c	Identical	True	True
+r0821	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 succ_m → 1 fum_m + 1 succ_c	1 fum_c + 1 succ_m → 1 fum_m + 1 succ_c	Identical	True	True
+r0822	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 fum_c + 1 mal_L_m → 1 fum_m + 1 mal_L_c	1 fum_c + 1 mal_L_m → 1 fum_m + 1 mal_L_c	Identical	True	True
+r0829	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 so4_m + 1 succ_c → 1 so4_c + 1 succ_m	1 so4_m + 1 succ_c → 1 so4_c + 1 succ_m	Identical	True	True
+r0830	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 so3_m + 1 succ_c → 1 so3_c + 1 succ_m	1 so3_m + 1 succ_c → 1 so3_c + 1 succ_m	Identical	True	True
+r0879	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 akg_e + 1 na1_e → 1 akg_c + 1 na1_c	1 akg_e + 1 na1_e → 1 akg_c + 1 na1_c	Identical	True	True
+r0881	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	0.0	100.0	1 ac_e + 1 na1_e → 1 ac_c + 1 na1_c	1 ac_e + 1 na1_e → 1 ac_c + 1 na1_c	Identical	False	True
+r0885	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		-100.0	100.0	-100.0	100.0	1 gthrd_c + 1 pi_m → 1 gthrd_m + 1 pi_c	1 gthrd_c + 1 pi_m → 1 gthrd_m + 1 pi_c	Identical	True	True
+r0944	Shared	Transport / translocation	Exchanges	Transport, extracellular		-50.0	50.0	-100.0	100.0	1 spmd_c → 1 spmd_e	1 spmd_c → 1 spmd_e	Identical	False	True
+r1078	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 tyr_L_c → 1 tyr_L_m	1 tyr_L_c → 1 tyr_L_m	Identical	False	True
+r1148	Shared	Transport / translocation	Exchanges	Transport, peroxisomal		-50.0	50.0	-100.0	100.0	1 akg_c + 1 icit_x → 1 akg_x + 1 icit_c	1 akg_c + 1 icit_x → 1 akg_x + 1 icit_c	Identical	False	True
+r1427	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_c → 1 h_m + 1 his_L_m	1 h_c + 1 his_L_c → 1 h_m + 1 his_L_m	Identical	True	True
+r1434	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 ala_L_c → 1 ala_L_m	1 ala_L_c → 1 ala_L_m	Identical	False	True
+r1435	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 ser_L_c → 1 ser_L_m	1 ser_L_c → 1 ser_L_m	Identical	False	True
+r1455	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 h_c + 1 phe_L_c → 1 h_m + 1 phe_L_m	1 h_c + 1 phe_L_c → 1 h_m + 1 phe_L_m	Identical	False	True
+r1456	Shared	Transport / translocation	Exchanges	Transport, mitochondrial		-50.0	50.0	0.0	100.0	1 h_c + 1 phe_L_m → 1 h_m + 1 phe_L_c	1 h_c + 1 phe_L_m → 1 h_m + 1 phe_L_c	Identical	False	True
+r1544	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_c + 1 gly_e → 1 gln_L_e + 1 gly_c	1 gln_L_c + 1 gly_e → 1 gln_L_e + 1 gly_c	Identical	True	True
+r1546	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gly_e + 1 met_L_c → 1 gly_c + 1 met_L_e	1 gly_e + 1 met_L_c → 1 gly_c + 1 met_L_e	Identical	True	True
+r1559	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 ser_L_c → 1 ala_L_c + 1 ser_L_e	1 ala_L_e + 1 ser_L_c → 1 ala_L_c + 1 ser_L_e	Identical	True	True
+r1560	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 met_L_c → 1 ala_L_c + 1 met_L_e	1 ala_L_e + 1 met_L_c → 1 ala_L_c + 1 met_L_e	Identical	True	True
+r1569	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ala_L_e + 1 thr_L_c → 1 ala_L_c + 1 thr_L_e	1 ala_L_e + 1 thr_L_c → 1 ala_L_c + 1 thr_L_e	Identical	True	True
+r1573	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_e + 1 met_L_c → 1 gln_L_c + 1 met_L_e	1 gln_L_e + 1 met_L_c → 1 gln_L_c + 1 met_L_e	Identical	True	True
+r1585	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 met_L_c + 1 ser_L_e → 1 met_L_e + 1 ser_L_c	1 met_L_c + 1 ser_L_e → 1 met_L_e + 1 ser_L_c	Identical	True	True
+r1594	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ser_L_e + 1 thr_L_c → 1 ser_L_c + 1 thr_L_e	1 ser_L_e + 1 thr_L_c → 1 ser_L_c + 1 thr_L_e	Identical	True	True
+r1605	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 met_L_e + 1 thr_L_c → 1 met_L_c + 1 thr_L_e	1 met_L_e + 1 thr_L_c → 1 met_L_c + 1 thr_L_e	Identical	True	True
+r1667	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 arg_L_e + 1 orn_c → 1 arg_L_c + 1 orn_e	1 arg_L_e + 1 orn_c → 1 arg_L_c + 1 orn_e	Identical	True	True
+r1672	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 gly_e + 1 na1_e → 1 ala_L_e + 1 gly_c + 1 na1_c	1 ala_L_c + 1 gly_e + 1 na1_e → 1 ala_L_e + 1 gly_c + 1 na1_c	Identical	True	True
+r1673	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_c + 1 gly_e + 1 na1_e → 1 gln_L_e + 1 gly_c + 1 na1_c	1 gln_L_c + 1 gly_e + 1 na1_e → 1 gln_L_e + 1 gly_c + 1 na1_c	Identical	True	True
+r1674	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_e + 1 na1_e + 1 ser_L_c → 1 gly_c + 1 na1_c + 1 ser_L_e	1 gly_e + 1 na1_e + 1 ser_L_c → 1 gly_c + 1 na1_c + 1 ser_L_e	Identical	True	True
+r1675	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_e + 1 met_L_c + 1 na1_e → 1 gly_c + 1 met_L_e + 1 na1_c	1 gly_e + 1 met_L_c + 1 na1_e → 1 gly_c + 1 met_L_e + 1 na1_c	Identical	True	True
+r1684	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_e + 1 na1_e + 1 thr_L_c → 1 gly_c + 1 na1_c + 1 thr_L_e	1 gly_e + 1 na1_e + 1 thr_L_c → 1 gly_c + 1 na1_c + 1 thr_L_e	Identical	True	True
+r1687	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 gly_c + 1 na1_e → 1 ala_L_c + 1 gly_e + 1 na1_c	1 ala_L_e + 1 gly_c + 1 na1_e → 1 ala_L_c + 1 gly_e + 1 na1_c	Identical	True	True
+r1690	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 met_L_c + 1 na1_e → 1 ala_L_c + 1 met_L_e + 1 na1_c	1 ala_L_e + 1 met_L_c + 1 na1_e → 1 ala_L_c + 1 met_L_e + 1 na1_c	Identical	True	True
+r1702	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 gly_c + 1 na1_e → 1 gln_L_c + 1 gly_e + 1 na1_c	1 gln_L_e + 1 gly_c + 1 na1_e → 1 gln_L_c + 1 gly_e + 1 na1_c	Identical	True	True
+r1705	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 met_L_c + 1 na1_e → 1 gln_L_c + 1 met_L_e + 1 na1_c	1 gln_L_e + 1 met_L_c + 1 na1_e → 1 gln_L_c + 1 met_L_e + 1 na1_c	Identical	True	True
+r1717	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_c + 1 na1_e + 1 ser_L_e → 1 gly_e + 1 na1_c + 1 ser_L_c	1 gly_c + 1 na1_e + 1 ser_L_e → 1 gly_e + 1 na1_c + 1 ser_L_c	Identical	True	True
+r1720	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_c + 1 na1_e + 1 ser_L_e → 1 met_L_e + 1 na1_c + 1 ser_L_c	1 met_L_c + 1 na1_e + 1 ser_L_e → 1 met_L_e + 1 na1_c + 1 ser_L_c	Identical	True	True
+r1732	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_c + 1 met_L_e + 1 na1_e → 1 gly_e + 1 met_L_c + 1 na1_c	1 gly_c + 1 met_L_e + 1 na1_e → 1 gly_e + 1 met_L_c + 1 na1_c	Identical	True	True
+r1733	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 met_L_e + 1 na1_e → 1 ala_L_e + 1 met_L_c + 1 na1_c	1 ala_L_c + 1 met_L_e + 1 na1_e → 1 ala_L_e + 1 met_L_c + 1 na1_c	Identical	True	True
+r1734	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_c + 1 met_L_e + 1 na1_e → 1 gln_L_e + 1 met_L_c + 1 na1_c	1 gln_L_c + 1 met_L_e + 1 na1_e → 1 gln_L_e + 1 met_L_c + 1 na1_c	Identical	True	True
+r1735	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_e + 1 na1_e + 1 ser_L_c → 1 met_L_c + 1 na1_c + 1 ser_L_e	1 met_L_e + 1 na1_e + 1 ser_L_c → 1 met_L_c + 1 na1_c + 1 ser_L_e	Identical	True	True
+r1744	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_e + 1 na1_e + 1 thr_L_c → 1 met_L_c + 1 na1_c + 1 thr_L_e	1 met_L_e + 1 na1_e + 1 thr_L_c → 1 met_L_c + 1 na1_c + 1 thr_L_e	Identical	True	True
+r1867	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_c + 1 na1_e + 1 thr_L_e → 1 gly_e + 1 na1_c + 1 thr_L_c	1 gly_c + 1 na1_e + 1 thr_L_e → 1 gly_e + 1 na1_c + 1 thr_L_c	Identical	True	True
+r1871	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_c + 1 na1_e + 1 thr_L_e → 1 met_L_e + 1 na1_c + 1 thr_L_c	1 met_L_c + 1 na1_e + 1 thr_L_e → 1 met_L_e + 1 na1_c + 1 thr_L_c	Identical	True	True
+r1913	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 gly_e + 1 na1_e → 1 arg_L_e + 1 gly_c + 1 na1_c	1 arg_L_c + 1 gly_e + 1 na1_e → 1 arg_L_e + 1 gly_c + 1 na1_c	Identical	True	True
+r1914	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_e + 1 na1_e + 1 orn_c → 1 gly_c + 1 na1_c + 1 orn_e	1 gly_e + 1 na1_e + 1 orn_c → 1 gly_c + 1 na1_c + 1 orn_e	Identical	True	True
+r1918	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 arg_L_c + 1 na1_e → 1 ala_L_c + 1 arg_L_e + 1 na1_c	1 ala_L_e + 1 arg_L_c + 1 na1_e → 1 ala_L_c + 1 arg_L_e + 1 na1_c	Identical	True	True
+r1919	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_e + 1 na1_e + 1 orn_c → 1 ala_L_c + 1 na1_c + 1 orn_e	1 ala_L_e + 1 na1_e + 1 orn_c → 1 ala_L_c + 1 na1_c + 1 orn_e	Identical	True	True
+r1923	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 gln_L_e + 1 na1_e → 1 arg_L_e + 1 gln_L_c + 1 na1_c	1 arg_L_c + 1 gln_L_e + 1 na1_e → 1 arg_L_e + 1 gln_L_c + 1 na1_c	Identical	True	True
+r1924	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_e + 1 na1_e + 1 orn_c → 1 gln_L_c + 1 na1_c + 1 orn_e	1 gln_L_e + 1 na1_e + 1 orn_c → 1 gln_L_c + 1 na1_c + 1 orn_e	Identical	True	True
+r1928	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 na1_e + 1 ser_L_e → 1 arg_L_e + 1 na1_c + 1 ser_L_c	1 arg_L_c + 1 na1_e + 1 ser_L_e → 1 arg_L_e + 1 na1_c + 1 ser_L_c	Identical	True	True
+r1929	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 orn_c + 1 ser_L_e → 1 na1_c + 1 orn_e + 1 ser_L_c	1 na1_e + 1 orn_c + 1 ser_L_e → 1 na1_c + 1 orn_e + 1 ser_L_c	Identical	True	True
+r1933	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 met_L_e + 1 na1_e → 1 arg_L_e + 1 met_L_c + 1 na1_c	1 arg_L_c + 1 met_L_e + 1 na1_e → 1 arg_L_e + 1 met_L_c + 1 na1_c	Identical	True	True
+r1934	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_e + 1 na1_e + 1 orn_c → 1 met_L_c + 1 na1_c + 1 orn_e	1 met_L_e + 1 na1_e + 1 orn_c → 1 met_L_c + 1 na1_c + 1 orn_e	Identical	True	True
+r1978	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_c + 1 na1_e + 1 thr_L_e → 1 arg_L_e + 1 na1_c + 1 thr_L_c	1 arg_L_c + 1 na1_e + 1 thr_L_e → 1 arg_L_e + 1 na1_c + 1 thr_L_c	Identical	True	True
+r1979	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 na1_e + 1 orn_c + 1 thr_L_e → 1 na1_c + 1 orn_e + 1 thr_L_c	1 na1_e + 1 orn_c + 1 thr_L_e → 1 na1_c + 1 orn_e + 1 thr_L_c	Identical	True	True
+r2008	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 gly_c → 1 arg_L_c + 1 gly_e	1 arg_L_e + 1 gly_c → 1 arg_L_c + 1 gly_e	Identical	True	True
+r2009	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 ala_L_c + 1 arg_L_e → 1 ala_L_e + 1 arg_L_c	1 ala_L_c + 1 arg_L_e → 1 ala_L_e + 1 arg_L_c	Identical	True	True
+r2010	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 gln_L_c → 1 arg_L_c + 1 gln_L_e	1 arg_L_e + 1 gln_L_c → 1 arg_L_c + 1 gln_L_e	Identical	True	True
+r2011	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 ser_L_c → 1 arg_L_c + 1 ser_L_e	1 arg_L_e + 1 ser_L_c → 1 arg_L_c + 1 ser_L_e	Identical	True	True
+r2012	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 met_L_c → 1 arg_L_c + 1 met_L_e	1 arg_L_e + 1 met_L_c → 1 arg_L_c + 1 met_L_e	Identical	True	True
+r2021	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 arg_L_e + 1 thr_L_c → 1 arg_L_c + 1 thr_L_e	1 arg_L_e + 1 thr_L_c → 1 arg_L_c + 1 thr_L_e	Identical	True	True
+r2024	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gly_c + 1 orn_e → 1 gly_e + 1 orn_c	1 gly_c + 1 orn_e → 1 gly_e + 1 orn_c	Identical	True	True
+r2026	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 gln_L_c + 1 orn_e → 1 gln_L_e + 1 orn_c	1 gln_L_c + 1 orn_e → 1 gln_L_e + 1 orn_c	Identical	True	True
+r2027	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 orn_e + 1 ser_L_c → 1 orn_c + 1 ser_L_e	1 orn_e + 1 ser_L_c → 1 orn_c + 1 ser_L_e	Identical	True	True
+r2028	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 met_L_c + 1 orn_e → 1 met_L_e + 1 orn_c	1 met_L_c + 1 orn_e → 1 met_L_e + 1 orn_c	Identical	True	True
+r2037	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 orn_e + 1 thr_L_c → 1 orn_c + 1 thr_L_e	1 orn_e + 1 thr_L_c → 1 orn_c + 1 thr_L_e	Identical	True	True
+r2093	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 akg_c + 1 pyr_e → 1 akg_e + 1 pyr_c	1 akg_c + 1 pyr_e → 1 akg_e + 1 pyr_c	Identical	True	True
+r2094	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ac_c + 1 pyr_e → 1 ac_e + 1 pyr_c	1 ac_c + 1 pyr_e → 1 ac_e + 1 pyr_c	Identical	True	True
+r2097	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 lac_L_c + 1 pyr_e → 1 lac_L_e + 1 pyr_c	1 lac_L_c + 1 pyr_e → 1 lac_L_e + 1 pyr_c	Identical	True	True
+r2101	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ac_c + 1 akg_e → 1 ac_e + 1 akg_c	1 ac_c + 1 akg_e → 1 ac_e + 1 akg_c	Identical	True	True
+r2105	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 akg_e + 1 lac_L_c → 1 akg_c + 1 lac_L_e	1 akg_e + 1 lac_L_c → 1 akg_c + 1 lac_L_e	Identical	True	True
+r2112	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ac_e + 1 lac_L_c → 1 ac_c + 1 lac_L_e	1 ac_e + 1 lac_L_c → 1 ac_c + 1 lac_L_e	Identical	True	True
+r2395	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_c + 1 h_c + 1 lys_L_m → 1 arg_L_m + 1 h_m + 1 lys_L_c	1 arg_L_c + 1 h_c + 1 lys_L_m → 1 arg_L_m + 1 h_m + 1 lys_L_c	Identical	True	True
+r2396	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 lys_L_m + 1 orn_c → 1 h_m + 1 lys_L_c + 1 orn_m	1 h_c + 1 lys_L_m + 1 orn_c → 1 h_m + 1 lys_L_c + 1 orn_m	Identical	True	True
+r2397	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_c + 1 lys_L_m → 1 h_m + 1 his_L_m + 1 lys_L_c	1 h_c + 1 his_L_c + 1 lys_L_m → 1 h_m + 1 his_L_m + 1 lys_L_c	Identical	True	True
+r2398	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 citr_L_c + 1 h_c + 1 lys_L_m → 1 citr_L_m + 1 h_m + 1 lys_L_c	1 citr_L_c + 1 h_c + 1 lys_L_m → 1 citr_L_m + 1 h_m + 1 lys_L_c	Identical	True	True
+r2399	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_m + 1 h_c + 1 lys_L_c → 1 arg_L_c + 1 h_m + 1 lys_L_m	1 arg_L_m + 1 h_c + 1 lys_L_c → 1 arg_L_c + 1 h_m + 1 lys_L_m	Identical	True	True
+r2400	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_m + 1 h_c + 1 orn_c → 1 arg_L_c + 1 h_m + 1 orn_m	1 arg_L_m + 1 h_c + 1 orn_c → 1 arg_L_c + 1 h_m + 1 orn_m	Identical	True	True
+r2401	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_m + 1 h_c + 1 his_L_c → 1 arg_L_c + 1 h_m + 1 his_L_m	1 arg_L_m + 1 h_c + 1 his_L_c → 1 arg_L_c + 1 h_m + 1 his_L_m	Identical	True	True
+r2402	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_m + 1 citr_L_c + 1 h_c → 1 arg_L_c + 1 citr_L_m + 1 h_m	1 arg_L_m + 1 citr_L_c + 1 h_c → 1 arg_L_c + 1 citr_L_m + 1 h_m	Identical	True	True
+r2403	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 lys_L_c + 1 orn_m → 1 h_m + 1 lys_L_m + 1 orn_c	1 h_c + 1 lys_L_c + 1 orn_m → 1 h_m + 1 lys_L_m + 1 orn_c	Identical	True	True
+r2404	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_c + 1 h_c + 1 orn_m → 1 arg_L_m + 1 h_m + 1 orn_c	1 arg_L_c + 1 h_c + 1 orn_m → 1 arg_L_m + 1 h_m + 1 orn_c	Identical	True	True
+r2405	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_c + 1 orn_m → 1 h_m + 1 his_L_m + 1 orn_c	1 h_c + 1 his_L_c + 1 orn_m → 1 h_m + 1 his_L_m + 1 orn_c	Identical	True	True
+r2406	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_m + 1 lys_L_c → 1 h_m + 1 his_L_c + 1 lys_L_m	1 h_c + 1 his_L_m + 1 lys_L_c → 1 h_m + 1 his_L_c + 1 lys_L_m	Identical	True	True
+r2407	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_c + 1 h_c + 1 his_L_m → 1 arg_L_m + 1 h_m + 1 his_L_c	1 arg_L_c + 1 h_c + 1 his_L_m → 1 arg_L_m + 1 h_m + 1 his_L_c	Identical	True	True
+r2408	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_m + 1 orn_c → 1 h_m + 1 his_L_c + 1 orn_m	1 h_c + 1 his_L_m + 1 orn_c → 1 h_m + 1 his_L_c + 1 orn_m	Identical	True	True
+r2409	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 citr_L_c + 1 h_c + 1 his_L_m → 1 citr_L_m + 1 h_m + 1 his_L_c	1 citr_L_c + 1 h_c + 1 his_L_m → 1 citr_L_m + 1 h_m + 1 his_L_c	Identical	True	True
+r2410	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 citr_L_m + 1 h_c + 1 lys_L_c → 1 citr_L_c + 1 h_m + 1 lys_L_m	1 citr_L_m + 1 h_c + 1 lys_L_c → 1 citr_L_c + 1 h_m + 1 lys_L_m	Identical	True	True
+r2411	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 arg_L_c + 1 citr_L_m + 1 h_c → 1 arg_L_m + 1 citr_L_c + 1 h_m	1 arg_L_c + 1 citr_L_m + 1 h_c → 1 arg_L_m + 1 citr_L_c + 1 h_m	Identical	True	True
+r2412	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 citr_L_m + 1 h_c + 1 orn_c → 1 citr_L_c + 1 h_m + 1 orn_m	1 citr_L_m + 1 h_c + 1 orn_c → 1 citr_L_c + 1 h_m + 1 orn_m	Identical	True	True
+r2413	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 citr_L_m + 1 h_c + 1 his_L_c → 1 citr_L_c + 1 h_m + 1 his_L_m	1 citr_L_m + 1 h_c + 1 his_L_c → 1 citr_L_c + 1 h_m + 1 his_L_m	Identical	True	True
+r2416	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 h_c + 1 his_L_m → 1 h_m + 1 his_L_c	1 h_c + 1 his_L_m → 1 h_m + 1 his_L_c	Identical	True	True
+r2419	Shared	Transport / translocation	Transport, mitochondrial	Transport, mitochondrial		0.0	100.0	0.0	100.0	1 akg_c + 1 pi_m → 1 akg_m + 1 pi_c	1 akg_c + 1 pi_m → 1 akg_m + 1 pi_c	Identical	True	True
+r2471	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		0.0	100.0	0.0	100.0	1 h_e + 1 ser_L_e → 1 h_c + 1 ser_L_c	1 h_e + 1 ser_L_e → 1 h_c + 1 ser_L_c	Identical	True	True
+r2473	Shared	Transport / translocation	Transport, endoplasmic reticular	Transport, endoplasmic reticular		0.0	100.0	0.0	100.0	1 g6p_c + 1 pi_r → 1 g6p_r + 1 pi_c	1 g6p_c + 1 pi_r → 1 g6p_r + 1 pi_c	Identical	True	True
+r2516	Shared	Transport / translocation	Transport, peroxisomal	Transport, peroxisomal		-100.0	100.0	-100.0	100.0	1 h_x + 1 lac_L_x → 1 h_c + 1 lac_L_c	1 h_x + 1 lac_L_x → 1 h_c + 1 lac_L_c	Identical	True	True
+r2520	Shared	Transport / translocation	PyruvateMetabolism	Transport, mitochondrial	Pyruvate metabolism	-100.0	100.0	-100.0	100.0	1 akg_m + 1 gthrd_c → 1 akg_c + 1 gthrd_m	1 akg_m + 1 gthrd_c → 1 akg_c + 1 gthrd_m	Identical	True	True
+r2525	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 gln_L_e → 1 gln_L_c	1 gln_L_e → 1 gln_L_c	Identical	True	True
+r2526	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 ser_L_e → 1 ser_L_c	1 ser_L_e → 1 ser_L_c	Identical	True	True
+r2534	Shared	Transport / translocation	Transport, extracellular	Transport, extracellular		-100.0	100.0	-100.0	100.0	1 thr_L_e → 1 thr_L_c	1 thr_L_e → 1 thr_L_c	Identical	True	True
+13DAMPPOX	Human only	Biochemical		Beta-Alanine metabolism				0.0	100.0		1 13dampp_c + 1 h2o_c + 1 o2_c → 1 bamppald_c + 1 h2o2_c + 1 nh4_c			True
+2AMACSULT	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			0.0	100.0		1 2amac_c + 1 h_c + 1 nadph_c + 1 paps_c → 1 Lcyst_c + 1 nadp_c + 1 pap_c			True
+2DR1PP	Human only	Biochemical		Pyrimidine catabolism				0.0	100.0		1 2dr1p_c + 1 h2o_c → 1 drib_c + 1 pi_c			False
+3HLYTCL	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			0.0	100.0		1 34dhphe_c + 1 h_c → 1 co2_c + 1 dopa_c			True
+3MEACMPhc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 3ohacmp_c + 1 amet_c → 1 3meacmp_c + 1 ahcys_c + 2 h_c			False
+3MHISc	Human only	Biochemical		Histidine metabolism				-100.0	100.0		1 amet_c + 1 his_L_c → 1 3mhis_c + 1 ahcys_c + 2 h_c			False
+3SALAOX	Human only	Biochemical		Taurine and hypotaurine metabolism				0.0	100.0		2 3sala_c + 1 o2_c → 2 Lcyst_c			False
+3SPYRSP	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			0.0	100.0		1 3snpyr_c + 1 h2o_c → 1 pyr_c + 1 so3_c			False
+3SPYRSPm	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			0.0	100.0		1 3snpyr_m + 1 h2o_m → 1 pyr_m + 1 so3_m			False
+4OHBUTm	Human only	Biochemical		Glutamate metabolism	Glutamate metabolism			0.0	100.0		2 h_m + 1 nadh_m + 1 sucsal_m → 1 4ohbut_m + 1 nad_m			False
+AACTOOR	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 aact_c + 1 h2o_c + 1 o2_c → 1 h2o2_c + 1 mthgxl_c + 1 nh4_c			True
+AACTtm	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 aact_m → 1 aact_c			True
+ABTD	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 abt_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 xylu_L_c			True
+ABTD1	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 abt_D_c + 1 nad_c → 2 h_c + 1 nadh_c + 1 xylu_L_c			False
+ABUTD	Human only	Biochemical		Beta-Alanine metabolism				0.0	100.0		1 4abutn_c + 1 h2o_c + 1 nad_c → 1 4abut_c + 3 h_c + 1 nadh_c			True
+ACALDtm	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 acald_m → 1 acald_c			False
+ACALDtx	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 acald_x → 1 acald_c			False
+ACHOMm	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 accoa_m + 1 hom_L_m → 1 achom_L_m + 1 coa_m + 1 h_m			False
+ACOAD10m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 2mbcoa_m + 1 fad_m + 2 h_m → 1 2mb2coa_m + 1 fadh2_m			True
+ACOAD8m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 fad_m + 2 h_m + 1 ivcoa_m → 1 3mb2coa_m + 1 fadh2_m			True
+ADNK3	Human only	Biochemical		Purine synthesis	Purine metabolism			0.0	100.0		1 adn_c + 1 gtp_c → 1 amp_c + 1 gdp_c			False
+ADNK4	Human only	Biochemical		Purine synthesis	Purine metabolism			0.0	100.0		1 adn_c + 1 dgtp_c → 1 amp_c + 1 dgdp_c			False
+AHCYStd	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 ahcys_m → 1 ahcys_c			False
+ALAASNNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_e + 1 asn_L_c + 1 na1_e → 1 ala_L_c + 1 asn_L_e + 1 na1_c			True
+AM1A4NCShc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 am1acs_c + 2 h_c → 1 am1a4ncs_c + 1 amet_c			False
+AM1C4N9CShc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 am1c9cs_c + 2 h_c → 1 am1c4n9cs_c + 1 amet_c			False
+AM4N9CShc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 am9csa_c + 2 h_c → 1 am4n9cs_c + 1 amet_c			False
+AM4NCShr	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 csa_c + 1 h_c → 1 am4ncs_c + 1 amet_c			False
+AMETtd	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 amet_c → 1 amet_m			False
+AOBUTDsm	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 2aobut_m + 1 h_m → 1 aact_m + 1 co2_m			False
+ARGN1ASPMDte	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 N1aspmd_c + 1 arg_L_e → 1 N1aspmd_e + 1 arg_L_c			True
+ASNALANaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_c + 1 asn_L_e + 1 na1_e → 1 ala_L_e + 1 asn_L_c + 1 na1_c			True
+ASNGLNNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 gln_L_c + 1 na1_e → 1 asn_L_c + 1 gln_L_e + 1 na1_c			True
+ASNSERNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 na1_e + 1 ser_L_c → 1 asn_L_c + 1 na1_c + 1 ser_L_e			True
+ASNTHRNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 na1_e + 1 thr_L_c → 1 asn_L_c + 1 na1_c + 1 thr_L_e			True
+ASNt4	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 na1_e → 1 asn_L_c + 1 na1_c			True
+ASNtN1	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_e + 1 h_c + 2 na1_e → 1 asn_L_c + 1 h_e + 2 na1_c			True
+BANDMT	Human only	Biochemical		Miscellaneous				-100.0	100.0		1 amet_c + 1 band_c → 1 ahcys_c + 1 bandmt_c + 2 h_c			False
+BETALDHxm	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 betald_m + 1 h2o_m + 1 nad_m → 1 glyb_m + 3 h_m + 1 nadh_m			True
+BPNT	Human only	Biochemical		Nucleotide interconversion				0.0	100.0		1 h2o_c + 1 pap_c → 1 amp_c + 1 pi_c			True
+CATr	Human only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			0.0	100.0		2 h2o2_r → 2 h2o_r + 1 o2_r			False
+CBPPer	Human only	Biochemical		Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis			0.0	100.0		1 cbp_r + 1 glc_D_r + 1 h_r → 1 co2_r + 1 g6p_r + 1 nh4_r			True
+CHLP	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 cholp_c + 1 h2o_c → 1 chol_c + 1 pi_c			True
+CHOLK	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 atp_c + 1 chol_c → 1 adp_c + 1 cholp_c + 2 h_c			True
+CITL	Human only	Biochemical		Citric acid cycle	TCA cycle			0.0	100.0		1 cit_c → 1 ac_c + 1 oaa_c			False
+CRTNsyn	Human only	Biochemical		Urea cycle	Urea cycle			0.0	100.0		1 pcreat_c → 1 crtn_c + 1 pi_c			False
+CRVSM1SPhc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 crvsm22_c + 1 h2o_c + 2 h_c → 1 amet_c + 1 crvsm1_c			False
+CYOOm3i	Human only	Transport / translocation		ETC_Rxns	Electron transport chain			0.0	100.0		4 focytC_m + 7.92 h_m + 1 o2_m → 4 ficytC_m + 1.96 h2o_m + 4 h_i + 0.02 o2s_m			True
+DDPGAm	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			-100.0	100.0		1 4h2oglt_m → 1 glx_m + 1 pyr_m			True
+DELACCRVSM23hc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 ahcys_c + 1 crvsm31_c + 1 h2o_c + 2 h_c → 1 amet_c + 1 crvsm23_c			False
+DGULND	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 3dhguln_c + 1 h_c → 1 co2_c + 1 xylu_L_c			False
+DHAPtc	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 dhap_m → 1 dhap_c			True
+DM_4abut_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 4abut_c → 			False
+DM_4hrpo	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 4hpro_LT_m → 			False
+DM_Lkynr_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 Lkynr_c → 			False
+DM_adrnl_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 adrnl_c → 			False
+DM_akg_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 akg_c → 			False
+DM_bandmt_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 bandmt_c → 			False
+DM_dopa_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 dopa_c → 			False
+DM_hista_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 hista_c → 			False
+DM_kynate_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 kynate_c → 			False
+DM_na1_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 na1_c → 			False
+DM_ncam	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 ncam_c → 			False
+DM_nrpphr_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 nrpphr_c → 			False
+DM_pchol_hs_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 pchol_hs_c → 			False
+DM_pcreat_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 pcreat_c → 			False
+DM_pe_hs_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 pe_hs_c → 			False
+DM_sprm_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 sprm_c → 			False
+DRBK	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 atp_c + 1 drib_c → 1 2dr5p_c + 1 adp_c + 2 h_c			True
+EX_N1aspmd_e	Human only	Exchange / demand		Exchange/demand reaction				-100.0	100.0		1 N1aspmd_e → 			True
+EX_asn_L_e	Human only	Exchange / demand		Exchange/demand reaction				-100.0	100.0		1 asn_L_e → 			True
+EX_hom_L_e	Human only	Exchange / demand		Exchange/demand reaction				-100.0	100.0		1 hom_L_e → 			True
+EX_phe_L_e	Human only	Exchange / demand		Exchange/demand reaction				-100.0	100.0		1 phe_L_e → 			True
+FldAct	Human only	Biochemical		Miscellaneous				0.0	100.0		1 fald_c + 1 thf_c → 1 h2o_c + 1 mlthf_c			False
+G5SADrm	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			-100.0	100.0		1 glu5sa_m → 1 1pyr5c_m + 1 h2o_m + 1 h_m			False
+G5SADs	Human only	Biochemical		Urea cycle	Urea cycle			0.0	100.0		1 glu5sa_c → 1 1pyr5c_c + 1 h2o_c + 1 h_c			False
+G6PPer	Human only	Biochemical		Glycolysis/gluconeogenesis	Glycolysis / gluconeogenesis			0.0	100.0		1 g6p_r + 1 h2o_r → 1 glc_D_r + 1 pi_r			True
+GLCURter	Human only	Transport / translocation		Transport, endoplasmic reticular				0.0	100.0		1 glcur_c → 1 glcur_r			True
+GLCter	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 glc_D_c → 1 glc_D_r			True
+GLNASNNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 gln_L_e + 1 na1_e → 1 asn_L_e + 1 gln_L_c + 1 na1_c			True
+GLU5SAtmc	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 glu5sa_m → 1 glu5sa_c			True
+GLXO1	Human only	Biochemical		Glyoxylate and dicarboxylate metabolism	Glyoxylate / dicarboxylate			0.0	100.0		1 glx_c + 1 h2o_c + 1 nad_c → 3 h_c + 1 nadh_c + 1 oxa_c			True
+GLXtm	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 glx_c → 1 glx_m			True
+GLXtp	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 glx_c → 1 glx_x			True
+GLYACm	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 accoa_m + 1 gly_m → 1 acgly_m + 1 coa_m + 1 h_m			False
+GLYBtm	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 glyb_m → 1 glyb_c			True
+GLYC3PFADm	Human only	Biochemical		ETC_Rxns	Electron transport chain			0.0	100.0		1 fad_m + 1 glyc3p_m + 2 h_m → 1 dhap_m + 1 fadh2_m			False
+GLYC3Ptm	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 glyc3p_c → 1 glyc3p_m			False
+GLYCLTDy	Human only	Biochemical		Glyoxylate and dicarboxylate metabolism	Glyoxylate / dicarboxylate			0.0	100.0		1 glx_c + 2 h_c + 1 nadph_c → 1 glyclt_c + 1 nadp_c			True
+GLYOp	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 gly_x + 1 h2o_x + 1 o2_x → 1 glx_x + 1 h2o2_x + 1 nh4_x			True
+GLYPHEHYc	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 glyphe_c + 1 h2o_c → 1 gly_c + 1 phe_L_c			False
+GTHO	Human only	Biochemical		Glutamate metabolism	Glutamate metabolism			0.0	100.0		1 gthox_c + 2 h_c + 1 nadph_c → 2 gthrd_c + 1 nadp_c			False
+GTHOm	Human only	Biochemical		Glutamate metabolism	Glutamate metabolism			0.0	100.0		1 gthox_m + 2 h_m + 1 nadph_m → 2 gthrd_m + 1 nadp_m			True
+GTHP	Human only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			0.0	100.0		2 gthrd_c + 1 h2o2_c → 1 gthox_c + 2 h2o_c			True
+GTHPm	Human only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			0.0	100.0		2 gthrd_m + 1 h2o2_m → 1 gthox_m + 2 h2o_m			True
+GULN3D	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 guln_c + 1 nad_c → 1 3dhguln_c + 2 h_c + 1 nadh_c			True
+GULNDer	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 glcur_r + 2 h_r + 1 nadph_r → 1 guln_r + 1 nadp_r			True
+GULNter	Human only	Transport / translocation		Transport, endoplasmic reticular				0.0	100.0		1 guln_r → 1 guln_c			False
+GUR1PP	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 glcur1p_c + 1 h2o_c → 1 glcur_c + 1 pi_c			False
+H2O2itr	Human only	Transport / translocation		Drug metabolism				-100.0	100.0		1 h2o2_r → 1 h2o2_c			False
+H2O2tn	Human only	Transport / translocation		Transport, nuclear				-100.0	100.0		1 h2o2_c → 1 h2o2_n			True
+HEXGLYc	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 gly_c + 1 hxcoa_c → 1 coa_c + 1 h_c + 1 hexgly_c			False
+HMR_0653	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 amet_c + 1 pe_hs_c → 1 M02686_c + 1 ahcys_c + 2 h_c			False
+HMR_0654	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 M02686_c + 1 amet_c → 1 M02758_c + 1 ahcys_c + 1 h_c			False
+HMR_0657	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 M02758_c + 1 amet_c → 1 ahcys_c + 1 pchol_hs_c			False
+HMR_1095	Human only	Transport / translocation		Transport, nuclear				-100.0	100.0		1 h_c → 1 h_n			False
+HMR_3832	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			0.0	100.0		1 arg_L_c + 1 h2o_c → 1 citr_L_c + 1 nh4_c			False
+HMR_3867	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 fald_c → 1 fald_x			False
+HMR_3953	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 6pgc_c → 1 6pgc_r			False
+HMR_4078	Human only	Biochemical		Beta-Alanine metabolism				0.0	100.0		1 h2o_c + 1 o2_c + 1 sprm_c → 1 bamppald_c + 1 h2o2_c + 1 spmd_c			False
+HMR_4284	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 thr_L_c → 1 acald_c + 1 gly_c			False
+HMR_4790	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 ala_L_c → 1 ala_L_x			False
+HMR_4957	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 cit_m → 1 cit_c			False
+HMR_4964	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 cit_c + 1 h_c + 1 mal_L_m → 1 cit_m + 1 h_m + 1 mal_L_c			False
+HMR_5101	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 gln_L_c + 1 h_c → 1 gln_L_m + 1 h_m			False
+HMR_5390	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			0.0	100.0		1 h2o_c + 1 met_L_c + 1 o2_c → 1 2kmb_c + 1 h2o2_c + 1 nh4_c			True
+HMR_6729	Human only	Biochemical		Phenylalanine metabolism				0.0	100.0		2 h_c + 1 o2_c + 1 tyr_L_c → 1 34dhphe_c + 1 h2o_c			True
+HMR_6986	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 icit_c → 1 icit_x			False
+HMR_7703	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 glyclt_c + 1 o2_c → 1 glx_c + 1 h2o2_c			True
+HMR_9680	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 oaa_x → 1 oaa_c			False
+HMR_9718	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 atp_c + 1 hom_L_c → 1 adp_c + 2 h_c + 1 phom_c			False
+HOMt4	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 na1_e → 1 hom_L_c + 1 na1_c			True
+KYNATESYN	Human only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			0.0	100.0		1 4aphdob_c → 1 h2o_c + 1 kynate_c			False
+L_LACDcm	Human only	Transport / translocation		Pyruvate metabolism	Pyruvate metabolism			0.0	100.0		2 ficytC_m + 1 lac_L_c → 2 focytC_m + 2 h_c + 1 pyr_c			False
+MAL_Ltx	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 mal_L_x → 1 mal_L_c			True
+MDHx	Human only	Biochemical		Citric acid cycle	TCA cycle			-100.0	100.0		1 mal_L_x + 1 nad_x → 2 h_x + 1 nadh_x + 1 oaa_x			False
+METTRANSc	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			-100.0	100.0		1 met_L_c + 1 pyr_c → 1 4mtob_c + 1 ala_L_c			False
+MGSA	Human only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			0.0	100.0		1 dhap_c → 1 mthgxl_c + 1 pi_c			False
+MGSA2	Human only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			0.0	100.0		1 g3p_c → 1 mthgxl_c + 1 pi_c			False
+MMSAD1m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 2mop_m + 1 coa_m + 1 nad_m → 1 co2_m + 1 h_m + 1 nadh_m + 1 ppcoa_m			True
+NH4tp	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 nh4_c → 1 nh4_x			True
+NH4tr	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 nh4_c → 1 nh4_r			True
+O2St	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 o2s_c → 1 o2s_e			True
+O2Stm	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 o2s_c → 1 o2s_m			True
+O2Stn	Human only	Transport / translocation		Transport, nuclear				-100.0	100.0		1 o2s_c → 1 o2s_n			True
+O2Stx	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 o2s_c → 1 o2s_x			True
+O2ter	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 o2_c → 1 o2_r			True
+O2tn	Human only	Transport / translocation		Transport, nuclear				-100.0	100.0		1 o2_c → 1 o2_n			True
+OAADC	Human only	Biochemical		Miscellaneous				0.0	100.0		1 h_c + 1 oaa_c → 1 co2_c + 1 pyr_c			False
+OBDHc	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 2obut_c + 1 coa_c + 1 nad_c → 1 co2_c + 1 h_c + 1 nadh_c + 1 ppcoa_c			False
+OIVD1m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 4mop_m + 1 coa_m + 1 nad_m → 1 co2_m + 1 h_m + 1 ivcoa_m + 1 nadh_m			True
+OIVD2m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 3mob_m + 1 coa_m + 1 nad_m → 1 co2_m + 1 h_m + 1 ibcoa_m + 1 nadh_m			True
+OIVD3m	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 3mop_m + 1 coa_m + 1 nad_m → 1 2mbcoa_m + 1 co2_m + 1 h_m + 1 nadh_m			True
+P5CR	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			0.0	100.0		1 1pyr5c_c + 3 h_c + 1 nadph_c → 1 nadp_c + 1 pro_L_c			True
+PHEt4	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 phe_L_e → 1 na1_c + 1 phe_L_c			True
+PHEtec	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 phe_L_e → 1 phe_L_c			True
+PHEyLATthc	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_c + 1 h_e + 1 phe_L_e → 1 arg_L_e + 1 h_c + 1 phe_L_c			True
+PPIOGLYc	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 gly_m + 1 ppcoa_m → 1 coa_m + 1 h_m + 1 ppiogly_m			False
+PRO1x	Human only	Biochemical		Transport, extracellular				0.0	100.0		1 nad_c + 1 pro_L_c → 1 1pyr5c_c + 3 h_c + 1 nadh_c			True
+PROD2	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			0.0	100.0		1 fad_c + 1 h_c + 1 pro_L_c → 1 1pyr5c_c + 1 fadh2_c			True
+PROFVShc	Human only	Biochemical		Drug metabolism				0.0	100.0		2 amet_c + 1 h2o_c + 1 profvscoa_c → 2 ahcys_c + 1 coa_c + 4 h_c + 1 profvs_c			False
+PROtm	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 pro_L_c → 1 pro_L_m			True
+PSDm_hsc	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 h_c + 1 ps_hs_c → 1 co2_c + 1 pe_hs_c			False
+PTCRTD	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 ptrc_e → 1 ptrc_c			False
+PTRCOX1	Human only	Biochemical		Arginine and proline metabolism	Arginine / proline metabolism			0.0	100.0		1 h2o_c + 1 o2_c + 1 ptrc_c → 1 4abutn_c + 1 h2o2_c + 1 nh4_c			True
+RBK	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 atp_c + 1 rib_D_c → 1 adp_c + 2 h_c + 1 r5p_c			False
+RBK_D	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 atp_c + 1 rbl_D_c → 1 adp_c + 2 h_c + 1 ru5p_D_c			False
+RE0124C	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 atp_c + 1 glcn_c → 1 6pgc_c + 1 adp_c + 2 h_c			False
+RE0383C	Human only	Biochemical		Miscellaneous				-100.0	100.0		1 guln_c + 1 nadp_c → 1 glcur_c + 2 h_c + 1 nadph_c			True
+RE0453C	Human only	Biochemical		Pyrimidine synthesis				-100.0	100.0		1 datp_c + 1 dtdp_c → 1 dadp_c + 1 dttp_c + 1 h_c			False
+RE0691C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 4abutn_c → 1 CE1944_c + 1 h2o_c			False
+RE1234C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 accoa_c + 1 spmd_c → 1 N1aspmd_c + 1 coa_c + 1 h_c			False
+RE1235C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 accoa_c + 1 spmd_c → 1 coa_c + 1 h_c + 1 n8aspmd_c			False
+RE1897C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 nad_c + 1 spmd_c → 1 CE5586_c + 2 h_c + 1 nadh_c			False
+RE1898C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 CE5586_c → 1 13dampp_c + 1 CE1944_c			False
+RE1918C	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			-100.0	100.0		1 acald_c + 1 dopa_c → 1 C09642_c + 1 h2o_c			False
+RE1923C	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			0.0	100.0		1 C09642_c + 1 amet_c → 1 CE4890_c + 1 ahcys_c + 2 h_c			False
+RE1925C	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			-100.0	100.0		1 3moxtyr_c + 1 acald_c → 1 CE4890_c + 1 h2o_c			False
+RE2034C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 C02356_c + 1 akg_c → 1 2obut_c + 1 glu_L_c			True
+RE2111M	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 3mb2coa_m + 1 gly_m → 1 CE2026_m + 1 coa_m + 1 h_m			False
+RE2122C	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			0.0	100.0		1 34dhphe_c + 1 amet_c → 1 CE2176_c + 1 ahcys_c + 2 h_c			False
+RE2127C	Human only	Biochemical		Miscellaneous				0.0	100.0		1 amet_c + 1 bgly_c → 1 CE2934_c + 1 ahcys_c + 2 h_c			False
+RE2427M	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 gly_m + 1 ivcoa_m → 1 CE4968_m + 1 coa_m + 1 h_m			False
+RE2428M	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 2mbcoa_m + 1 gly_m → 1 CE4970_m + 1 coa_m + 1 h_m			False
+RE2429M	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 gly_m + 1 ibcoa_m → 1 CE4969_m + 1 coa_m + 1 h_m			False
+RE2562C	Human only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			0.0	100.0		1 CE1918_c + 1 amet_c → 1 CE6205_c + 1 ahcys_c + 2 h_c			False
+RE2644C	Human only	Biochemical		Urea cycle	Urea cycle			-100.0	100.0		1 CE1556_c + 1 h2o_c → 1 ac_c + 1 asn_L_c			False
+RE3347C	Human only	Biochemical		Vitamin B2 metabolism				0.0	100.0		1 fad_c + 4 h_c + 1 nadh_c → 1 fadh2_c + 1 nad_c			False
+S3MEACMPhc	Human only	Biochemical		Drug metabolism				0.0	100.0		1 3meacmp_c + 1 ahcys_c + 1 h_c + 1 paps_c → 1 amet_c + 1 pap_c + 1 s3meacmp_c			False
+SERASNNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 na1_e + 1 ser_L_e → 1 asn_L_e + 1 na1_c + 1 ser_L_c			True
+SPMDOX	Human only	Biochemical		Beta-Alanine metabolism				0.0	100.0		1 h2o_c + 1 o2_c + 1 spmd_c → 1 13dampp_c + 1 4abutn_c + 1 h2o2_c			False
+SPODM	Human only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			0.0	100.0		2 h_c + 2 o2s_c → 1 h2o2_c + 1 o2_c			True
+SPODMm	Human only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			0.0	100.0		2 h_m + 2 o2s_m → 1 h2o2_m + 1 o2_m			True
+SPODMn	Human only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			0.0	100.0		2 h_n + 2 o2s_n → 1 h2o2_n + 1 o2_n			True
+SPODMx	Human only	Biochemical		ROS detoxification	Glutathione / ROS metabolism			0.0	100.0		2 h_x + 2 o2s_x → 1 h2o2_x + 1 o2_x			True
+SUBGLYc	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 gly_c + 1 sbcoa_c → 1 coa_c + 1 h_c + 1 subgly_c			False
+THRACm	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			0.0	100.0		1 accoa_m + 1 thr_L_m → 1 acthr_L_m + 1 coa_m + 1 h_m			False
+THRASNNaEx	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 na1_e + 1 thr_L_e → 1 asn_L_e + 1 na1_c + 1 thr_L_c			True
+TIGGLYc	Human only	Biochemical		Glycine, serine, alanine, and threonine metabolism	Glycine / serine / threonine			-100.0	100.0		1 2mb2coa_m + 1 gly_m → 1 coa_m + 1 h_m + 1 tiggly_m			False
+TYRDOPO	Human only	Biochemical		Tyrosine metabolism	Tyrosine metabolism			0.0	100.0		1 o2_c + 2 tyr_L_c → 2 34dhphe_c			True
+The	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 h_e → 1 h_c			False
+UDPG1P	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 h2o_c + 1 udpglcur_c → 1 glcur1p_c + 2 h_c + 1 ump_c			False
+UDPGNP	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 h2o_c + 1 udpglcur_c → 1 glcur_c + 1 udp_c			True
+UMPK	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 atp_c + 1 ump_c → 1 adp_c + 1 udp_c			True
+UMPK2	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 ctp_c + 1 h_c + 1 ump_c → 1 cdp_c + 1 udp_c			True
+UMPK3	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 h_c + 1 ump_c + 1 utp_c → 2 udp_c			True
+UMPK4	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 gtp_c + 1 h_c + 1 ump_c → 1 gdp_c + 1 udp_c			True
+UMPK5	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 datp_c + 1 ump_c → 1 dadp_c + 1 udp_c			True
+UMPK7	Human only	Biochemical		Nucleotide interconversion				-100.0	100.0		1 dgtp_c + 1 h_c + 1 ump_c → 1 dgdp_c + 1 udp_c			True
+UNK3r	Human only	Biochemical		Methionine and cysteine metabolism	Methionine / cysteine			-100.0	100.0		1 2kmb_c + 1 glu_L_c → 1 akg_c + 1 met_L_c			False
+XYLK	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			0.0	100.0		1 atp_c + 1 xylu_D_c → 1 adp_c + 2 h_c + 1 xu5p_D_c			True
+XYLTD_Dr	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 nad_c + 1 xylt_c → 2 h_c + 1 nadh_c + 1 xylu_D_c			False
+XYLUR	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		2 h_c + 1 nadph_c + 1 xylu_L_c → 1 nadp_c + 1 xylt_c			True
+r0021	Human only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			-100.0	100.0		2 gthrd_c + 1 nad_c → 1 gthox_c + 2 h_c + 1 nadh_c			False
+r0022	Human only	Biochemical		Glutathione metabolism	Glutathione / ROS metabolism			-100.0	100.0		2 gthrd_m + 1 nad_m → 1 gthox_m + 2 h_m + 1 nadh_m			False
+r0055	Human only	Biochemical		Pyruvate metabolism	Pyruvate metabolism			0.0	100.0		1 h2o_c + 1 mthgxl_c + 1 nadp_c → 3 h_c + 1 nadph_c + 1 pyr_c			False
+r0156	Human only	Biochemical		Urea cycle	Urea cycle			0.0	100.0		1 gln_L_c + 1 pyr_c → 1 HC00591_c + 1 ala_L_c			False
+r0157	Human only	Biochemical		Urea cycle	Urea cycle			0.0	100.0		1 gln_L_m + 1 pyr_m → 1 HC00591_m + 1 ala_L_m			False
+r0186	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 ethamp_c + 1 h2o_c → 1 acald_c + 1 nh4_c + 1 pi_c			True
+r0202m	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			0.0	100.0		1 glyc3p_m + 1 nad_m → 1 dhap_m + 2 h_m + 1 nadh_m			False
+r0317	Human only	Biochemical		Miscellaneous				-100.0	100.0		1 cit_m → 1 HC00342_m + 1 h2o_m			True
+r0426	Human only	Biochemical		Miscellaneous				0.0	100.0		1 icit_m → 1 HC00342_m + 1 h2o_m			True
+r0480	Human only	Biochemical		Glycerophospholipid metabolism	Glycerophospholipid metabolism			-100.0	100.0		1 amet_c + 1 ethamp_c → 1 HC00718_c + 1 ahcys_c + 2 h_c			False
+r0603	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 2mbcoa_m + 1 q10_m → 1 2mb2coa_m + 1 q10h2_m			True
+r0647	Human only	Biochemical		Tryptophan metabolism	Tryptophan metabolism			-100.0	100.0		1 C02470_c + 1 h2o_c → 1 42A3HP24DB_c			False
+r0655	Human only	Biochemical		Valine, leucine, and isoleucine metabolism	Branched-chain amino acids			0.0	100.0		1 ivcoa_m + 1 q10_m → 1 3mb2coa_m + 1 q10h2_m			True
+r0784	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		1 nad_c + 1 xylt_c → 2 h_c + 1 nadh_c + 1 xylu_L_c			False
+r0788	Human only	Biochemical		Sphingolipid metabolism				-100.0	100.0		1 HC00718_c + 1 amet_c → 1 HC01842_c + 1 ahcys_c + 2 h_c			False
+r0789	Human only	Biochemical		Sphingolipid metabolism				-100.0	100.0		1 HC01842_c + 1 amet_c → 1 ahcys_c + 1 cholp_c + 2 h_c			False
+r0796	Human only	Biochemical		Pentose phosphate pathway	Pentose phosphate pathway			-100.0	100.0		2 h_c + 1 nadh_c + 1 rib_D_c → 1 nad_c + 1 rbt_c			False
+r0838	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 nh4_c → 1 nh4_m			False
+r0840	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 r5p_c → 1 r5p_r			False
+r0841	Human only	Transport / translocation		Transport, endoplasmic reticular				-100.0	100.0		1 ru5p_D_c → 1 ru5p_D_r			False
+r0853	Human only	Transport / translocation		Purine catabolism	Purine metabolism			0.0	100.0		1 atp_c + 1 pi_m → 1 atp_m + 1 pi_c			False
+r0911	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 glu_L_m + 1 pro_L_c → 1 glu_L_c + 1 pro_L_m			False
+r0913	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 icit_m + 1 mal_L_c → 1 icit_c + 1 mal_L_m			False
+r0915	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 cit_c + 1 succ_m → 1 cit_m + 1 succ_c			False
+r0917	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 cit_c + 1 icit_m → 1 cit_m + 1 icit_c			False
+r1109	Human only	Biochemical		Miscellaneous				0.0	100.0		1 cit_m → 1 ac_m + 1 oaa_m			False
+r1147	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 akg_c + 1 icit_m → 1 akg_m + 1 icit_c			False
+r1291	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 ppcoa_c → 1 ppcoa_m			True
+r1428	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 dhap_c → 1 dhap_x			False
+r1429	Human only	Transport / translocation		Transport, peroxisomal				-100.0	100.0		1 glyc3p_c → 1 glyc3p_x			False
+r1440	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 thr_L_c → 1 thr_L_m			True
+r1548	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 gly_e + 1 phe_L_c → 1 gly_c + 1 phe_L_e			True
+r1553	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_c + 1 gly_e → 1 asn_L_e + 1 gly_c			True
+r1556	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 gly_e + 1 hom_L_c → 1 gly_c + 1 hom_L_e			True
+r1562	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 ala_L_e + 1 phe_L_c → 1 ala_L_c + 1 phe_L_e			True
+r1567	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 ala_L_e + 1 asn_L_c → 1 ala_L_c + 1 asn_L_e			True
+r1570	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 ala_L_e + 1 hom_L_c → 1 ala_L_c + 1 hom_L_e			True
+r1575	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 gln_L_e + 1 phe_L_c → 1 gln_L_c + 1 phe_L_e			True
+r1580	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_c + 1 gln_L_e → 1 asn_L_e + 1 gln_L_c			True
+r1583	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 gln_L_e + 1 hom_L_c → 1 gln_L_c + 1 hom_L_e			True
+r1587	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 phe_L_c + 1 ser_L_e → 1 phe_L_e + 1 ser_L_c			True
+r1592	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_c + 1 ser_L_e → 1 asn_L_e + 1 ser_L_c			True
+r1595	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 hom_L_c + 1 ser_L_e → 1 hom_L_e + 1 ser_L_c			True
+r1598	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 met_L_e + 1 phe_L_c → 1 met_L_c + 1 phe_L_e			True
+r1603	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_c + 1 met_L_e → 1 asn_L_e + 1 met_L_c			True
+r1606	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 hom_L_c + 1 met_L_e → 1 hom_L_e + 1 met_L_c			True
+r1622	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_c + 1 phe_L_e → 1 asn_L_e + 1 phe_L_c			True
+r1624	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 phe_L_e + 1 thr_L_c → 1 phe_L_c + 1 thr_L_e			True
+r1625	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 hom_L_c + 1 phe_L_e → 1 hom_L_e + 1 phe_L_c			True
+r1654	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_e + 1 thr_L_c → 1 asn_L_c + 1 thr_L_e			True
+r1655	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_e + 1 hom_L_c → 1 asn_L_c + 1 hom_L_e			True
+r1660	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 hom_L_c + 1 thr_L_e → 1 hom_L_e + 1 thr_L_c			True
+r1677	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gly_e + 1 na1_e + 1 phe_L_c → 1 gly_c + 1 na1_c + 1 phe_L_e			True
+r1682	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 gly_e + 1 na1_e → 1 asn_L_e + 1 gly_c + 1 na1_c			True
+r1685	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gly_e + 1 hom_L_c + 1 na1_e → 1 gly_c + 1 hom_L_e + 1 na1_c			True
+r1692	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_e + 1 na1_e + 1 phe_L_c → 1 ala_L_c + 1 na1_c + 1 phe_L_e			True
+r1700	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_e + 1 hom_L_c + 1 na1_e → 1 ala_L_c + 1 hom_L_e + 1 na1_c			True
+r1707	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gln_L_e + 1 na1_e + 1 phe_L_c → 1 gln_L_c + 1 na1_c + 1 phe_L_e			True
+r1715	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gln_L_e + 1 hom_L_c + 1 na1_e → 1 gln_L_c + 1 hom_L_e + 1 na1_c			True
+r1722	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 phe_L_c + 1 ser_L_e → 1 na1_c + 1 phe_L_e + 1 ser_L_c			True
+r1730	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_c + 1 na1_e + 1 ser_L_e → 1 hom_L_e + 1 na1_c + 1 ser_L_c			True
+r1737	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 met_L_e + 1 na1_e + 1 phe_L_c → 1 met_L_c + 1 na1_c + 1 phe_L_e			True
+r1742	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 met_L_e + 1 na1_e → 1 asn_L_e + 1 met_L_c + 1 na1_c			True
+r1745	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_c + 1 met_L_e + 1 na1_e → 1 hom_L_e + 1 met_L_c + 1 na1_c			True
+r1762	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gly_c + 1 na1_e + 1 phe_L_e → 1 gly_e + 1 na1_c + 1 phe_L_c			True
+r1763	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_c + 1 na1_e + 1 phe_L_e → 1 ala_L_e + 1 na1_c + 1 phe_L_c			True
+r1764	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gln_L_c + 1 na1_e + 1 phe_L_e → 1 gln_L_e + 1 na1_c + 1 phe_L_c			True
+r1765	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 phe_L_e + 1 ser_L_c → 1 na1_c + 1 phe_L_c + 1 ser_L_e			True
+r1766	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 met_L_c + 1 na1_e + 1 phe_L_e → 1 met_L_e + 1 na1_c + 1 phe_L_c			True
+r1772	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 na1_e + 1 phe_L_e → 1 asn_L_e + 1 na1_c + 1 phe_L_c			True
+r1774	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 phe_L_e + 1 thr_L_c → 1 na1_c + 1 phe_L_c + 1 thr_L_e			True
+r1775	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_c + 1 na1_e + 1 phe_L_e → 1 hom_L_e + 1 na1_c + 1 phe_L_c			True
+r1837	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 gly_c + 1 na1_e → 1 asn_L_c + 1 gly_e + 1 na1_c			True
+r1841	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 met_L_c + 1 na1_e → 1 asn_L_c + 1 met_L_e + 1 na1_c			True
+r1843	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 na1_e + 1 phe_L_c → 1 asn_L_c + 1 na1_c + 1 phe_L_e			True
+r1850	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 hom_L_c + 1 na1_e → 1 asn_L_c + 1 hom_L_e + 1 na1_c			True
+r1873	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 phe_L_c + 1 thr_L_e → 1 na1_c + 1 phe_L_e + 1 thr_L_c			True
+r1880	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_c + 1 na1_e + 1 thr_L_e → 1 hom_L_e + 1 na1_c + 1 thr_L_c			True
+r1882	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gly_c + 1 hom_L_e + 1 na1_e → 1 gly_e + 1 hom_L_c + 1 na1_c			True
+r1883	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 ala_L_c + 1 hom_L_e + 1 na1_e → 1 ala_L_e + 1 hom_L_c + 1 na1_c			True
+r1884	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 gln_L_c + 1 hom_L_e + 1 na1_e → 1 gln_L_e + 1 hom_L_c + 1 na1_c			True
+r1885	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 na1_e + 1 ser_L_c → 1 hom_L_c + 1 na1_c + 1 ser_L_e			True
+r1886	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 met_L_c + 1 na1_e → 1 hom_L_c + 1 met_L_e + 1 na1_c			True
+r1888	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 na1_e + 1 phe_L_c → 1 hom_L_c + 1 na1_c + 1 phe_L_e			True
+r1893	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 hom_L_e + 1 na1_e → 1 asn_L_e + 1 hom_L_c + 1 na1_c			True
+r1895	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 na1_e + 1 thr_L_c → 1 hom_L_c + 1 na1_c + 1 thr_L_e			True
+r1943	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_c + 1 na1_e + 1 phe_L_e → 1 arg_L_e + 1 na1_c + 1 phe_L_c			True
+r1944	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 na1_e + 1 orn_c + 1 phe_L_e → 1 na1_c + 1 orn_e + 1 phe_L_c			True
+r1968	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_c + 1 asn_L_e + 1 na1_e → 1 arg_L_e + 1 asn_L_c + 1 na1_c			True
+r1969	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_e + 1 na1_e + 1 orn_c → 1 asn_L_c + 1 na1_c + 1 orn_e			True
+r1983	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_c + 1 hom_L_e + 1 na1_e → 1 arg_L_e + 1 hom_L_c + 1 na1_c			True
+r1984	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_e + 1 na1_e + 1 orn_c → 1 hom_L_c + 1 na1_c + 1 orn_e			True
+r2014	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_e + 1 phe_L_c → 1 arg_L_c + 1 phe_L_e			True
+r2019	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_e + 1 asn_L_c → 1 arg_L_c + 1 asn_L_e			True
+r2022	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 arg_L_e + 1 hom_L_c → 1 arg_L_c + 1 hom_L_e			True
+r2030	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 orn_e + 1 phe_L_c → 1 orn_c + 1 phe_L_e			True
+r2035	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 asn_L_c + 1 orn_e → 1 asn_L_e + 1 orn_c			True
+r2038	Human only	Transport / translocation		Transport, extracellular				0.0	100.0		1 hom_L_c + 1 orn_e → 1 hom_L_e + 1 orn_c			True
+r2371	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_c + 1 cit_m → 1 HC00342_m + 1 cit_c			False
+r2372	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_c + 1 icit_m → 1 HC00342_m + 1 icit_c			False
+r2373	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 akg_c + 1 cit_m → 1 akg_m + 1 cit_c			False
+r2374	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 cit_m + 1 oxa_c → 1 cit_c + 1 oxa_m			False
+r2375	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 icit_m + 1 succ_c → 1 icit_c + 1 succ_m			False
+r2376	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 icit_m + 1 oxa_c → 1 icit_c + 1 oxa_m			False
+r2377	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_m + 1 akg_c → 1 HC00342_c + 1 akg_m			False
+r2378	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_m + 1 succ_c → 1 HC00342_c + 1 succ_m			False
+r2379	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_m + 1 mal_L_c → 1 HC00342_c + 1 mal_L_m			False
+r2380	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 HC00342_m + 1 oxa_c → 1 HC00342_c + 1 oxa_m			False
+r2381	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 akg_m + 1 cit_c + 1 h_c → 1 akg_c + 1 cit_m + 1 h_m			False
+r2382	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 cit_c + 1 h_c + 1 succ_m → 1 cit_m + 1 h_m + 1 succ_c			False
+r2384	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 cit_c + 1 h_c + 1 oxa_m → 1 cit_m + 1 h_m + 1 oxa_c			False
+r2385	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 akg_m + 1 h_c + 1 icit_c → 1 akg_c + 1 h_m + 1 icit_m			False
+r2386	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 h_c + 1 icit_c + 1 succ_m → 1 h_m + 1 icit_m + 1 succ_c			False
+r2387	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 h_c + 1 icit_c + 1 mal_L_m → 1 h_m + 1 icit_m + 1 mal_L_c			False
+r2388	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 h_c + 1 icit_c + 1 oxa_m → 1 h_m + 1 icit_m + 1 oxa_c			False
+r2389	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 HC00342_c + 1 akg_m + 1 h_c → 1 HC00342_m + 1 akg_c + 1 h_m			False
+r2390	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 HC00342_c + 1 h_c + 1 succ_m → 1 HC00342_m + 1 h_m + 1 succ_c			False
+r2391	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 HC00342_c + 1 h_c + 1 mal_L_m → 1 HC00342_m + 1 h_m + 1 mal_L_c			False
+r2392	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 HC00342_c + 1 h_c + 1 oxa_m → 1 HC00342_m + 1 h_m + 1 oxa_c			False
+r2393	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 icit_m + 1 pep_c → 1 icit_c + 1 pep_m			False
+r2394	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 HC00342_m + 1 pep_c → 1 HC00342_c + 1 pep_m			False
+r2420	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 oxa_c + 1 pi_m → 1 oxa_m + 1 pi_c			True
+r2472	Human only	Transport / translocation		Transport, mitochondrial				0.0	100.0		1 glyc3p_c + 1 pi_m → 1 glyc3p_m + 1 pi_c			True
+r2532	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 asn_L_e → 1 asn_L_c			True
+r2535	Human only	Transport / translocation		Transport, extracellular				-100.0	100.0		1 hom_L_e → 1 hom_L_c			True
+r2535m	Human only	Transport / translocation		Transport, mitochondrial				-100.0	100.0		1 hom_L_m → 1 hom_L_c			True
+sink_ala_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 ala_L_c → 			False
+sink_arg_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 arg_L_c → 			False
+sink_asn_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 asn_L_c → 			False
+sink_asp_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 asp_L_c → 			False
+sink_band_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 band_c → 			False
+sink_chol_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 chol_c → 			False
+sink_citr_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 citr_L_c → 			False
+sink_coa_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 coa_c → 			False
+sink_cys_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 cys_L_c → 			False
+sink_fad_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 fad_c → 			False
+sink_gln_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 gln_L_c → 			False
+sink_glu_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 glu_L_c → 			False
+sink_gly_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 gly_c → 			False
+sink_his_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 his_L_c → 			False
+sink_ile_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 ile_L_c → 			False
+sink_leu_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 leu_L_c → 			False
+sink_lys_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 lys_L_c → 			False
+sink_met_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 met_L_c → 			False
+sink_nad_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 nad_c → 			False
+sink_nadp_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 nadp_c → 			False
+sink_phe_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 phe_L_c → 			False
+sink_pro_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 pro_L_c → 			False
+sink_ser_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 ser_L_c → 			False
+sink_thf_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 thf_c → 			False
+sink_thr_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 thr_L_c → 			False
+sink_tyr_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 tyr_L_c → 			False
+sink_val_L_c	Human only	Exchange / demand		Exchange/demand reaction				0.0	0.0		1 val_L_c → 			False

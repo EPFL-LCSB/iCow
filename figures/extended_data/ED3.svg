@@ -1,0 +1,1220 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="524.409449pt" viewBox="0 0 510.23622 524.409449" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T21:41:49.953328</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 524.409449 
+L 510.23622 524.409449 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 104.88189 133.937008 
+L 104.88189 179.348031 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 160.15748 133.937008 
+L 160.15748 179.348031 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 215.433071 133.937008 
+L 215.433071 179.348031 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 104.88189 202.535433 
+L 104.88189 334.176378 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 160.15748 202.535433 
+L 160.15748 334.176378 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 215.433071 202.535433 
+L 215.433071 334.176378 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_7">
+   <path d="M 104.88189 357.36378 
+L 104.88189 441.099213 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_8">
+   <path d="M 160.15748 357.36378 
+L 160.15748 441.099213 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_9">
+   <path d="M 215.433071 357.36378 
+L 215.433071 441.099213 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_10">
+   <path d="M 360 133.937008 
+L 360 323.064567 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_11">
+   <path d="M 415.275591 133.937008 
+L 415.275591 323.064567 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_12">
+   <path d="M 470.551181 133.937008 
+L 470.551181 323.064567 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_13">
+   <path d="M 360 346.251969 
+L 360 372.500787 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_14">
+   <path d="M 415.275591 346.251969 
+L 415.275591 372.500787 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_15">
+   <path d="M 470.551181 346.251969 
+L 470.551181 372.500787 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_16">
+   <path d="M 360 395.688189 
+L 360 479.423622 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_17">
+   <path d="M 415.275591 395.688189 
+L 415.275591 479.423622 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_18">
+   <path d="M 470.551181 395.688189 
+L 470.551181 479.423622 
+" style="fill: none; stroke: #e8ecee; stroke-width: 0.32; stroke-linecap: square"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 113.385827 20.976378 
+L 267.575433 20.976378 
+L 267.575433 15.307087 
+L 113.385827 15.307087 
+z
+" style="fill: #84939b"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 113.385827 37.133858 
+L 265.811654 37.133858 
+L 265.811654 31.464567 
+L 113.385827 31.464567 
+z
+" style="fill: #84939b"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 113.385827 53.291339 
+L 213.35685 53.291339 
+L 213.35685 47.622047 
+L 113.385827 47.622047 
+z
+" style="fill: #84939b"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 113.385827 69.448819 
+L 195.666142 69.448819 
+L 195.666142 63.779528 
+L 113.385827 63.779528 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 19.84252 126.992126 
+L 24.377953 126.992126 
+L 24.377953 122.456693 
+L 19.84252 122.456693 
+z
+" style="fill: #4d7da3"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 104.88189 139.52126 
+L 124.642913 139.52126 
+L 124.642913 135.43937 
+L 104.88189 135.43937 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 104.88189 149.102362 
+L 120.635433 149.102362 
+L 120.635433 145.020472 
+L 104.88189 145.020472 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 104.88189 158.683465 
+L 106.954724 158.683465 
+L 106.954724 154.601575 
+L 104.88189 154.601575 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 104.88189 168.264567 
+L 106.26378 168.264567 
+L 106.26378 164.182677 
+L 104.88189 164.182677 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 104.88189 177.845669 
+L 106.26378 177.845669 
+L 106.26378 173.76378 
+L 104.88189 173.76378 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 19.84252 195.590551 
+L 24.377953 195.590551 
+L 24.377953 191.055118 
+L 19.84252 191.055118 
+z
+" style="fill: #d29a57"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 104.88189 208.119685 
+L 192.217323 208.119685 
+L 192.217323 204.037795 
+L 104.88189 204.037795 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_14">
+   <path d="M 104.88189 217.700787 
+L 119.806299 217.700787 
+L 119.806299 213.618898 
+L 104.88189 213.618898 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 104.88189 227.28189 
+L 118.838976 227.28189 
+L 118.838976 223.2 
+L 104.88189 223.2 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_16">
+   <path d="M 104.88189 236.862992 
+L 116.766142 236.862992 
+L 116.766142 232.781102 
+L 104.88189 232.781102 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_17">
+   <path d="M 104.88189 246.444094 
+L 116.075197 246.444094 
+L 116.075197 242.362205 
+L 104.88189 242.362205 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_18">
+   <path d="M 104.88189 256.025197 
+L 113.587795 256.025197 
+L 113.587795 251.943307 
+L 104.88189 251.943307 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_19">
+   <path d="M 104.88189 265.606299 
+L 110.824016 265.606299 
+L 110.824016 261.524409 
+L 104.88189 261.524409 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_20">
+   <path d="M 104.88189 275.187402 
+L 109.718504 275.187402 
+L 109.718504 271.105512 
+L 104.88189 271.105512 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 104.88189 284.768504 
+L 109.303937 284.768504 
+L 109.303937 280.686614 
+L 104.88189 280.686614 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 104.88189 294.349606 
+L 108.751181 294.349606 
+L 108.751181 290.267717 
+L 104.88189 290.267717 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_23">
+   <path d="M 104.88189 303.930709 
+L 108.060236 303.930709 
+L 108.060236 299.848819 
+L 104.88189 299.848819 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_24">
+   <path d="M 104.88189 313.511811 
+L 107.645669 313.511811 
+L 107.645669 309.429921 
+L 104.88189 309.429921 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_25">
+   <path d="M 104.88189 323.092913 
+L 107.50748 323.092913 
+L 107.50748 319.011024 
+L 104.88189 319.011024 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_26">
+   <path d="M 104.88189 332.674016 
+L 106.954724 332.674016 
+L 106.954724 328.592126 
+L 104.88189 328.592126 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_27">
+   <path d="M 19.84252 350.418898 
+L 24.377953 350.418898 
+L 24.377953 345.883465 
+L 19.84252 345.883465 
+z
+" style="fill: #638d72"/>
+  </g>
+  <g id="patch_28">
+   <path d="M 104.88189 362.948031 
+L 181.576772 362.948031 
+L 181.576772 358.866142 
+L 104.88189 358.866142 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_29">
+   <path d="M 104.88189 372.529134 
+L 139.567323 372.529134 
+L 139.567323 368.447244 
+L 104.88189 368.447244 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_30">
+   <path d="M 104.88189 382.110236 
+L 118.562598 382.110236 
+L 118.562598 378.028346 
+L 104.88189 378.028346 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_31">
+   <path d="M 104.88189 391.691339 
+L 111.238583 391.691339 
+L 111.238583 387.609449 
+L 104.88189 387.609449 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_32">
+   <path d="M 104.88189 401.272441 
+L 109.580315 401.272441 
+L 109.580315 397.190551 
+L 104.88189 397.190551 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_33">
+   <path d="M 104.88189 410.853543 
+L 109.165748 410.853543 
+L 109.165748 406.771654 
+L 104.88189 406.771654 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_34">
+   <path d="M 104.88189 420.434646 
+L 108.88937 420.434646 
+L 108.88937 416.352756 
+L 104.88189 416.352756 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_35">
+   <path d="M 104.88189 430.015748 
+L 106.816535 430.015748 
+L 106.816535 425.933858 
+L 104.88189 425.933858 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_36">
+   <path d="M 104.88189 439.59685 
+L 106.401969 439.59685 
+L 106.401969 435.514961 
+L 104.88189 435.514961 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_37">
+   <path d="M 274.96063 126.992126 
+L 279.496063 126.992126 
+L 279.496063 122.456693 
+L 274.96063 122.456693 
+z
+" style="fill: #8e76a4"/>
+  </g>
+  <g id="patch_38">
+   <path d="M 360 139.52126 
+L 391.921654 139.52126 
+L 391.921654 135.43937 
+L 360 135.43937 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_39">
+   <path d="M 360 149.102362 
+L 382.662992 149.102362 
+L 382.662992 145.020472 
+L 360 145.020472 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_40">
+   <path d="M 360 158.683465 
+L 369.949606 158.683465 
+L 369.949606 154.601575 
+L 360 154.601575 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_41">
+   <path d="M 360 168.264567 
+L 369.39685 168.264567 
+L 369.39685 164.182677 
+L 360 164.182677 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_42">
+   <path d="M 360 177.845669 
+L 368.291339 177.845669 
+L 368.291339 173.76378 
+L 360 173.76378 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_43">
+   <path d="M 360 187.426772 
+L 367.738583 187.426772 
+L 367.738583 183.344882 
+L 360 183.344882 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_44">
+   <path d="M 360 197.007874 
+L 365.942126 197.007874 
+L 365.942126 192.925984 
+L 360 192.925984 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_45">
+   <path d="M 360 206.588976 
+L 364.00748 206.588976 
+L 364.00748 202.507087 
+L 360 202.507087 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_46">
+   <path d="M 360 216.170079 
+L 363.592913 216.170079 
+L 363.592913 212.088189 
+L 360 212.088189 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_47">
+   <path d="M 360 225.751181 
+L 363.316535 225.751181 
+L 363.316535 221.669291 
+L 360 221.669291 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_48">
+   <path d="M 360 235.332283 
+L 363.316535 235.332283 
+L 363.316535 231.250394 
+L 360 231.250394 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_49">
+   <path d="M 360 244.913386 
+L 362.901969 244.913386 
+L 362.901969 240.831496 
+L 360 240.831496 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_50">
+   <path d="M 360 254.494488 
+L 362.901969 254.494488 
+L 362.901969 250.412598 
+L 360 250.412598 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_51">
+   <path d="M 360 264.075591 
+L 362.76378 264.075591 
+L 362.76378 259.993701 
+L 360 259.993701 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_52">
+   <path d="M 360 273.656693 
+L 362.625591 273.656693 
+L 362.625591 269.574803 
+L 360 269.574803 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_53">
+   <path d="M 360 283.237795 
+L 361.934646 283.237795 
+L 361.934646 279.155906 
+L 360 279.155906 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_54">
+   <path d="M 360 292.818898 
+L 361.658268 292.818898 
+L 361.658268 288.737008 
+L 360 288.737008 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_55">
+   <path d="M 360 302.4 
+L 361.38189 302.4 
+L 361.38189 298.31811 
+L 360 298.31811 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_56">
+   <path d="M 360 311.981102 
+L 361.38189 311.981102 
+L 361.38189 307.899213 
+L 360 307.899213 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_57">
+   <path d="M 360 321.562205 
+L 361.38189 321.562205 
+L 361.38189 317.480315 
+L 360 317.480315 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_58">
+   <path d="M 274.96063 339.307087 
+L 279.496063 339.307087 
+L 279.496063 334.771654 
+L 274.96063 334.771654 
+z
+" style="fill: #a96b72"/>
+  </g>
+  <g id="patch_59">
+   <path d="M 360 351.83622 
+L 461.568898 351.83622 
+L 461.568898 347.754331 
+L 360 347.754331 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_60">
+   <path d="M 360 361.417323 
+L 365.112992 361.417323 
+L 365.112992 357.335433 
+L 360 357.335433 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_61">
+   <path d="M 360 370.998425 
+L 361.796457 370.998425 
+L 361.796457 366.916535 
+L 360 366.916535 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_62">
+   <path d="M 274.96063 388.743307 
+L 279.496063 388.743307 
+L 279.496063 384.207874 
+L 274.96063 384.207874 
+z
+" style="fill: #a7aaac"/>
+  </g>
+  <g id="patch_63">
+   <path d="M 360 401.272441 
+L 377.55 401.272441 
+L 377.55 397.190551 
+L 360 397.190551 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_64">
+   <path d="M 360 410.853543 
+L 366.080315 410.853543 
+L 366.080315 406.771654 
+L 360 406.771654 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_65">
+   <path d="M 360 420.434646 
+L 364.698425 420.434646 
+L 364.698425 416.352756 
+L 360 416.352756 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_66">
+   <path d="M 360 430.015748 
+L 362.487402 430.015748 
+L 362.487402 425.933858 
+L 360 425.933858 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_67">
+   <path d="M 360 439.59685 
+L 362.349213 439.59685 
+L 362.349213 435.514961 
+L 360 435.514961 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_68">
+   <path d="M 360 449.177953 
+L 362.349213 449.177953 
+L 362.349213 445.096063 
+L 360 445.096063 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_69">
+   <path d="M 360 458.759055 
+L 362.349213 458.759055 
+L 362.349213 454.677165 
+L 360 454.677165 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_70">
+   <path d="M 360 468.340157 
+L 361.658268 468.340157 
+L 361.658268 464.258268 
+L 360 464.258268 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="patch_71">
+   <path d="M 360 477.92126 
+L 361.658268 477.92126 
+L 361.658268 473.83937 
+L 360 473.83937 
+z
+" style="fill: #467ca6"/>
+  </g>
+  <g id="line2d_19">
+   <path d="M 113.385827 79.086614 
+L 272.125984 79.086614 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_20">
+   <path d="M 113.385827 79.086614 
+L 113.385827 81.637795 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_21">
+   <path d="M 166.299213 79.086614 
+L 166.299213 81.637795 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_22">
+   <path d="M 219.212598 79.086614 
+L 219.212598 81.637795 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_23">
+   <path d="M 272.125984 79.086614 
+L 272.125984 81.637795 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_24">
+   <path d="M 334.488189 27.496063 
+L 490.393701 27.496063 
+" style="fill: none; stroke: #c7ced1; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_25">
+   <path d="M 104.88189 494.645669 
+L 215.433071 494.645669 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_26">
+   <path d="M 104.88189 494.645669 
+L 104.88189 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_27">
+   <path d="M 160.15748 494.645669 
+L 160.15748 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_28">
+   <path d="M 215.433071 494.645669 
+L 215.433071 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_29">
+   <path d="M 360 494.645669 
+L 470.551181 494.645669 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_30">
+   <path d="M 360 494.645669 
+L 360 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_31">
+   <path d="M 415.275591 494.645669 
+L 415.275591 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_32">
+   <path d="M 470.551181 494.645669 
+L 470.551181 497.19685 
+" style="fill: none; stroke: #263238; stroke-width: 0.42; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="6.23622" y="15.088874" transform="rotate(-0 6.23622 15.088874)">A</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="108.283465" y="19.899639" transform="rotate(-0 108.283465 19.899639)">Count matrix</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 6.7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="271.543937" y="19.873787" transform="rotate(-0 271.543937 19.873787)">8,742</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="108.283465" y="36.057119" transform="rotate(-0 108.283465 36.057119)">Matched to metadata</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 6.7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="269.780157" y="36.031267" transform="rotate(-0 269.780157 36.031267)">8,642</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="108.283465" y="52.218318" transform="rotate(-0 108.283465 52.218318)">Passed global QC</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 6.7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="217.325354" y="52.188748" transform="rotate(-0 217.325354 52.188748)">5,668</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="108.283465" y="68.413517" transform="rotate(-0 108.283465 68.413517)">Used for accepted contexts</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 6.7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="199.634646" y="68.346228" transform="rotate(-0 199.634646 68.346228)">4,665</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="113.385827" y="89.265327" transform="rotate(-0 113.385827 89.265327)">0</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="166.299213" y="89.265327" transform="rotate(-0 166.299213 89.265327)">3,000</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="219.212598" y="89.265327" transform="rotate(-0 219.212598 89.265327)">6,000</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="272.125984" y="89.265327" transform="rotate(-0 272.125984 89.265327)">9,000</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="192.755906" y="103.856853" transform="rotate(-0 192.755906 103.856853)">RNA-seq libraries</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="334.488189" y="19.956264" transform="rotate(-0 334.488189 19.956264)">Candidate contexts</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="490.393701" y="19.956264" transform="rotate(-0 490.393701 19.956264)">62</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="334.488189" y="41.494649" transform="rotate(-0 334.488189 41.494649)">Met acceptance criteria</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="490.393701" y="41.494649" transform="rotate(-0 490.393701 41.494649)">60</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="334.488189" y="59.87883" transform="rotate(-0 334.488189 59.87883)">Pending task curation</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="490.393701" y="59.919846" transform="rotate(-0 490.393701 59.919846)">2</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 6.6px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #69747b" x="334.488189" y="79.982642" transform="rotate(-0 334.488189 79.982642)">Adipose and intramuscular fat</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="6.23622" y="125.640055" transform="rotate(-0 6.23622 125.640055)">B</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="28.346457" y="126.493003" transform="rotate(-0 28.346457 126.493003)">Neural and pituitary</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="139.198377" transform="rotate(-0 98.645669 139.198377)">Pituitary</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="139.225295" transform="rotate(-0 240.944882 139.225295)">143</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="148.77948" transform="rotate(-0 98.645669 148.77948)">Hypothalamus</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="148.806398" transform="rotate(-0 240.944882 148.806398)">114</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="158.400426" transform="rotate(-0 98.645669 158.400426)">Brain</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="158.3875" transform="rotate(-0 240.944882 158.3875)">15</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="167.981528" transform="rotate(-0 98.645669 167.981528)">Frontal cortex</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="167.968603" transform="rotate(-0 240.944882 167.968603)">10</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="177.562631" transform="rotate(-0 98.645669 177.562631)">Parietal lobe</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="177.549705" transform="rotate(-0 240.944882 177.549705)">10</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="28.346457" y="195.091428" transform="rotate(-0 28.346457 195.091428)">Digestive, liver and kidney</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="207.836646" transform="rotate(-0 98.645669 207.836646)">Liver</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="207.823721" transform="rotate(-0 240.944882 207.823721)">632</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="217.417749" transform="rotate(-0 98.645669 217.417749)">Ruminal epithelium</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="217.404823" transform="rotate(-0 240.944882 217.404823)">108</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="226.998851" transform="rotate(-0 98.645669 226.998851)">Ileum</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="226.985925" transform="rotate(-0 240.944882 226.985925)">101</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="236.54011" transform="rotate(-0 98.645669 236.54011)">Jejunum</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="236.567028" transform="rotate(-0 240.944882 236.567028)">86</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="246.161056" transform="rotate(-0 98.645669 246.161056)">Rumen</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="246.14813" transform="rotate(-0 240.944882 246.14813)">81</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="255.742158" transform="rotate(-0 98.645669 255.742158)">Rumen papillae</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="255.729232" transform="rotate(-0 240.944882 255.729232)">63</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="265.323261" transform="rotate(-0 98.645669 265.323261)">Small intestine</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="265.310335" transform="rotate(-0 240.944882 265.310335)">43</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="274.864519" transform="rotate(-0 98.645669 274.864519)">Kidney</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="274.891437" transform="rotate(-0 240.944882 274.891437)">35</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="284.445622" transform="rotate(-0 98.645669 284.445622)">Jejunal epithelium</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="284.47254" transform="rotate(-0 240.944882 284.47254)">32</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="294.066568" transform="rotate(-0 98.645669 294.066568)">Colon</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="294.053642" transform="rotate(-0 240.944882 294.053642)">28</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="303.64767" transform="rotate(-0 98.645669 303.64767)">Duodenum</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="303.634744" transform="rotate(-0 240.944882 303.634744)">23</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="313.188929" transform="rotate(-0 98.645669 313.188929)">Parotid salivary gland</text>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="313.215847" transform="rotate(-0 240.944882 313.215847)">20</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="322.770031" transform="rotate(-0 98.645669 322.770031)">Mandibular salivary gland</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="322.796949" transform="rotate(-0 240.944882 322.796949)">19</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="332.390977" transform="rotate(-0 98.645669 332.390977)">Ileocecal valve</text>
+  </g>
+  <g id="text_62">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="332.378051" transform="rotate(-0 240.944882 332.378051)">15</text>
+  </g>
+  <g id="text_63">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="28.346457" y="349.965712" transform="rotate(-0 28.346457 349.965712)">Blood and immune</text>
+  </g>
+  <g id="text_64">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="362.664993" transform="rotate(-0 98.645669 362.664993)">Blood</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="362.652067" transform="rotate(-0 240.944882 362.652067)">555</text>
+  </g>
+  <g id="text_66">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="372.206251" transform="rotate(-0 98.645669 372.206251)">Macrophage</text>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="372.233169" transform="rotate(-0 240.944882 372.233169)">251</text>
+  </g>
+  <g id="text_68">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="381.787354" transform="rotate(-0 98.645669 381.787354)">Lymph node</text>
+  </g>
+  <g id="text_69">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="381.814272" transform="rotate(-0 240.944882 381.814272)">99</text>
+  </g>
+  <g id="text_70">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="391.368456" transform="rotate(-0 98.645669 391.368456)">Leukocyte</text>
+  </g>
+  <g id="text_71">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="391.395374" transform="rotate(-0 240.944882 391.395374)">46</text>
+  </g>
+  <g id="text_72">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="400.949559" transform="rotate(-0 98.645669 400.949559)">Pharyngeal tonsil</text>
+  </g>
+  <g id="text_73">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="400.976477" transform="rotate(-0 240.944882 400.976477)">34</text>
+  </g>
+  <g id="text_74">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="410.611942" transform="rotate(-0 98.645669 410.611942)">Spleen</text>
+  </g>
+  <g id="text_75">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="410.557579" transform="rotate(-0 240.944882 410.557579)">31</text>
+  </g>
+  <g id="text_76">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="420.151607" transform="rotate(-0 98.645669 420.151607)">PBMC</text>
+  </g>
+  <g id="text_77">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="420.138681" transform="rotate(-0 240.944882 420.138681)">29</text>
+  </g>
+  <g id="text_78">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="429.692866" transform="rotate(-0 98.645669 429.692866)">Peripheral blood leukocyte</text>
+  </g>
+  <g id="text_79">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="429.719784" transform="rotate(-0 240.944882 429.719784)">14</text>
+  </g>
+  <g id="text_80">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="98.645669" y="439.313812" transform="rotate(-0 98.645669 439.313812)">Palatine tonsil</text>
+  </g>
+  <g id="text_81">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="240.944882" y="439.300886" transform="rotate(-0 240.944882 439.300886)">11</text>
+  </g>
+  <g id="text_82">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="104.88189" y="504.824383" transform="rotate(-0 104.88189 504.824383)">0</text>
+  </g>
+  <g id="text_83">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="160.15748" y="504.824383" transform="rotate(-0 160.15748 504.824383)">400</text>
+  </g>
+  <g id="text_84">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="215.433071" y="504.824383" transform="rotate(-0 215.433071 504.824383)">800</text>
+  </g>
+  <g id="text_85">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="160.15748" y="517.715121" transform="rotate(-0 160.15748 517.715121)">RNA-seq libraries used</text>
+  </g>
+  <g id="text_86">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="283.464567" y="126.538941" transform="rotate(-0 283.464567 126.538941)">Reproductive and developmental</text>
+  </g>
+  <g id="text_87">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="139.238221" transform="rotate(-0 353.76378 139.238221)">Uterine endometrium</text>
+  </g>
+  <g id="text_88">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="139.225295" transform="rotate(-0 496.062992 139.225295)">231</text>
+  </g>
+  <g id="text_89">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="148.77948" transform="rotate(-0 353.76378 148.77948)">Embryo</text>
+  </g>
+  <g id="text_90">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="148.806398" transform="rotate(-0 496.062992 148.806398)">164</text>
+  </g>
+  <g id="text_91">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="158.400426" transform="rotate(-0 353.76378 158.400426)">Testis</text>
+  </g>
+  <g id="text_92">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="158.3875" transform="rotate(-0 496.062992 158.3875)">72</text>
+  </g>
+  <g id="text_93">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="167.981528" transform="rotate(-0 353.76378 167.981528)">Uterine horn</text>
+  </g>
+  <g id="text_94">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="167.968603" transform="rotate(-0 496.062992 167.968603)">68</text>
+  </g>
+  <g id="text_95">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="177.562631" transform="rotate(-0 353.76378 177.562631)">Uterine caruncle</text>
+  </g>
+  <g id="text_96">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="177.549705" transform="rotate(-0 496.062992 177.549705)">60</text>
+  </g>
+  <g id="text_97">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="187.147452" transform="rotate(-0 353.76378 187.147452)">Ovary</text>
+  </g>
+  <g id="text_98">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="187.130807" transform="rotate(-0 496.062992 187.130807)">56</text>
+  </g>
+  <g id="text_99">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="196.766273" transform="rotate(-0 353.76378 196.766273)">Conceptus</text>
+  </g>
+  <g id="text_100">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="196.71191" transform="rotate(-0 496.062992 196.71191)">43</text>
+  </g>
+  <g id="text_101">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="206.305938" transform="rotate(-0 353.76378 206.305938)">Cervix</text>
+  </g>
+  <g id="text_102">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="206.293012" transform="rotate(-0 496.062992 206.293012)">29</text>
+  </g>
+  <g id="text_103">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="215.928478" transform="rotate(-0 353.76378 215.928478)">Corpus luteum</text>
+  </g>
+  <g id="text_104">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="215.874114" transform="rotate(-0 496.062992 215.874114)">26</text>
+  </g>
+  <g id="text_105">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="225.468142" transform="rotate(-0 353.76378 225.468142)">Ampulla</text>
+  </g>
+  <g id="text_106">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="225.455217" transform="rotate(-0 496.062992 225.455217)">24</text>
+  </g>
+  <g id="text_107">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="235.049245" transform="rotate(-0 353.76378 235.049245)">Isthmus epithelial cell</text>
+  </g>
+  <g id="text_108">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="235.036319" transform="rotate(-0 496.062992 235.036319)">24</text>
+  </g>
+  <g id="text_109">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="244.634066" transform="rotate(-0 353.76378 244.634066)">Oocyte granulosa cells</text>
+  </g>
+  <g id="text_110">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="244.617421" transform="rotate(-0 496.062992 244.617421)">21</text>
+  </g>
+  <g id="text_111">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="254.21145" transform="rotate(-0 353.76378 254.21145)">Uterus</text>
+  </g>
+  <g id="text_112">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="254.198524" transform="rotate(-0 496.062992 254.198524)">21</text>
+  </g>
+  <g id="text_113">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="263.796271" transform="rotate(-0 353.76378 263.796271)">Oocyte</text>
+  </g>
+  <g id="text_114">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="263.779626" transform="rotate(-0 496.062992 263.779626)">20</text>
+  </g>
+  <g id="text_115">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="273.373654" transform="rotate(-0 353.76378 273.373654)">Stem cell</text>
+  </g>
+  <g id="text_116">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="273.360729" transform="rotate(-0 496.062992 273.360729)">19</text>
+  </g>
+  <g id="text_117">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="282.914913" transform="rotate(-0 353.76378 282.914913)">Extra embryonic tissue</text>
+  </g>
+  <g id="text_118">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="282.941831" transform="rotate(-0 496.062992 282.941831)">14</text>
+  </g>
+  <g id="text_119">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="292.535859" transform="rotate(-0 353.76378 292.535859)">Chorion</text>
+  </g>
+  <g id="text_120">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="292.522933" transform="rotate(-0 496.062992 292.522933)">12</text>
+  </g>
+  <g id="text_121">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="302.116961" transform="rotate(-0 353.76378 302.116961)">ESC</text>
+  </g>
+  <g id="text_122">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="302.104036" transform="rotate(-0 496.062992 302.104036)">10</text>
+  </g>
+  <g id="text_123">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="311.698064" transform="rotate(-0 353.76378 311.698064)">Isthmus</text>
+  </g>
+  <g id="text_124">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="311.685138" transform="rotate(-0 496.062992 311.685138)">10</text>
+  </g>
+  <g id="text_125">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="321.279166" transform="rotate(-0 353.76378 321.279166)">Oviduct</text>
+  </g>
+  <g id="text_126">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="321.26624" transform="rotate(-0 496.062992 321.26624)">10</text>
+  </g>
+  <g id="text_127">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="283.464567" y="338.853901" transform="rotate(-0 283.464567 338.853901)">Muscle and heart</text>
+  </g>
+  <g id="text_128">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="351.553182" transform="rotate(-0 353.76378 351.553182)">Muscle</text>
+  </g>
+  <g id="text_129">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="351.540256" transform="rotate(-0 496.062992 351.540256)">735</text>
+  </g>
+  <g id="text_130">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="361.134284" transform="rotate(-0 353.76378 361.134284)">Heart</text>
+  </g>
+  <g id="text_131">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="361.121358" transform="rotate(-0 496.062992 361.121358)">37</text>
+  </g>
+  <g id="text_132">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="370.715387" transform="rotate(-0 353.76378 370.715387)">Fetal muscle</text>
+  </g>
+  <g id="text_133">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="370.702461" transform="rotate(-0 496.062992 370.702461)">13</text>
+  </g>
+  <g id="text_134">
+   <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: start; fill: #263238" x="283.464567" y="388.290122" transform="rotate(-0 283.464567 388.290122)">Other contexts</text>
+  </g>
+  <g id="text_135">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="400.949559" transform="rotate(-0 353.76378 400.949559)">Lung</text>
+  </g>
+  <g id="text_136">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="400.976477" transform="rotate(-0 496.062992 400.976477)">127</text>
+  </g>
+  <g id="text_137">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="410.570505" transform="rotate(-0 353.76378 410.570505)">Skin fibroblast</text>
+  </g>
+  <g id="text_138">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="410.557579" transform="rotate(-0 496.062992 410.557579)">44</text>
+  </g>
+  <g id="text_139">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="420.111763" transform="rotate(-0 353.76378 420.111763)">Nasal pharynx</text>
+  </g>
+  <g id="text_140">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="420.138681" transform="rotate(-0 496.062992 420.138681)">34</text>
+  </g>
+  <g id="text_141">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="429.774147" transform="rotate(-0 353.76378 429.774147)">Soft palate</text>
+  </g>
+  <g id="text_142">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="429.719784" transform="rotate(-0 496.062992 429.719784)">18</text>
+  </g>
+  <g id="text_143">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="439.313812" transform="rotate(-0 353.76378 439.313812)">Adrenal</text>
+  </g>
+  <g id="text_144">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="439.300886" transform="rotate(-0 496.062992 439.300886)">17</text>
+  </g>
+  <g id="text_145">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="448.894914" transform="rotate(-0 353.76378 448.894914)">MDBK cell</text>
+  </g>
+  <g id="text_146">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="448.881988" transform="rotate(-0 496.062992 448.881988)">17</text>
+  </g>
+  <g id="text_147">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="458.476016" transform="rotate(-0 353.76378 458.476016)">Skin</text>
+  </g>
+  <g id="text_148">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="458.463091" transform="rotate(-0 496.062992 458.463091)">17</text>
+  </g>
+  <g id="text_149">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="468.057119" transform="rotate(-0 353.76378 468.057119)">Ear</text>
+  </g>
+  <g id="text_150">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="468.044193" transform="rotate(-0 496.062992 468.044193)">12</text>
+  </g>
+  <g id="text_151">
+   <text style="font-size: 6.8px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="353.76378" y="477.638221" transform="rotate(-0 353.76378 477.638221)">Trabecular meshwork</text>
+  </g>
+  <g id="text_152">
+   <text style="font-size: 6.75px; font-family: 'Arial', sans-serif; text-anchor: end; fill: #263238" x="496.062992" y="477.625295" transform="rotate(-0 496.062992 477.625295)">12</text>
+  </g>
+  <g id="text_153">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="360" y="504.824383" transform="rotate(-0 360 504.824383)">0</text>
+  </g>
+  <g id="text_154">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="415.275591" y="504.824383" transform="rotate(-0 415.275591 504.824383)">400</text>
+  </g>
+  <g id="text_155">
+   <text style="font-size: 6.3px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="470.551181" y="504.824383" transform="rotate(-0 470.551181 504.824383)">800</text>
+  </g>
+  <g id="text_156">
+   <text style="font-size: 7px; font-family: 'Arial', sans-serif; text-anchor: middle; fill: #263238" x="415.275591" y="517.715121" transform="rotate(-0 415.275591 517.715121)">RNA-seq libraries used</text>
+  </g>
+ </g>
+</svg>

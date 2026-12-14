@@ -1,0 +1,63 @@
+output_prefix	context	source_tissue_class	source_tissue_name	release_status	accepted
+adipose	Adipose	Adipose	Adipose	blocked_pending_task_curation	False
+adrenal	Adrenal	Adrenal	Adrenal	finalized	True
+ampulla	Ampulla	Oviduct	Ampulla	finalized	True
+blood	Blood	Blood	Blood	finalized	True
+brain	Brain	Brain	Brain	finalized	True
+cervix	Cervix	Uterus	Cervix	finalized	True
+chorion	Chorion	Placenta	Chorion	finalized	True
+colon	Colon	Colon	Colon	finalized	True
+conceptus	Conceptus	Conceptus	Conceptus	finalized	True
+corpus_luteum	Corpus luteum	Ovary	Corpus_luteum	finalized	True
+duodenum	Duodenum	Duodenum	Duodenum	finalized	True
+ear	Ear	Ear	Ear	finalized	True
+embryo	Embryo	Embryo	Embryo	finalized	True
+esc	ESC	Embryo	ESC	finalized	True
+extra_embryonic_tissue	Extra embryonic tissue	Extra-embryonic tissue	Extra-embryonic tissue	finalized	True
+fetal_muscle_fetal_muscle	Fetal muscle	Fetal_Muscle	Fetal_Muscle	finalized	True
+frontal_cortex	Frontal cortex	Frontal_cortex	Frontal_cortex	finalized	True
+heart	Heart	Heart	Heart	finalized	True
+hypothalamus	Hypothalamus	Hypothalamus	Hypothalamus	finalized	True
+ileocecal_valve	Ileocecal valve	Ileocecal_valve	Ileocecal_valve	finalized	True
+ileum	Ileum	Ileum	Ileum	finalized	True
+intramuscular_fat	Intramuscular fat	Intramuscular_fat	Intramuscular_fat	blocked_pending_task_curation	False
+isthmus	Isthmus	Oviduct	Isthmus	finalized	True
+isthmus_epthelial_cell	Isthmus epithelial cell	Oviduct	Isthmus_epthelial_cell	finalized	True
+jejunal_epithelium	Jejunal epithelium	Jejunum	Jejunal_epithelium	finalized	True
+jejunum	Jejunum	Jejunum	Jejunum	finalized	True
+kidney	Kidney	Kidney	Kidney	finalized	True
+leukocyte	Leukocyte	Leukocyte	Leukocyte	finalized	True
+liver	Liver	Liver	Liver	finalized	True
+lung	Lung	Lung	Lung	finalized	True
+lymph_node	Lymph node	Lymph_node	Lymph_node	finalized	True
+macrophage	Macrophage	Macrophage	Macrophage	finalized	True
+mandibular_salivary_gland	Mandibular salivary gland	Salivary_gland	Mandibular_salivary_gland	finalized	True
+mdbk_cell	MDBK cell	MDBK_cell	MDBK_cell	finalized	True
+muscle	Muscle	Muscle	Muscle	finalized	True
+nasal_pharynx	Nasal pharynx	Nasal_pharynx	Nasal_pharynx	finalized	True
+oocyte	Oocyte	Oocyte	Oocyte	finalized	True
+oocytes_granulosa_cells	Oocyte granulosa cells	Oocytes granulosa cells	Oocytes granulosa cells	finalized	True
+ovary	Ovary	Ovary	Ovary	finalized	True
+oviduct	Oviduct	Oviduct	Oviduct	finalized	True
+palatine_tonsil	Palatine tonsil	Palatine_tonsil	Palatine_tonsil	finalized	True
+parietal_lobe	Parietal lobe	Parietal_lobe	Parietal_lobe	finalized	True
+parotid_salivary_gland	Parotid salivary gland	Salivary_gland	Parotid_salivary_gland	finalized	True
+pbmc	PBMC	PBMC	PBMC	finalized	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	Leukocyte	Peripheral_blood_leukocyte	finalized	True
+pharyngeal_tonsil	Pharyngeal tonsil	Pharyngeal_tonsil	Pharyngeal_tonsil	finalized	True
+pituitary	Pituitary	Pituitary	Pituitary	finalized	True
+rumen	Rumen	Rumen	Rumen	finalized	True
+rumen_papillae	Rumen papillae	Rumen	Rumen_papillae	finalized	True
+ruminal_epithelium	Ruminal epithelium	Rumen	Ruminal_epithelium	finalized	True
+skin	Skin	Skin	Skin	finalized	True
+skin_fibroblast	Skin fibroblast	Skin_fibroblast	Skin_fibroblast	finalized	True
+small_intestine	Small intestine	Small_intestine	Small_intestine	finalized	True
+soft_palate	Soft palate	Soft_palate	Soft_palate	finalized	True
+spleen	Spleen	Spleen	Spleen	finalized	True
+stem_cell	Stem cell	Stem_cell	Stem_cell	finalized	True
+testis_testis	Testis	Testis	Testis	finalized	True
+trabecular_meshwork	Trabecular meshwork	Trabecular_meshwork	Trabecular_meshwork	finalized	True
+uterine_cauruncle	Uterine caruncle	Uterus	Uterine_cauruncle	finalized	True
+uterine_endometrium	Uterine endometrium	Uterus	Uterine_endometrium	finalized	True
+uterine_horn	Uterine horn	Uterus	Uterine_horn	finalized	True
+uterus	Uterus	Uterus	Uterus	finalized	True

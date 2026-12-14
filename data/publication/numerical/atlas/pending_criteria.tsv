@@ -1,0 +1,5 @@
+output_prefix	context	task_id	task_name	medium_id	objective_rxn_id	target_threshold	status	objective_flux_max	task_met
+adipose	Adipose	ADI_TAG_SYNTH	TAG synthesis	adipose_medium	DGAT	1e-06	optimal	0.0	False
+adipose	Adipose	ADI_TAG_EXPORT	TAG handling/export	adipose_medium	EX_tag_hs_e	0.001	optimal	0.0	False
+intramuscular_fat	Intramuscular fat	ADI_TAG_SYNTH	TAG synthesis	adipose_medium	DGAT	1e-06	optimal	0.0	False
+intramuscular_fat	Intramuscular fat	ADI_TAG_EXPORT	TAG handling/export	adipose_medium	EX_tag_hs_e	0.001	optimal	0.0	False

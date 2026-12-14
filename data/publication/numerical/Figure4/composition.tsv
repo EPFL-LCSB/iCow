@@ -1,0 +1,10 @@
+reaction_set	reaction_class	count
+Cow-only	Biochemical	156
+Cow-only	Transport / translocation	16
+Cow-only	Exchange / demand	0
+Shared	Biochemical	270
+Shared	Transport / translocation	250
+Shared	Exchange / demand	27
+Human-only	Biochemical	147
+Human-only	Transport / translocation	162
+Human-only	Exchange / demand	47

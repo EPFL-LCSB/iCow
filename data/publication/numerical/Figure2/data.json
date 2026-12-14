@@ -1,0 +1,838 @@
+{
+  "history": {
+    "versions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "reactions": [
+      5457,
+      6522,
+      7966,
+      8226,
+      8227,
+      9520,
+      10774,
+      10630,
+      10619,
+      10619,
+      10619,
+      10619,
+      10619,
+      10632,
+      10632,
+      10937,
+      10945,
+      10945,
+      10945,
+      10946,
+      10928,
+      10928,
+      10919,
+      10919,
+      10919
+    ],
+    "metabolites": [
+      4486,
+      5390,
+      6547,
+      6665,
+      6665,
+      7153,
+      7385,
+      7385,
+      7366,
+      7366,
+      7366,
+      7366,
+      7366,
+      7369,
+      7369,
+      7491,
+      7494,
+      7494,
+      7494,
+      7494,
+      7456,
+      7456,
+      7432,
+      7432,
+      7432
+    ]
+  },
+  "compartments": [
+    {
+      "id": "c",
+      "name": "Cytoplasm",
+      "metabolites": 3447,
+      "single_reactions": 3476
+    },
+    {
+      "id": "e",
+      "name": "Extracellular",
+      "metabolites": 1591,
+      "single_reactions": 1776
+    },
+    {
+      "id": "m",
+      "name": "Mitochondria",
+      "metabolites": 873,
+      "single_reactions": 838
+    },
+    {
+      "id": "r",
+      "name": "Endoplasmic reticulum",
+      "metabolites": 535,
+      "single_reactions": 459
+    },
+    {
+      "id": "x",
+      "name": "Peroxisome/Glyoxysome",
+      "metabolites": 364,
+      "single_reactions": 340
+    },
+    {
+      "id": "l",
+      "name": "Lysosome",
+      "metabolites": 249,
+      "single_reactions": 187
+    },
+    {
+      "id": "g",
+      "name": "Golgi Apparatus",
+      "metabolites": 237,
+      "single_reactions": 189
+    },
+    {
+      "id": "n",
+      "name": "Nucleus",
+      "metabolites": 135,
+      "single_reactions": 104
+    },
+    {
+      "id": "i",
+      "name": "Inner Mitochondria",
+      "metabolites": 1,
+      "single_reactions": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "c",
+      "target": "e",
+      "reactions": 2563
+    },
+    {
+      "source": "c",
+      "target": "m",
+      "reactions": 412
+    },
+    {
+      "source": "c",
+      "target": "r",
+      "reactions": 179
+    },
+    {
+      "source": "c",
+      "target": "x",
+      "reactions": 129
+    },
+    {
+      "source": "c",
+      "target": "g",
+      "reactions": 79
+    },
+    {
+      "source": "c",
+      "target": "l",
+      "reactions": 65
+    },
+    {
+      "source": "c",
+      "target": "n",
+      "reactions": 57
+    },
+    {
+      "source": "e",
+      "target": "l",
+      "reactions": 16
+    },
+    {
+      "source": "e",
+      "target": "g",
+      "reactions": 12
+    },
+    {
+      "source": "l",
+      "target": "r",
+      "reactions": 11
+    },
+    {
+      "source": "i",
+      "target": "m",
+      "reactions": 6
+    },
+    {
+      "source": "e",
+      "target": "r",
+      "reactions": 5
+    },
+    {
+      "source": "r",
+      "target": "x",
+      "reactions": 4
+    },
+    {
+      "source": "m",
+      "target": "x",
+      "reactions": 3
+    },
+    {
+      "source": "e",
+      "target": "x",
+      "reactions": 2
+    },
+    {
+      "source": "g",
+      "target": "l",
+      "reactions": 2
+    },
+    {
+      "source": "m",
+      "target": "r",
+      "reactions": 2
+    },
+    {
+      "source": "e",
+      "target": "m",
+      "reactions": 1
+    },
+    {
+      "source": "g",
+      "target": "r",
+      "reactions": 1
+    },
+    {
+      "source": "l",
+      "target": "m",
+      "reactions": 1
+    }
+  ],
+  "families": [
+    {
+      "name": "Fatty acid metabolism",
+      "count": 1209,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Fatty acid metabolism"
+    },
+    {
+      "name": "Nucleotide metabolism",
+      "count": 405,
+      "display_group": "Nucleotides",
+      "display_label": "Nucleotide metabolism"
+    },
+    {
+      "name": "Aromatic amino acid metabolism",
+      "count": 278,
+      "display_group": "Amino acids",
+      "display_label": "Aromatic amino acid metabolism"
+    },
+    {
+      "name": "Steroid hormone metabolism",
+      "count": 238,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Steroid hormone metabolism"
+    },
+    {
+      "name": "Cholesterol metabolism",
+      "count": 222,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Cholesterol metabolism"
+    },
+    {
+      "name": "Xenobiotic and drug metabolism",
+      "count": 221,
+      "display_group": "Xenobiotics",
+      "display_label": "Xenobiotic & drug metabolism"
+    },
+    {
+      "name": "Sphingolipid and glycosphingolipid metabolism",
+      "count": 207,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Sphingolipids & glycosphingolipids"
+    },
+    {
+      "name": "Glycerophospholipid metabolism",
+      "count": 192,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Glycerophospholipid metabolism"
+    },
+    {
+      "name": "Bile acid metabolism",
+      "count": 183,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Bile acid metabolism"
+    },
+    {
+      "name": "Arginine, proline and urea-cycle metabolism",
+      "count": 169,
+      "display_group": "Amino acids",
+      "display_label": "Arginine, proline & urea cycle"
+    },
+    {
+      "name": "Folate and one-carbon metabolism",
+      "count": 116,
+      "display_group": "Cofactors",
+      "display_label": "Folate & one-carbon metabolism"
+    },
+    {
+      "name": "TCA cycle and glyoxylate/dicarboxylate metabolism",
+      "count": 111,
+      "display_group": "Central carbon",
+      "display_label": "TCA, glyoxylate & dicarboxylates"
+    },
+    {
+      "name": "Cysteine and methionine metabolism",
+      "count": 104,
+      "display_group": "Amino acids",
+      "display_label": "Cysteine & methionine metabolism"
+    },
+    {
+      "name": "Glycine, serine and threonine metabolism",
+      "count": 102,
+      "display_group": "Amino acids",
+      "display_label": "Glycine, serine & threonine metabolism"
+    },
+    {
+      "name": "Inositol phosphate metabolism",
+      "count": 101,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Inositol phosphate metabolism"
+    },
+    {
+      "name": "Glycolysis/gluconeogenesis",
+      "count": 99,
+      "display_group": "Central carbon",
+      "display_label": "Glycolysis/gluconeogenesis"
+    },
+    {
+      "name": "Valine, leucine and isoleucine metabolism",
+      "count": 94,
+      "display_group": "Amino acids",
+      "display_label": "Valine, leucine & isoleucine metabolism"
+    },
+    {
+      "name": "Eicosanoid metabolism",
+      "count": 87,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Eicosanoid metabolism"
+    },
+    {
+      "name": "Amino sugar and nucleotide sugar metabolism",
+      "count": 86,
+      "display_group": "Sugars",
+      "display_label": "Amino sugars & nucleotide sugars"
+    },
+    {
+      "name": "Alanine, aspartate and glutamate metabolism",
+      "count": 84,
+      "display_group": "Amino acids",
+      "display_label": "Alanine, aspartate & glutamate metabolism"
+    },
+    {
+      "name": "Pyruvate metabolism",
+      "count": 84,
+      "display_group": "Central carbon",
+      "display_label": "Pyruvate metabolism"
+    },
+    {
+      "name": "Keratan sulfate degradation",
+      "count": 74,
+      "display_group": "",
+      "display_label": "Keratan sulfate degradation"
+    },
+    {
+      "name": "Nicotinate and nicotinamide metabolism",
+      "count": 67,
+      "display_group": "",
+      "display_label": "Nicotinate and nicotinamide metabolism"
+    },
+    {
+      "name": "Pentose phosphate pathway",
+      "count": 64,
+      "display_group": "",
+      "display_label": "Pentose phosphate pathway"
+    },
+    {
+      "name": "Starch and sucrose metabolism",
+      "count": 63,
+      "display_group": "",
+      "display_label": "Starch and sucrose metabolism"
+    },
+    {
+      "name": "Aminoacyl-tRNA biosynthesis",
+      "count": 62,
+      "display_group": "",
+      "display_label": "Aminoacyl-tRNA biosynthesis"
+    },
+    {
+      "name": "Lysine metabolism",
+      "count": 58,
+      "display_group": "",
+      "display_label": "Lysine metabolism"
+    },
+    {
+      "name": "Glycosaminoglycan biosynthesis",
+      "count": 57,
+      "display_group": "",
+      "display_label": "Glycosaminoglycan biosynthesis"
+    },
+    {
+      "name": "Fructose and mannose metabolism",
+      "count": 52,
+      "display_group": "",
+      "display_label": "Fructose and mannose metabolism"
+    },
+    {
+      "name": "Propanoate metabolism",
+      "count": 52,
+      "display_group": "",
+      "display_label": "Propanoate metabolism"
+    },
+    {
+      "name": "Galactose metabolism",
+      "count": 48,
+      "display_group": "",
+      "display_label": "Galactose metabolism"
+    },
+    {
+      "name": "Beta-alanine metabolism",
+      "count": 46,
+      "display_group": "",
+      "display_label": "Beta-alanine metabolism"
+    },
+    {
+      "name": "Glutathione metabolism",
+      "count": 46,
+      "display_group": "",
+      "display_label": "Glutathione metabolism"
+    },
+    {
+      "name": "Butanoate metabolism",
+      "count": 44,
+      "display_group": "",
+      "display_label": "Butanoate metabolism"
+    },
+    {
+      "name": "Blood-group antigen biosynthesis",
+      "count": 42,
+      "display_group": "",
+      "display_label": "Blood-group antigen biosynthesis"
+    },
+    {
+      "name": "Glycerolipid metabolism",
+      "count": 37,
+      "display_group": "",
+      "display_label": "Glycerolipid metabolism"
+    },
+    {
+      "name": "Porphyrin metabolism",
+      "count": 37,
+      "display_group": "",
+      "display_label": "Porphyrin metabolism"
+    },
+    {
+      "name": "Histidine metabolism",
+      "count": 35,
+      "display_group": "",
+      "display_label": "Histidine metabolism"
+    },
+    {
+      "name": "Pantothenate and CoA biosynthesis",
+      "count": 35,
+      "display_group": "",
+      "display_label": "Pantothenate and CoA biosynthesis"
+    },
+    {
+      "name": "Chondroitin sulfate degradation",
+      "count": 34,
+      "display_group": "",
+      "display_label": "Chondroitin sulfate degradation"
+    },
+    {
+      "name": "Ubiquinone metabolism",
+      "count": 32,
+      "display_group": "",
+      "display_label": "Ubiquinone metabolism"
+    },
+    {
+      "name": "Phosphatidylinositol phosphate metabolism",
+      "count": 31,
+      "display_group": "",
+      "display_label": "Phosphatidylinositol phosphate metabolism"
+    },
+    {
+      "name": "Keratan sulfate biosynthesis",
+      "count": 28,
+      "display_group": "",
+      "display_label": "Keratan sulfate biosynthesis"
+    },
+    {
+      "name": "Pentose and glucuronate interconversions",
+      "count": 28,
+      "display_group": "",
+      "display_label": "Pentose and glucuronate interconversions"
+    },
+    {
+      "name": "N-glycan metabolism",
+      "count": 26,
+      "display_group": "",
+      "display_label": "N-glycan metabolism"
+    },
+    {
+      "name": "O-glycan metabolism",
+      "count": 26,
+      "display_group": "",
+      "display_label": "O-glycan metabolism"
+    },
+    {
+      "name": "Retinoid metabolism",
+      "count": 24,
+      "display_group": "",
+      "display_label": "Retinoid metabolism"
+    },
+    {
+      "name": "Vitamin B6 metabolism",
+      "count": 23,
+      "display_group": "",
+      "display_label": "Vitamin B6 metabolism"
+    },
+    {
+      "name": "Other amino acid metabolism",
+      "count": 21,
+      "display_group": "",
+      "display_label": "Other amino acid metabolism"
+    },
+    {
+      "name": "Terpenoid backbone biosynthesis",
+      "count": 21,
+      "display_group": "",
+      "display_label": "Terpenoid backbone biosynthesis"
+    },
+    {
+      "name": "Sulfur metabolism",
+      "count": 20,
+      "display_group": "",
+      "display_label": "Sulfur metabolism"
+    },
+    {
+      "name": "Ascorbate and aldarate metabolism",
+      "count": 19,
+      "display_group": "",
+      "display_label": "Ascorbate and aldarate metabolism"
+    },
+    {
+      "name": "Heparan sulfate degradation",
+      "count": 18,
+      "display_group": "",
+      "display_label": "Heparan sulfate degradation"
+    },
+    {
+      "name": "Taurine and hypotaurine metabolism",
+      "count": 18,
+      "display_group": "",
+      "display_label": "Taurine and hypotaurine metabolism"
+    },
+    {
+      "name": "Nitrogen metabolism",
+      "count": 16,
+      "display_group": "",
+      "display_label": "Nitrogen metabolism"
+    },
+    {
+      "name": "Biotin metabolism",
+      "count": 13,
+      "display_group": "",
+      "display_label": "Biotin metabolism"
+    },
+    {
+      "name": "Riboflavin metabolism",
+      "count": 13,
+      "display_group": "",
+      "display_label": "Riboflavin metabolism"
+    },
+    {
+      "name": "Heme synthesis",
+      "count": 11,
+      "display_group": "",
+      "display_label": "Heme synthesis"
+    },
+    {
+      "name": "Vitamin D metabolism",
+      "count": 11,
+      "display_group": "",
+      "display_label": "Vitamin D metabolism"
+    },
+    {
+      "name": "C5-branched dibasic acid metabolism",
+      "count": 10,
+      "display_group": "",
+      "display_label": "C5-branched dibasic acid metabolism"
+    },
+    {
+      "name": "Ether lipid metabolism",
+      "count": 10,
+      "display_group": "",
+      "display_label": "Ether lipid metabolism"
+    },
+    {
+      "name": "CoA synthesis",
+      "count": 9,
+      "display_group": "",
+      "display_label": "CoA synthesis"
+    },
+    {
+      "name": "Oxidative phosphorylation",
+      "count": 7,
+      "display_group": "",
+      "display_label": "Oxidative phosphorylation"
+    },
+    {
+      "name": "Biopterin metabolism",
+      "count": 6,
+      "display_group": "",
+      "display_label": "Biopterin metabolism"
+    },
+    {
+      "name": "Thiamine metabolism",
+      "count": 6,
+      "display_group": "",
+      "display_label": "Thiamine metabolism"
+    },
+    {
+      "name": "Vitamin B2 metabolism",
+      "count": 6,
+      "display_group": "",
+      "display_label": "Vitamin B2 metabolism"
+    },
+    {
+      "name": "Glycosylphosphatidylinositol (GPI)-anchor biosynthesis",
+      "count": 5,
+      "display_group": "",
+      "display_label": "Glycosylphosphatidylinositol (GPI)-anchor biosynthesis"
+    },
+    {
+      "name": "Heme degradation",
+      "count": 3,
+      "display_group": "",
+      "display_label": "Heme degradation"
+    },
+    {
+      "name": "Lipoic acid metabolism",
+      "count": 3,
+      "display_group": "",
+      "display_label": "Lipoic acid metabolism"
+    },
+    {
+      "name": "CoA catabolism",
+      "count": 2,
+      "display_group": "",
+      "display_label": "CoA catabolism"
+    },
+    {
+      "name": "ROS detoxification",
+      "count": 2,
+      "display_group": "",
+      "display_label": "ROS detoxification"
+    },
+    {
+      "name": "Vitamin B12 metabolism",
+      "count": 1,
+      "display_group": "",
+      "display_label": "Vitamin B12 metabolism"
+    },
+    {
+      "name": "Vitamin C metabolism",
+      "count": 1,
+      "display_group": "",
+      "display_label": "Vitamin C metabolism"
+    },
+    {
+      "name": "Vitamin E metabolism",
+      "count": 1,
+      "display_group": "",
+      "display_label": "Vitamin E metabolism"
+    }
+  ],
+  "selected_families": [
+    {
+      "name": "Fatty acid metabolism",
+      "count": 1209,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Fatty acid metabolism"
+    },
+    {
+      "name": "Steroid hormone metabolism",
+      "count": 238,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Steroid hormone metabolism"
+    },
+    {
+      "name": "Cholesterol metabolism",
+      "count": 222,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Cholesterol metabolism"
+    },
+    {
+      "name": "Sphingolipid and glycosphingolipid metabolism",
+      "count": 207,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Sphingolipids & glycosphingolipids"
+    },
+    {
+      "name": "Glycerophospholipid metabolism",
+      "count": 192,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Glycerophospholipid metabolism"
+    },
+    {
+      "name": "Bile acid metabolism",
+      "count": 183,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Bile acid metabolism"
+    },
+    {
+      "name": "Inositol phosphate metabolism",
+      "count": 101,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Inositol phosphate metabolism"
+    },
+    {
+      "name": "Eicosanoid metabolism",
+      "count": 87,
+      "display_group": "Lipids/inositol phosphates",
+      "display_label": "Eicosanoid metabolism"
+    },
+    {
+      "name": "Aromatic amino acid metabolism",
+      "count": 278,
+      "display_group": "Amino acids",
+      "display_label": "Aromatic amino acid metabolism"
+    },
+    {
+      "name": "Arginine, proline and urea-cycle metabolism",
+      "count": 169,
+      "display_group": "Amino acids",
+      "display_label": "Arginine, proline & urea cycle"
+    },
+    {
+      "name": "Cysteine and methionine metabolism",
+      "count": 104,
+      "display_group": "Amino acids",
+      "display_label": "Cysteine & methionine metabolism"
+    },
+    {
+      "name": "Glycine, serine and threonine metabolism",
+      "count": 102,
+      "display_group": "Amino acids",
+      "display_label": "Glycine, serine & threonine metabolism"
+    },
+    {
+      "name": "Valine, leucine and isoleucine metabolism",
+      "count": 94,
+      "display_group": "Amino acids",
+      "display_label": "Valine, leucine & isoleucine metabolism"
+    },
+    {
+      "name": "Alanine, aspartate and glutamate metabolism",
+      "count": 84,
+      "display_group": "Amino acids",
+      "display_label": "Alanine, aspartate & glutamate metabolism"
+    },
+    {
+      "name": "Nucleotide metabolism",
+      "count": 405,
+      "display_group": "Nucleotides",
+      "display_label": "Nucleotide metabolism"
+    },
+    {
+      "name": "TCA cycle and glyoxylate/dicarboxylate metabolism",
+      "count": 111,
+      "display_group": "Central carbon",
+      "display_label": "TCA, glyoxylate & dicarboxylates"
+    },
+    {
+      "name": "Glycolysis/gluconeogenesis",
+      "count": 99,
+      "display_group": "Central carbon",
+      "display_label": "Glycolysis/gluconeogenesis"
+    },
+    {
+      "name": "Pyruvate metabolism",
+      "count": 84,
+      "display_group": "Central carbon",
+      "display_label": "Pyruvate metabolism"
+    },
+    {
+      "name": "Amino sugar and nucleotide sugar metabolism",
+      "count": 86,
+      "display_group": "Sugars",
+      "display_label": "Amino sugars & nucleotide sugars"
+    },
+    {
+      "name": "Folate and one-carbon metabolism",
+      "count": 116,
+      "display_group": "Cofactors",
+      "display_label": "Folate & one-carbon metabolism"
+    },
+    {
+      "name": "Xenobiotic and drug metabolism",
+      "count": 221,
+      "display_group": "Xenobiotics",
+      "display_label": "Xenobiotic & drug metabolism"
+    }
+  ],
+  "brown_swiss": [
+    {
+      "model": "Bos taurus iCowV3",
+      "homology_seed": 5457,
+      "kegg_mapped_to_bigg": 1065,
+      "kegg_retained_id": 1444,
+      "total_reactions": 7966
+    },
+    {
+      "model": "Brown Swiss V3",
+      "homology_seed": 5630,
+      "kegg_mapped_to_bigg": 1025,
+      "kegg_retained_id": 1424,
+      "total_reactions": 8079
+    }
+  ],
+  "overlap": {
+    "shared": 7936,
+    "icow_only": 30,
+    "brown_swiss_only": 143
+  }
+}

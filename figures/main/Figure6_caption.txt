@@ -1,0 +1,5 @@
+Fig. 6 | Shared gene content and tissue-associated differences in pathway retention.
+
+A. Distribution of gene-entry prevalence across the 60 models. Each bar reports the number of entries retained in exactly the number of models indicated on the horizontal axis. Of the 2,620 entries represented in at least one model, 1,755 (67.0%) occur in all 60. The vertical axis uses a symmetric logarithmic scale.
+
+B. Reaction retention across 12 selected metabolic subsystems. Retention is calculated relative to the corresponding subsystem inventory in parent iCow. Colours indicate percentage-point differences from the subsystem median across all 60 models: blue denotes higher retention, red lower retention and white the median. The colour scale is capped at ±50 percentage points. Models are ordered by average-linkage hierarchical clustering of binary gene-entry membership using Jaccard distance. The adjacent colour strip identifies tissue and cell-context groups.

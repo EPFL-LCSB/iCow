@@ -1,0 +1,46 @@
+panel	column_order	task_id	figure_label	full_task_name
+A	1	BRAIN_BHB_ATP	Brain ketone use	Brain ketone utilisation
+A	2	BRAIN_GLC_ATP	Brain glucose oxidation	Brain glucose oxidation support
+A	3	LIV_BILE_CHOLATE	Hepatic cholate export	Bile/cholate export
+A	4	LIV_FAO_HDCA	Hepatic palmitate oxidation	Palmitate beta-oxidation
+A	5	LIV_GLYCOGEN_SYNTH	Hepatic glycogen synthesis	Glycogen synthesis
+A	6	LIV_GNG_ALA	Gluconeogenesis from alanine	Alanine gluconeogenesis
+A	7	LIV_GNG_LAC	Gluconeogenesis from lactate	Lactate gluconeogenesis
+A	8	LIV_GNG_PPA	Gluconeogenesis from propionate	Propionate-driven gluconeogenesis
+A	9	LIV_KETOGENESIS_ACAC	Hepatic acetoacetate synthesis	Ketogenesis to acetoacetate
+A	10	LIV_UREA	Hepatic urea cycle	Hepatic ammonia detoxification / urea cycle
+A	11	RUM_ACETATE_ATP	Ruminal acetate oxidation	Rumen epithelial acetate oxidation
+A	12	RUM_BUT_ACAC	Butyrate to acetoacetate	Butyrate ketogenesis to acetoacetate
+A	13	RUM_BUT_BHB	Butyrate to BHB	Butyrate ketogenesis to BHB
+A	14	INT_CITR	Intestinal citrulline synthesis	Intestinal citrulline synthesis
+A	15	INT_GLN_ATP	Intestinal glutamine oxidation	Intestinal glutamine oxidation support
+A	16	KID_BHB_ATP	Renal ketone use	Renal ketone utilisation
+A	17	KID_GNG_LAC	Renal lactate gluconeogenesis	Renal lactate gluconeogenesis
+A	18	KID_NH4	Renal ammoniagenesis	Renal ammoniagenesis
+A	19	COL_BUT_ATP	Colonocyte butyrate oxidation	Colonocyte butyrate oxidation
+A	20	IMM_ARG_GLN_BIOMASS	Arginine/glutamine biomass	Arginine/glutamine supported biomass
+A	21	IMM_LACTATE_EXPORT	Immune lactate export	Immune glycolytic lactate export
+A	22	MAC_CITR	Arginine to citrulline	Arginine to citrulline
+A	23	MAC_NO	Arginine to nitric oxide	Arginine to nitric oxide
+A	24	MAC_ORN_POLYAMINE	Ornithine/polyamine synthesis	Arginine/ornithine repair metabolism
+A	25	UTE_PGE2	Prostaglandin E2 production	Prostaglandin E2 production/export
+A	26	UTE_PGF2	Prostaglandin F2α production	Prostaglandin F2alpha production/export
+A	27	PREG_FRUCTOSE	Conceptus fructose synthesis	Pregnancy/conceptus fructose production
+A	28	PREG_STEROID	Pregnancy steroid support	Pregnancy steroid support
+A	29	TES_TESTOSTERONE	Testicular testosterone	Testis testosterone production
+A	30	OVR_ESTRADIOL	Ovarian estradiol production	Ovarian estradiol production
+A	31	CL_PROGESTERONE	Luteal progesterone production	Corpus luteum progesterone production
+A	32	MUS_FAO_HDCA	Muscle fatty acid oxidation	Muscle fatty-acid oxidation
+A	33	MUS_GLYCOGEN_MOB	Muscle glycogen mobilization	Glycogen mobilisation
+A	34	MUS_GLYCOGEN_SYNTH	Muscle glycogen synthesis	Glycogen synthesis
+A	35	MUS_LACTATE_EXPORT	Muscle lactate export	Glycolytic lactate export
+A	36	HEART_BHB_ATP	Cardiac ketone use	Heart ketone utilisation
+A	37	HEART_FAO	Cardiac fatty acid oxidation	Heart fatty-acid oxidation
+A	38	LUNG_PCHOL_EXPORT	Surfactant phosphatidylcholine	Lung surfactant phosphatidylcholine support
+A	39	SKIN_PCHOL_LIPID	Epithelial phosphatidylcholine	Skin epithelial lipid/phosphatidylcholine support
+A	40	ADR_ALDOSTERONE	Adrenal aldosterone production	Adrenal aldosterone production
+A	41	ADR_CORTISOL	Adrenal cortisol production	Adrenal cortisol production
+B	1	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion	Extrahepatic cholate secretion should fail
+B	2	NEG_HOST_FERMENTATION_ACETATE	Cellulose fermentation to acetate	Host cellulose fermentation to acetate should fail
+B	3	NEG_METHANOGENESIS	Host methanogenesis	Host methanogenesis should fail
+B	4	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion	Non-mammary lactose secretion should fail

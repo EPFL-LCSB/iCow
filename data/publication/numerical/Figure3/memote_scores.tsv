@@ -1,0 +1,19 @@
+model	metric_order	metric	score_percent	provenance
+iCowV25	1	Overall	83.2791	direct MEMOTE report: index.html
+iCowV25	2	Consistency	86.7537	direct MEMOTE report: index.html
+iCowV25	3	Metabolite annotation	85.5162	direct MEMOTE report: index.html
+iCowV25	4	Reaction annotation	83.4239	direct MEMOTE report: index.html
+iCowV25	5	Gene annotation	67.1111	direct MEMOTE report: index.html
+iCowV25	6	SBO annotation	81.7342	direct MEMOTE report: index.html
+BtaSBML2986	1	Overall	79.0	author-reported: Lee et al. 2024 Fig. 4B
+BtaSBML2986	2	Consistency	87.55	author-reported: Lee et al. 2024 Fig. 4B
+BtaSBML2986	3	Metabolite annotation	72.73	author-reported: Lee et al. 2024 Fig. 4B
+BtaSBML2986	4	Reaction annotation	70.83	author-reported: Lee et al. 2024 Fig. 4B
+BtaSBML2986	5	Gene annotation	44.74	author-reported: Lee et al. 2024 Fig. 4B
+BtaSBML2986	6	SBO annotation	78.8	author-reported: Lee et al. 2024 Fig. 4B
+Recon3D	1	Overall	86.4821	direct MEMOTE report: Recon3D.html
+Recon3D	2	Consistency	81.5133	direct MEMOTE report: Recon3D.html
+Recon3D	3	Metabolite annotation	73.1643	direct MEMOTE report: Recon3D.html
+Recon3D	4	Reaction annotation	75.157	direct MEMOTE report: Recon3D.html
+Recon3D	5	Gene annotation	54.9896	direct MEMOTE report: Recon3D.html
+Recon3D	6	SBO annotation	100.0	direct MEMOTE report: Recon3D.html

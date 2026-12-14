@@ -1,0 +1,10 @@
+id	name	metabolites	single_reactions
+c	Cytoplasm	3447	3476
+e	Extracellular	1591	1776
+m	Mitochondria	873	838
+r	Endoplasmic reticulum	535	459
+x	Peroxisome/Glyoxysome	364	340
+l	Lysosome	249	187
+g	Golgi Apparatus	237	189
+n	Nucleus	135	104
+i	Inner Mitochondria	1	0

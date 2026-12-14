@@ -1,0 +1,7 @@
+Fig. 2 | Reconstruction of iCow, metabolic composition and comparison with iCow.ch.
+
+A. Reaction and metabolite counts across 25 versions of iCow. The final model contains 10,919 reactions and 7,432 metabolites, counting a metabolite separately in each compartment where it occurs.
+
+B. The 21 largest metabolic families in the final model, including the two families tied for twentieth place. Related subsystem annotations were grouped into metabolic families, and each reaction was counted once per family. Reactions assigned to multiple families contribute to each. Bar lengths indicate reaction counts, and colours distinguish broader metabolic categories.
+
+C. Reaction content of iCow and the Brown Swiss reconstruction, iCow.ch, at the same draft stage (V3). For each draft, the upper bar shows reactions retained by homology and those added from KEGG with either BiGG or KEGG identifiers. Upper bars distinguish homology-derived reactions from KEGG-derived additions represented with BiGG or KEGG reaction identifiers.  Lower bars distinguish shared and reconstruction-specific identifiers. The drafts share 7,936 identifiers, accounting for 99.6% of iCow and 98.2% of iCow.ch. Both drafts used Recon3D as their template, and iCow.ch reused the iCow reaction definitions and metabolite mappings for KEGG integration.

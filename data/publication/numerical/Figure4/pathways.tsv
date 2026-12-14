@@ -1,0 +1,21 @@
+pathway_group	pathway	Cow-only	Shared	Human-only	union
+Central carbon and energy	Glycolysis / gluconeogenesis	7	40	2	49
+Central carbon and energy	TCA cycle	8	18	2	28
+Central carbon and energy	Pentose phosphate pathway	4	24	18	46
+Central carbon and energy	Pyruvate metabolism	10	8	4	22
+Central carbon and energy	Electron transport chain	0	8	2	10
+Amino acid and nitrogen	Urea cycle	0	29	11	40
+Amino acid and nitrogen	Glycine / serine / threonine	12	28	19	59
+Amino acid and nitrogen	Methionine / cysteine	6	13	6	25
+Amino acid and nitrogen	Branched-chain amino acids	1	7	8	16
+Amino acid and nitrogen	Glutamate metabolism	9	14	3	26
+Amino acid and nitrogen	Alanine / aspartate metabolism	9	7	0	16
+Amino acid and nitrogen	Arginine / proline metabolism	5	8	6	19
+Amino acid and nitrogen	Tryptophan metabolism	2	7	3	12
+Amino acid and nitrogen	Tyrosine metabolism	2	11	6	19
+Amino acid and nitrogen	Lysine metabolism	2	6	0	8
+Nucleotide, lipid and redox	Purine metabolism	15	6	3	24
+Nucleotide, lipid and redox	Glycerophospholipid metabolism	5	4	9	18
+Nucleotide, lipid and redox	Fatty-acid metabolism	8	2	0	10
+Nucleotide, lipid and redox	Glutathione / ROS metabolism	3	3	9	15
+Nucleotide, lipid and redox	Glyoxylate / dicarboxylate	12	0	2	14

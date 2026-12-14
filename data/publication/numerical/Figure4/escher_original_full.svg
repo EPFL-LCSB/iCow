@@ -1,0 +1,4054 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6722 3313.1">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #202078;
+        font-size: 38px;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        isolation: isolate;
+      }
+
+      .cls-4, .cls-6, .cls-7, .cls-9, .cls-10, .cls-11 {
+        font-family: Avenir-Medium, Avenir;
+        font-weight: 500;
+      }
+
+      .cls-5 {
+        font-family: Avenir-Black, Avenir;
+        font-size: 90px;
+        font-weight: 800;
+      }
+
+      .cls-6, .cls-7 {
+        font-size: 17px;
+      }
+
+      .cls-6, .cls-12 {
+        fill: #3b3561;
+      }
+
+      .cls-13 {
+        fill: #e0865b;
+        stroke: #a24510;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        stroke-width: 20px;
+      }
+
+      .cls-2, .cls-12 {
+        stroke: #3b3561;
+      }
+
+      .cls-7, .cls-14 {
+        fill: #b60101;
+      }
+
+      .cls-3 {
+        stroke-width: 25px;
+      }
+
+      .cls-3, .cls-14 {
+        stroke: #b60101;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-9 {
+        font-size: 25px;
+      }
+
+      .cls-10 {
+        font-size: 30px;
+      }
+
+      .cls-11 {
+        font-size: 32px;
+      }
+
+      .cls-16 {
+        letter-spacing: -.09em;
+      }
+
+      .cls-17 {
+        letter-spacing: -.09em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer_1">
+    <g>
+      <g>
+        <rect id="dragleft" y="100" width="100" height="3113.1"/>
+        <rect id="dragright" x="6622" y="100" width="100" height="3113.1"/>
+        <rect x="100" width="6522" height="100"/>
+        <rect x="100" y="3213.1" width="6522" height="100"/>
+      </g>
+      <g id="brush-container" pointer-events="all">
+        <rect class="cls-1" x="50" y="50" width="6622" height="3213.1" pointer-events="all"/>
+      </g>
+      <g id="reactions">
+        <g id="r1955628">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3791.31 1948.85)"><tspan x="0" y="0">PYK</tspan></text>
+          </g>
+          <g id="s6">
+            <path class="cls-3" d="M3796,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s7">
+            <path class="cls-3" d="M3816,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s8">
+            <path class="cls-3" d="M3663,1970.1h133" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s9">
+            <path class="cls-3" d="M3758.45,2025.24c12.5-61.4,21.55-55.14,37.55-55.14" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s10">
+            <path class="cls-3" d="M3687.5,2021.7c55.7-50.3,92.7-51.6,108.5-51.6" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s11">
+            <path class="cls-3" d="M3836,1970.1c26.6,0,88.5,0,122,.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3957.5,1995.8l25.6-24.4-24.4-25.6-1.1,50h-.1Z"/>
+          </g>
+          <g id="s12">
+            <path class="cls-3" d="M3836,1970.1c13.3,0,44.2,0,49.9-18.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3909.9,1958.4l-16.7-31.2-31.2,16.7,47.8,14.5h.1Z"/>
+          </g>
+        </g>
+        <g id="r1955630">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(6304.7 2653)"><tspan x="0" y="0">NDPK1m</tspan></text>
+          </g>
+          <g id="s15">
+            <path class="cls-3" d="M6300.6,2593.9l-14,14" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s16">
+            <path class="cls-3" d="M6286.6,2607.9l-14,14" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s17">
+            <path class="cls-3" d="M6353.2,2477c9.7,54.5-33.9,98.1-52.6,116.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6377.8,2472.6l-29-20.2-20.2,29,49.2-8.8Z"/>
+          </g>
+          <g id="s18">
+            <path class="cls-3" d="M6397.6,2542.2c-43.8-1.6-81.1,35.7-97,51.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6396.7,2567.2l25.9-24.1-24.1-25.9-1.8,50Z"/>
+          </g>
+          <g id="s19">
+            <path class="cls-3" d="M6272.6,2621.9c-15.1,15.1-50.2,50.2-21.6,102.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6229,2736.4l33.9,9.9,9.9-33.9-43.9,24h.1Z"/>
+          </g>
+          <g id="s20">
+            <path class="cls-3" d="M6272.6,2621.9c-16.7,16.7-55.7,55.7-94.1,53.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6179.7,2650.6l-26.2,23.7,23.7,26.2,2.5-49.9Z"/>
+          </g>
+        </g>
+        <g id="r1955632">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(2410.5 1939.45)"><tspan x="0" y="0">GAPD</tspan></text>
+          </g>
+          <g id="s208">
+            <path class="cls-3" d="M2456,1971.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s209">
+            <path class="cls-3" d="M2476,1971.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s210">
+            <path class="cls-3" d="M2381,1971.1h75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2381,1946.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s211">
+            <path class="cls-3" d="M2389.9,1893.49c11,99.3,39.4,77.61,66.2,77.61" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2414.75,1893.3l-27.6-22.1-22.1,27.6,49.7-5.5h0Z"/>
+          </g>
+          <g id="s212">
+            <path class="cls-3" d="M2393.05,2052.2c8.1-91.2,38.05-81.2,62.95-81.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2369.4,2048.21l22.7,27.1,27.1-22.7-49.8-4.4Z"/>
+          </g>
+          <g id="s213">
+            <path class="cls-3" d="M2496,1971.1c17.9,0,59.8,0,65.3,52.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2536.5,2025.9l27.5,22.3,22.3-27.5-49.7,5.2h-.1Z"/>
+          </g>
+          <g id="s214">
+            <path class="cls-3" d="M2496,1971.1h125" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2621,1996.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s215">
+            <path class="cls-3" d="M2496,1971.1c18.8,0,62.6,0,67.3-58.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2588.3,1915l-22.9-27-27,22.9,49.8,4.1h.1Z"/>
+          </g>
+        </g>
+        <g id="r1955634">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4403.45 2020.1)"><tspan x="0" y="0">PDHm</tspan></text>
+          </g>
+          <g id="s218">
+            <path class="cls-3" d="M4423,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s219">
+            <path class="cls-3" d="M4443,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s220">
+            <path class="cls-3" d="M4323,1970.1h100" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s221">
+            <path class="cls-3" d="M4360.4,2011.5c16.5-41.4,48.8-41.4,62.6-41.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s222">
+            <path class="cls-3" d="M4368.14,1903c19.17,65.43,39.26,67.1,54.86,67.1" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s223">
+            <path class="cls-3" d="M4414,1970.46c15.7,0,78.32-14.24,51.56-61.45" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4494.1,1909.5l-29.8-19-19,29.8,48.8-10.8Z"/>
+          </g>
+          <g id="s224">
+            <path class="cls-3" d="M4463,1970.1c19.2,0,50.7,5.3,62.2-25" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4548.6,1953.9l-14.5-32.2-32.2,14.5,46.7,17.8v-.1Z"/>
+          </g>
+          <g id="s225">
+            <path class="cls-3" d="M4463,1970.1h75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4538,1995.1l25-25-25-25v50Z"/>
+          </g>
+        </g>
+        <g id="r1955635">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(636.5 1934.5)"><tspan x="0" y="0">HEX1</tspan></text>
+          </g>
+          <g id="s226">
+            <path class="cls-3" d="M596,1971.1h100" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s227">
+            <path class="cls-3" d="M696,1971.1h90" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s228">
+            <path class="cls-3" d="M526.9,1881.1c3.9,90,49.6,90,69.1,90" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s229">
+            <path class="cls-3" d="M427,1968.4c66.5.7,140.1,2.7,169,2.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s230">
+            <path class="cls-3" d="M786,1971.1c44.6,0,148.5,0,242-.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1028.2,1995.4l24.8-25.2-25.2-24.8.3,50h.1Z"/>
+          </g>
+          <g id="s231">
+            <path class="cls-3" d="M786,1971.1c24.7,0,82.2,0,116-45" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M922,1941.1l-5-35-35,5,40,30Z"/>
+          </g>
+          <g id="s232">
+            <path class="cls-3" d="M786,1971.1c20.4,0,68,0,75.1-65.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M886,1908.5l-22.1-27.6-27.6,22.1,49.7,5.4v.1Z"/>
+          </g>
+        </g>
+        <g id="r1955636">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(6097.59 2525.2) rotate(-45.85)"><tspan x="0" y="0">SUCOAS1m</tspan></text>
+          </g>
+          <g id="s233">
+            <path class="cls-3" d="M6032,2506.1l85.5-84.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s234">
+            <path class="cls-3" d="M6117.5,2421.6l64.5-75.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s235">
+            <path class="cls-3" d="M5999.51,2598.54c14.3-5.4,19.49-80.84,32.59-92.44" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5979.5,2580.84l10.55,33.74,33.74-10.55-44.29-23.2Z"/>
+          </g>
+          <g id="s236">
+            <path class="cls-3" d="M5981,2548.4c6.2-2.5,37.6-30.4,51-42.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5971.6,2525.2l-13.8,32.6,32.6,13.8-18.8-46.3v-.1Z"/>
+          </g>
+          <g id="s237">
+            <path class="cls-3" d="M6085.7,2632.9c-88.5-93.4-70.7-114.9-53.7-126.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6067.6,2650.1l35.3.9.9-35.3-36.3,34.4h.1Z"/>
+          </g>
+          <g id="s238">
+            <path class="cls-3" d="M6182,2346.1c13-17.4,77.1-165,80.4-186.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6287.1,2163.2l-21-28.5-28.5,21,49.4,7.5h.1Z"/>
+          </g>
+          <g id="s239">
+            <path class="cls-3" d="M6182,2346.1c10.1-13.4,56.8-102.8,78.4-104.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6262.4,2266.5l22.9-26.9-26.9-22.9,4,49.8h0Z"/>
+          </g>
+          <g id="s240">
+            <path class="cls-3" d="M6182,2346.1c14.9-10.3,52-47.6,125.2,35.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6288.5,2398.1l35.3,2.2,2.2-35.3-37.5,33v.1Z"/>
+          </g>
+        </g>
+        <g id="r1955637">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4094.36 1950.1)"><tspan x="0" y="0">PYRt2m</tspan></text>
+          </g>
+          <g id="s241">
+            <path class="cls-3" d="M4143,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s242">
+            <path class="cls-3" d="M4163,1970.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s243">
+            <path class="cls-3" d="M4098.8,2000.1c.5-30,31.1-30,44.2-30" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4073.8,1999.7l24.6,25.4,25.4-24.6-50-.8Z"/>
+          </g>
+          <g id="s244">
+            <path class="cls-3" d="M4068,1970.4c10-.3,55.5-.3,75-.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4067.2,1945.4l-24.2,25.8,25.8,24.2-1.5-50h-.1Z"/>
+          </g>
+          <g id="s245">
+            <path class="cls-3" d="M4183,1970.1c14.4,0,47.9,0,49.3,36" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4207.3,2007.1l25.9,24,24-25.9-50,1.9h.1Z"/>
+          </g>
+          <g id="s246">
+            <path class="cls-3" d="M4183,1970.1h55" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4238,1995.1l25-25-25-25v50Z"/>
+          </g>
+        </g>
+        <g id="r1955638">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1541.67 1951.1)"><tspan x="0" y="0">PFK</tspan></text>
+          </g>
+          <g id="s247">
+            <path class="cls-3" d="M1516,1971.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s248">
+            <path class="cls-3" d="M1536,1971.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s249">
+            <path class="cls-3" d="M1326,1971.1h190" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s250">
+            <path class="cls-3" d="M1445.5,2010.8c2.1-50.4,51.6-39.7,70.5-39.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s251">
+            <path class="cls-3" d="M1556,1971.1h235" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1791,1996.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s252">
+            <path class="cls-3" d="M1556,1971.1c17.7,0,59,0,64.8,50.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1596,2024.2l27.7,22,22-27.7-49.7,5.7Z"/>
+          </g>
+          <g id="s253">
+            <path class="cls-3" d="M1556,1971.1c29.9,0,99.5,0,149.1,52.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1686.9,2040.6l35.3,1,1-35.3-36.3,34.4v-.1Z"/>
+          </g>
+        </g>
+        <g id="r1955639">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5230 2625.1)"><tspan x="0" y="0">FUMm</tspan></text>
+          </g>
+          <g id="s254">
+            <path class="cls-3" d="M5273,2654.1l-53-19" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s255">
+            <path class="cls-3" d="M5224.67,2636.61c-18.77-5.3-72.76-27.81-82.22-31.36" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5163.4,2579.7l-33.4,11.5,11.5,33.4,21.9-44.9Z"/>
+          </g>
+          <g id="s256">
+            <path class="cls-3" d="M5438,2690.3c-60.2,1.4-133.6-25-165-36.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5438.6,2715.3l24.4-25.6-25.6-24.4,1.1,50h.1Z"/>
+          </g>
+          <g id="s257">
+            <path class="cls-3" d="M5324.36,2748.04c4.5-90-25.26-84.64-51.26-94.04" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5299.87,2744.87l23.7,26.2,26.2-23.7-49.9-2.5h0Z"/>
+          </g>
+        </g>
+        <g id="r1955640">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5674.4 2710.4)"><tspan x="0" y="0">SUCD1m</tspan></text>
+          </g>
+          <g id="s258">
+            <path class="cls-3" d="M5830.8,2650.3l-108.4,15.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s259">
+            <path class="cls-3" d="M5722.4,2665.6l-97.7,13.8" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s260">
+            <path class="cls-3" d="M5904.3,2661c-31.2-37.4-53.4-12.6-73.4-10.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5885,2677l35.2,3.2,3.2-35.2-38.4,32h0Z"/>
+          </g>
+          <g id="s261">
+            <path class="cls-3" d="M5889.5,2606.3c21.5-19.7-41.2,37.7-58.7,44" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5906.4,2624.7l1.5-35.3-35.3-1.5,33.8,36.8Z"/>
+          </g>
+          <g id="s262">
+            <path class="cls-3" d="M5624.7,2679.4c-21.3,4.4-71.6,16.4-52.2,96.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5548.2,2782.2l30.2,18.4,18.4-30.2-48.6,11.7v.1Z"/>
+          </g>
+          <g id="s263">
+            <path class="cls-3" d="M5624.7,2679.4c-14.1,1.2-64.9,15-76.9,14.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5549.9,2668.6l-26.9,22.9,22.9,26.9,4-49.8h0Z"/>
+          </g>
+        </g>
+        <g id="r1955646">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(2004.2 1952)"><tspan x="0" y="0">FBA</tspan></text>
+          </g>
+          <g id="s52">
+            <path class="cls-3" d="M1901,1971.1c-35.5,0,117.6,0,75,0" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1901,1946.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s53">
+            <path class="cls-3" d="M1976,1971.1h130" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s54">
+            <path class="cls-3" d="M2106,1971.1h165" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2271,1996.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s55">
+            <path class="cls-3" d="M2106,1971.1c22.5,0,75,0,83.2,65.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2164.4,2039.6l27.9,21.7,21.7-27.9-49.6,6.2h0Z"/>
+          </g>
+        </g>
+        <g id="r1955651">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1156.3 1942.7)"><tspan x="0" y="0">PGI</tspan></text>
+          </g>
+          <g id="s79">
+            <path class="cls-3" d="M1138,1970.3c-9.9,0-7,.3,41,.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1138.1,1945.3l-25.1,24.9,24.9,25.1.2-50Z"/>
+          </g>
+          <g id="s80">
+            <path class="cls-3" d="M1179,1971.1h62" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1241,1996.1l25-25-25-25v50Z"/>
+          </g>
+        </g>
+        <g id="r1955653">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3407 2020.1)"><tspan x="0" y="0">ENO</tspan></text>
+          </g>
+          <g id="s87">
+            <path class="cls-3" d="M3371,1970.1c1.6,0-9.5,0,36,0" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3371,1945.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s88">
+            <path class="cls-3" d="M3407,1970.1h49" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s89">
+            <path class="cls-3" d="M3456,1970.1h122" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3578,1995.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s90">
+            <path class="cls-3" d="M3501.83,1967.99c9.22,7.37,26.31,6.4,37.66,36.98" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3513.55,2006.17l29.29,18.99c.22.14.52.08.66-.14l18.99-29.29-48.86,10.49-.09-.05Z"/>
+          </g>
+        </g>
+        <g id="r1955654">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5355.4 1165.1)"><tspan x="0" y="0">ICDHxm</tspan></text>
+          </g>
+          <g id="s91">
+            <path class="cls-3" d="M5418.8,1114.4l51.9.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s92">
+            <path class="cls-3" d="M5470.6,1114.7l128,.6" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s93">
+            <path class="cls-3" d="M5107.8,1209.1c96.4-66.3,224.7-88.4,311-94.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s94">
+            <path class="cls-3" d="M5254.8,1202.7c8.5-55.4,87.77-83.93,168.27-89.53" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s95">
+            <path class="cls-3" d="M5598.6,1115.3c21.8,3.2,87.8,31,84.5-53.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5708.1,1061.1l-25.9-24-24,25.9,50-1.9h-.1Z"/>
+          </g>
+          <g id="s96">
+            <path class="cls-3" d="M5598.6,1115.3c30.1,4.4,97.75,37.45,140.95,97.25" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5719.3,1224.4l34.9,5.6,5.6-34.9-40.5,29.3Z"/>
+          </g>
+          <g id="s97">
+            <path class="cls-3" d="M5598.6,1115.3c37.9,5.5,99.7,8.2,169.4,32" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5759.9,1171l31.7-15.6-15.6-31.7-16.1,47.3h0Z"/>
+          </g>
+        </g>
+        <g id="r1955657">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(2283.5 2072.45)"><tspan x="0" y="0">TPI</tspan></text>
+          </g>
+          <g id="s267">
+            <path class="cls-3" d="M2224.19,2054.72c37.17-.34,75.21-46.22,81.81-50.92" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2217.2,2034.5v35.4h35.4l-35.4-35.4Z"/>
+          </g>
+          <g id="s268">
+            <path class="cls-14" d="M2315.76,2030.04l1.9-35.3-35.3-1.9,33.4,37.2h0Z"/>
+          </g>
+        </g>
+        <g id="r1955658">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3903.85 1602.63)"><tspan x="0" y="0">LDH_L</tspan></text>
+          </g>
+          <g id="s269">
+            <path class="cls-3" d="M4015,1590.1v48" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s270">
+            <path class="cls-3" d="M4015,1638.1v46" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s271">
+            <path class="cls-3" d="M4053.08,1543.27c-11.9,4.5-38.08,34.63-38.08,46.83" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4059.76,1568.3l14.6-32.2-32.2-14.6,17.6,46.8h0Z"/>
+          </g>
+          <g id="s272">
+            <path class="cls-3" d="M4015,1412.1v178" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4040,1412.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s273">
+            <path class="cls-3" d="M4015,1684.1c0,16.4,7.33,70.6,38.56,63.31" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4055.14,1772.27l18.24-30.24-30.24-18.24,11.97,48.58.03-.1Z"/>
+          </g>
+          <g id="s274">
+            <path class="cls-3" d="M4015,1684.1c0,15.7,36.2,13.71,62.94-6.19" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4087.8,1699.24l8.44-34.29-34.29-8.44,25.93,42.78-.08-.06Z"/>
+          </g>
+          <g id="s275">
+            <path class="cls-3" d="M4015,1684.1c0,43.2,0,144-1.2,233" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3988.8,1916.7l24.7,25.3,25.3-24.7-50-.7v.1Z"/>
+          </g>
+        </g>
+        <g id="r1955661">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(2825.9 1927.4)"><tspan x="0" y="0">PGK</tspan></text>
+          </g>
+          <g id="s284">
+            <path class="cls-3" d="M2889,1968.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s285">
+            <path class="cls-3" d="M2869,1968.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s286">
+            <path class="cls-3" d="M2957,1995.3c-12.7-27.2-51.4-27.2-67.9-27.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2934.3,2005.9l33.2,12.1,12.1-33.2-45.3,21.2v-.1Z"/>
+          </g>
+          <g id="s287">
+            <path class="cls-3" d="M3021,1968.9c-38.5-.8-104-.8-132-.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3020.5,1993.9l25.5-24.5-24.5-25.5-1.1,50h.1Z"/>
+          </g>
+          <g id="s288">
+            <path class="cls-3" d="M2849,1968.1c-19.3,0-64.2,0-74.5,53.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2749.9,2017.2l19.8,29.3,29.3-19.8-49.1-9.4v-.1Z"/>
+          </g>
+          <g id="s289">
+            <path class="cls-3" d="M2849,1968.1c-26,0-86.5,0-118,1.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2730.1,1944.2l-24.1,25.9,25.9,24.1-1.7-50h-.1Z"/>
+          </g>
+        </g>
+        <g id="r1955662">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3153.67 1943.9)"><tspan x="0" y="0">PGM</tspan></text>
+          </g>
+          <g id="s290">
+            <path class="cls-3" d="M3261,1970.1c37,0-5,0-65,0" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3267.62,1995.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s291">
+            <path class="cls-3" d="M3196,1970.1h-65" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3131,1945.1l-25,25,25,25v-50Z"/>
+          </g>
+        </g>
+        <g id="r1955664">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4691 2567.1)"><tspan x="0" y="0">AKGMALtm</tspan></text>
+          </g>
+          <g id="s110">
+            <path class="cls-3" d="M4496,2577.1h165" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4496,2552.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s111">
+            <path class="cls-3" d="M4701,2577.1c25.5,0,73.99,25,70.79,120" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4746.94,2691.34l24.2,25.8,25.8-24.2-50-1.7v.1Z"/>
+          </g>
+          <g id="s112">
+            <path class="cls-3" d="M4701,2577.1c60.3,0,201,0,347,.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5047.9,2602.8l25.1-24.9-24.9-25.1-.2,50Z"/>
+          </g>
+          <g id="s300">
+            <path class="cls-3" d="M4661,2577.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s301">
+            <path class="cls-3" d="M4681,2577.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s302">
+            <path class="cls-3" d="M4579.2,2672.1c-3.2-95,56.3-95,81.8-95" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4554.2,2672.9l25.8,24.2,24.2-25.8-50,1.7v-.1Z"/>
+          </g>
+        </g>
+        <g id="r1955667">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4759.3 1716.09)"><tspan x="0" y="0">CSm</tspan></text>
+          </g>
+          <g id="s117">
+            <path class="cls-3" d="M4720.1,1845.6l3.29-66.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s118">
+            <path class="cls-3" d="M4723,1785.1l4.2-41.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s119">
+            <path class="cls-3" d="M4620.6,1981.9c95.6,40.9,98.9-117.4,99.5-136.2" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s120">
+            <path class="cls-3" d="M4763.2,2006.5c-19.6-13.8-43.5-150.5-43.2-160.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s121">
+            <path class="cls-3" d="M4751.1,2143c-36.1-75.5-31.9-265.2-31-297.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s122">
+            <path class="cls-3" d="M4727.2,1743.7c2.9-11.6,23.9-132.6,72.5-146.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4806.5,1621.4l17.2-30.9-30.9-17.2,13.6,48.1h.1Z"/>
+          </g>
+          <g id="s123">
+            <path class="cls-3" d="M4727.2,1743.7c7.4-99.1,41.7-172.9,29.5-183.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4773.4,1541.3l-35.3,2.1,2.1,35.3,33.2-37.4h0Z"/>
+          </g>
+          <g id="s124">
+            <path class="cls-3" d="M4727.2,1743.7c6.7-98.2,59-211.4,84.9-243.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4831.5,1516.5l-3.5-35.2-35.2,3.5,38.7,31.7Z"/>
+          </g>
+        </g>
+        <g id="r1955668">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4875.47 1372.7) rotate(-41.32)"><tspan x="0" y="0">ACONTm</tspan></text>
+          </g>
+          <g id="s125">
+            <path class="cls-3" d="M4881.5,1415.2c-20.2,25.1,13.68-17.04,61.18-76.04" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4855.97,1405.08l3.8,35.2,35.2-3.8-38.9-31.4h-.1Z"/>
+          </g>
+          <g id="s126">
+            <path class="cls-3" d="M4942,1340c16.99-21.56,70.5-56.9,98.2-79.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5056,1280.1l3.7-35.2-35.2-3.7,31.4,38.9h.1Z"/>
+          </g>
+        </g>
+        <g id="r1955669">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4924.4 2395.1)"><tspan x="0" y="0">MDHm</tspan></text>
+          </g>
+          <g id="s127">
+            <path class="cls-3" d="M4975,2483.1l-32-31" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s128">
+            <path class="cls-3" d="M4943,2452.1l-30-32" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s129">
+            <path class="cls-3" d="M5040.6,2469.1c-28.6,49.7-54.5,24.7-65.5,14" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5062.2,2481.5l-9.2-34.1-34.1,9.2,43.3,25v-.1Z"/>
+          </g>
+          <g id="s130">
+            <path class="cls-3" d="M5055,2551.2c-22.7-12.7-62.8-51.5-80-68.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5042.8,2573.1l34-9.6-9.6-34-24.4,43.6Z"/>
+          </g>
+          <g id="s131">
+            <path class="cls-3" d="M4913,2420.1c-29.9-31.8-99.5-106.2-131.1-198" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4805.6,2213.9l-31.8-15.5-15.5,31.8,47.3-16.3Z"/>
+          </g>
+          <g id="s132">
+            <path class="cls-3" d="M4913,2420.1c-12-12.8-45.92-11.97-62.82-16.87" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4860.42,2381.1l-31,17,17,31,13.9-48h.1Z"/>
+          </g>
+          <g id="s133">
+            <path class="cls-3" d="M4913,2420.1c-12.4-13.2-41.2-43.9-27.1-78.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4909.1,2351.2l-13.7-32.6-32.6,13.7,46.3,19v-.1Z"/>
+          </g>
+        </g>
+        <g id="r1955671">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4215.75 2557.1)"><tspan x="0" y="0">MDH</tspan></text>
+          </g>
+          <g id="s136">
+            <path class="cls-3" d="M4311,2577.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s137">
+            <path class="cls-3" d="M4291,2577.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s138">
+            <path class="cls-3" d="M4350.8,2633.1c12.4-56.1-24.1-56.1-39.8-56.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4326.4,2627.7l19,29.8,29.8-19-48.8-10.8Z"/>
+          </g>
+          <g id="s139">
+            <path class="cls-3" d="M4386,2577.1h-75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4386,2602.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s140">
+            <path class="cls-3" d="M4271,2577.1h-175" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4096,2552.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s141">
+            <path class="cls-3" d="M4271,2577.1c-24.6,0-82,0-110.5,59.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4138,2625.7l11.7,33.4,33.4-11.7-45.1-21.6v-.1Z"/>
+          </g>
+          <g id="s142">
+            <path class="cls-3" d="M4271,2577.1c-15.7,0-52.2,0-39.8,56.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4206.9,2638.6l29.8,19,19-29.8-48.8,10.8Z"/>
+          </g>
+        </g>
+        <g id="r1956133">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(888.3 1748.78)"><tspan x="0" y="0">G6PDH2r</tspan></text>
+          </g>
+          <g id="s151">
+            <path class="cls-3" d="M1086,1766.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s152">
+            <path class="cls-3" d="M1086,1746.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s153">
+            <path class="cls-3" d="M1086,1880.1c1.4-47,0-83.4,0-114" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1061.62,1877.3l24.3,25.7,25.7-24.3-50-1.5v.1Z"/>
+          </g>
+          <g id="s154">
+            <path class="cls-3" d="M1030,1805.8c56.1,12.4,56.1-24.1,56.1-39.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1035.4,1781.4l-29.8,19,19,29.8,10.8-48.8Z"/>
+          </g>
+          <g id="s155">
+            <path class="cls-3" d="M1086,1726.1v-75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1111,1651.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s156">
+            <path class="cls-3" d="M1086,1726.1c0-15.7,0-52.2-56.1-39.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1024.5,1661.9l-19,29.8,29.8,19-10.8-48.8Z"/>
+          </g>
+          <g id="s157">
+            <path class="cls-3" d="M1086,1726.1c0-19.2,0-64-55.6-72.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1034.4,1628.5l-28.6,20.7,20.7,28.6,7.9-49.4v.1Z"/>
+          </g>
+        </g>
+        <g id="r1956140">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1096 1146.1)"><tspan x="0" y="0">GND</tspan></text>
+          </g>
+          <g id="s158">
+            <path class="cls-3" d="M1086,1176.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s159">
+            <path class="cls-3" d="M1086,1156.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s160">
+            <path class="cls-3" d="M1086,1296.1v-120" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s161">
+            <path class="cls-3" d="M1005.6,1210.4c80.5,17.9,80.5-18.7,80.5-34.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s162">
+            <path class="cls-3" d="M1086,1136.1c0-15.7,0-52.2-56.1-39.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1024.5,1071.9l-19,29.8,29.8,19-10.8-48.8h0Z"/>
+          </g>
+          <g id="s163">
+            <path class="cls-3" d="M1086,1136.1c0-19.2-6.81-78.82-62.41-87.72" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1027.9,1021.5l-28.6,20.7,20.7,28.6,7.9-49.4v.1Z"/>
+          </g>
+          <g id="s164">
+            <path class="cls-3" d="M1086,1136.1v-245" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1111,891.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956147">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1111 1466.1)"><tspan x="0" y="0">PGL</tspan></text>
+          </g>
+          <g id="s165">
+            <path class="cls-3" d="M1086,1446.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s166">
+            <path class="cls-3" d="M1086,1426.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s167">
+            <path class="cls-3" d="M1086,1566.1v-120" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s168">
+            <path class="cls-3" d="M1016.03,1498.27c79.75,19.53,68.8-13.87,70.07-52.17" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s169">
+            <path class="cls-3" d="M1086,1406.1c0-12,0-40,0-25" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1111,1381.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s170">
+            <path class="cls-3" d="M1086.7,1441.68c-5.04-15.58,17-60.82-56.3-31.83" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1027.33,1381.7l-19,29.8,29.8,19-10.8-48.8Z"/>
+          </g>
+        </g>
+        <g id="r1956153">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1389.2 668.4)"><tspan x="0" y="0">PPM</tspan></text>
+          </g>
+          <g id="s171">
+            <path class="cls-3" d="M1501,696.1c40,0,5,0-45,0" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1512.2,721.1l25-25-25-25v50Z"/>
+          </g>
+          <g id="s172">
+            <path class="cls-3" d="M1456,696.1h-155" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1301,671.1l-25,25,25,25v-50Z"/>
+          </g>
+        </g>
+        <g id="r1956156">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1264.5 536.1)"><tspan x="0" y="0">PRPPS</tspan></text>
+          </g>
+          <g id="s173">
+            <path class="cls-3" d="M1246,566.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s174">
+            <path class="cls-3" d="M1246,546.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s175">
+            <path class="cls-3" d="M1190,605.8c56.1,12.4,56.1-24.1,56.1-39.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1195.4,581.4l-29.8,19,19,29.8,10.8-48.8Z"/>
+          </g>
+          <g id="s176">
+            <path class="cls-3" d="M1246,641.1v-75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1221,641.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s177">
+            <path class="cls-3" d="M1246,526.1c0-15.7,0-52.2-56.1-39.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1184.5,461.9l-19,29.8,29.8,19-10.8-48.8Z"/>
+          </g>
+          <g id="s178">
+            <path class="cls-3" d="M1246,526.1c0-19.2-18.52-74.21-74.12-83.11" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1179.8,414l-28.6,20.7,20.7,28.6,7.9-49.4v.1Z"/>
+          </g>
+          <g id="s179">
+            <path class="cls-3" d="M1246,526.1v-75" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1271,451.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956163">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1167 897.1)"><tspan x="0" y="0">RPE</tspan></text>
+          </g>
+          <g id="s180">
+            <path class="cls-3" d="M1124.9,875c-28.2-28.2-3.4-3.4,32.1,32.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1128.7,840.46h-35.4v35.4l35.4-35.4Z"/>
+          </g>
+          <g id="s181">
+            <path class="cls-3" d="M1157,907.1l40.1,40.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1179.5,964.9h35.4v-35.4l-35.4,35.4Z"/>
+          </g>
+        </g>
+        <g id="r1956166">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1093.5 746.9)"><tspan x="0" y="0">RPI</tspan></text>
+          </g>
+          <g id="s182">
+            <path class="cls-3" d="M1202.6,729.8c-89.25,69.09-11.2,8.71-45.5,35.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1217.9,749.5l4.4-35.1-35.1-4.4,30.6,39.5h.1Z"/>
+          </g>
+          <g id="s183">
+            <path class="cls-3" d="M1156.65,765.61c-11.33,9.93-35.15,34.99-31.75,31.59" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1107.2,779.5v35.4h35.4l-35.4-35.4Z"/>
+          </g>
+        </g>
+        <g id="r1956168">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1686 1156.1)"><tspan class="cls-17" x="0" y="0">T</tspan><tspan class="cls-15" x="18.32" y="0">ALA</tspan></text>
+          </g>
+          <g id="s184">
+            <path class="cls-3" d="M1676,1146.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s185">
+            <path class="cls-3" d="M1676,1166.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s186">
+            <path class="cls-3" d="M1628.6,1011c47.5,38.9,47.5,106.3,47.5,135.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1644.4,991.6l-35.2,3.5,3.5,35.2,31.7-38.7Z"/>
+          </g>
+          <g id="s187">
+            <path class="cls-3" d="M1654.2,800.5c21.8,145.1,21.8,285.4,21.8,345.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1678.9,796.7l-28.4-21-21,28.4,49.4-7.4Z"/>
+          </g>
+          <g id="s188">
+            <path class="cls-3" d="M1676,1186.1c0,22.9,0,76.3,34.3,99.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1696.4,1306.2l34.7-6.8-6.8-34.7-27.9,41.5h0Z"/>
+          </g>
+          <g id="s189">
+            <path class="cls-3" d="M1676,1186.1c0,130.8,3.15,408-336.35,719.7" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956175">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1449.2 774.6)"><tspan x="0" y="0">TKT1</tspan></text>
+          </g>
+          <g id="s190">
+            <path class="cls-3" d="M1446,796.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s191">
+            <path class="cls-3" d="M1466,796.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s192">
+            <path class="cls-3" d="M1282.4,737.3c51.8,58.8,130.1,58.8,163.6,58.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1301.2,720.8l-35.3-2.2-2.2,35.3,37.5-33.1Z"/>
+          </g>
+          <g id="s193">
+            <path class="cls-3" d="M1254.7,934.3c49.8-138.3,148.9-138.3,191.4-138.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1231.1,925.9l15.1,32,32-15.1-47-16.9h-.1Z"/>
+          </g>
+          <g id="s194">
+            <path class="cls-3" d="M1486,796.1c30.9,0,103,0,100.9,125" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1561.9,920.7l24.6,25.4,25.4-24.6-50-.8h0Z"/>
+          </g>
+          <g id="s195">
+            <path class="cls-3" d="M1486,796.1c25.1,0,83.8,0,114-19.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1613.8,797.1l7.2-34.6-34.6-7.2,27.4,41.8Z"/>
+          </g>
+        </g>
+        <g id="r1956182">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1350 1210.1)"><tspan x="0" y="0">TKT2</tspan></text>
+          </g>
+          <g id="s196">
+            <path class="cls-3" d="M1326,1206.1l14,14" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s197">
+            <path class="cls-3" d="M1340,1220.1l14,14" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s198">
+            <path class="cls-3" d="M1280.7,1170.1c8.4-.9,34.3,24.9,45.3,36" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1278,1145.2l-22.1,27.6,27.6,22.1-5.4-49.7h-.1Z"/>
+          </g>
+          <g id="s199">
+            <path class="cls-3" d="M1238.4,1041c3.6,81,62.4,139.8,87.6,165.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1263.4,1039.9l-26.1-23.9-23.9,26.1,50-2.2h0Z"/>
+          </g>
+          <g id="s200">
+            <path class="cls-3" d="M1354,1234.1c78.4,78.4,274.35,241.8-14.35,671.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1326,1883.05l6.8,34.7,34.7-6.8-41.5-27.9h0Z"/>
+          </g>
+          <g id="s201">
+            <path class="cls-3" d="M1354,1234.1c36.8,36.8,122.7,122.7,216.8-205.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1594.9,1035.8l-17.1-30.9-30.9,17.1,48.1,13.8h-.1Z"/>
+          </g>
+        </g>
+        <g id="r1956222">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(6031 1515.5)"><tspan x="0" y="0">AKGDm</tspan></text>
+          </g>
+          <g id="s335">
+            <path class="cls-3" d="M6186.6,1480.4l9.6,17.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s336">
+            <path class="cls-3" d="M6205.8,1515.5l-9.6-17.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s337">
+            <path class="cls-3" d="M6205.8,1515.5c15.4,28.1,124.6,149,72.2,535.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6253.3,2047.2l21.4,28.1,28.1-21.4-49.5-6.7Z"/>
+          </g>
+          <g id="s338">
+            <path class="cls-3" d="M6186.6,1480.4c-15.4-28.1-144.9-205.7-339.7-302" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s339">
+            <path class="cls-3" d="M6205.8,1515.5c17.3,31.6,46.3,61,101.3,56.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6309.3,1596.7l22.8-27-27-22.8,4.3,49.8h-.1Z"/>
+          </g>
+          <g id="s340">
+            <path class="cls-3" d="M6186.6,1480.4c-17.3-31.6-43.1-106.9-16.9-130.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s341">
+            <path class="cls-3" d="M6186.6,1480.4c-17.3-31.6-12.7-63.5,12-81.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s342">
+            <path class="cls-3" d="M6205.8,1515.5c17.3,31.6,71,115.2,104.9,122.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6305.3,1662.7l29.9-18.9-18.9-29.9-10.9,48.8h-.1Z"/>
+          </g>
+        </g>
+        <g id="r1956228">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(694.7 2021.1)"><tspan x="0" y="0">r0354</tspan></text>
+          </g>
+          <g id="s373">
+            <path class="cls-3" d="M334.4,2115.7l-19.3,29.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s374">
+            <path class="cls-3" d="M402.34,1991.45l-87.34,153.65" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s375">
+            <path class="cls-3" d="M403,1987.8c-8.87,60.52,668,96.5,674.3,37" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1102.1,2027.4l-22.3-27.5-27.5,22.3,49.7,5.2h.1Z"/>
+          </g>
+          <g id="s376">
+            <path class="cls-3" d="M334.4,2115.7c14.7-36.3,62.7-88.9,62.7-117.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s377">
+            <path class="cls-3" d="M403,1985.1c0,46-114.1,219.2-155.1,217.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M249.2,2177.3l-26.2,23.8,23.8,26.2,2.4-49.9v-.1Z"/>
+          </g>
+          <g id="s378">
+            <path class="cls-3" d="M403,1985.1c0,42-109.9,195-138.2,165.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M282.8,2133.4l-35.3-.7-.7,35.3,36-34.7v.1Z"/>
+          </g>
+          <g id="s379">
+            <path class="cls-3" d="M334.4,2115.7c16-35.3,28-63.2-38-65.6" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956229">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(630 2156.4)"><tspan x="0" y="0">r0355</tspan></text>
+          </g>
+          <g id="s380">
+            <path class="cls-3" d="M403,2125.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s381">
+            <path class="cls-3" d="M403,2165.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s382">
+            <path class="cls-3" d="M403,2165.1v110" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M378,2275.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s383">
+            <path class="cls-3" d="M403,2125.1c0-46,25.5-82,48-80.8" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s384">
+            <path class="cls-3" d="M403,2165.1c0,46,661.7,28,675.5-140.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1103.5,2026.9l-22.9-27-27,22.9,49.8,4.1h.1Z"/>
+          </g>
+          <g id="s385">
+            <path class="cls-3" d="M403,2125.1c0-42-6-98.2-6-127" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s386">
+            <path class="cls-3" d="M403,2165.1c0,46,30.23,47.32,46.3,62.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M429,2241.63l35.3,1.4,1.4-35.3-36.8,33.9h.1Z"/>
+          </g>
+        </g>
+        <g id="r1956234">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1094.38 2156.4)"><tspan x="0" y="0">HMR_7748</tspan></text>
+          </g>
+          <g id="s403">
+            <path class="cls-3" d="M1083,2165.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s404">
+            <path class="cls-3" d="M1083,2125.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s405">
+            <path class="cls-3" d="M1083,2165.1c0,42,1.3,98.9,1.3,102.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1059.4,2267.7l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s406">
+            <path class="cls-3" d="M1083,2125.1c0-42-5.7-97.4-5.4-100.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1102.5,2027.3l-22.4-27.3-27.3,22.4,49.8,4.9h-.1Z"/>
+          </g>
+        </g>
+        <g id="r1956235">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1245.36 2262.57)"><tspan x="0" y="0">HMR_7749</tspan></text>
+          </g>
+          <g id="s407">
+            <path class="cls-3" d="M1296,2166.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s408">
+            <path class="cls-3" d="M1296,2126.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s409">
+            <path class="cls-3" d="M1296,2166.1c0,10-171.83,128.7-169.63,126.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1112.16,2271.86l-.9,35.3,35.3.9-34.4-36.3v.1Z"/>
+          </g>
+          <g id="s410">
+            <path class="cls-3" d="M1296,2126.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1321,2026.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956236">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1541.72 2194.7)"><tspan x="0" y="0">FBP</tspan></text>
+          </g>
+          <g id="s411">
+            <path class="cls-3" d="M1846,2126.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s412">
+            <path class="cls-3" d="M1846,2166.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s413">
+            <path class="cls-3" d="M1846,2166.1c0,46-490-78.1-524.9-146.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1343.4,2008.6l-33.7-10.8-10.8,33.7,44.5-22.8v-.1Z"/>
+          </g>
+          <g id="s414">
+            <path class="cls-3" d="M1846,2126.1v-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s415">
+            <path class="cls-3" d="M1846,2126.1c0-46-26-47.3-41.9-43.2" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s416">
+            <path class="cls-3" d="M1846,2166.1c0,42,3.81,60.41-31.5,88.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1799.22,2236.67l-.9,35.36,35.36.9-34.46-36.15v-.1Z"/>
+          </g>
+        </g>
+        <g id="r1956237">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3783.83 1723.75)"><tspan x="0" y="0">r0122</tspan></text>
+          </g>
+          <g id="s417">
+            <path class="cls-3" d="M3633,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s418">
+            <path class="cls-3" d="M3633,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s419">
+            <path class="cls-3" d="M3633,1815.1c0,46-.7,49.9,85.6,12.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s420">
+            <path class="cls-3" d="M3633,1775.1c0-46,107.3-39.2,131.8-84.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3786.8,1702.9l-10-33.9-33.9,10,43.9,23.9Z"/>
+          </g>
+          <g id="s421">
+            <path class="cls-3" d="M3633,1815.1c0,46,11.3,44.6,56.3,88.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s422">
+            <path class="cls-3" d="M3633,1815.1v98.26" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s423">
+            <path class="cls-3" d="M3633,1775.1c0-42,381.3,113.1,380.9,142" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3988.9,1916.7l24.6,25.4,25.4-24.6-50-.8Z"/>
+          </g>
+        </g>
+        <g id="r1956238">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3663 1675.04)"><tspan x="0" y="0">r0153</tspan></text>
+          </g>
+          <g id="s424">
+            <path class="cls-3" d="M3633,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s425">
+            <path class="cls-3" d="M3633,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s426">
+            <path class="cls-3" d="M3633,1815.1c0,46,.7,45.9-60.3,94" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s427">
+            <path class="cls-3" d="M3633,1775.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3658,1675.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s428">
+            <path class="cls-3" d="M3633,1815.1c0,46,3.3,44.6,55.5,89.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s429">
+            <path class="cls-3" d="M3633,1815.1v98.26" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s430">
+            <path class="cls-3" d="M3633,1775.1c0-46,379.3,116.7,379.5,142" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3987.6,1917.3l25.2,24.8,24.8-25.2-50,.4h0Z"/>
+          </g>
+        </g>
+        <g id="r1956239">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3522.04 1684.1)"><tspan x="0" y="0">r0165</tspan></text>
+          </g>
+          <g id="s431">
+            <path class="cls-3" d="M3633,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s432">
+            <path class="cls-3" d="M3633,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s433">
+            <path class="cls-3" d="M3633,1815.1c0,46,6,44.6,55.7,89" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s434">
+            <path class="cls-3" d="M3633,1815.1v98.26" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s435">
+            <path class="cls-3" d="M3633,1775.1c0-46,380.7,119.4,380.5,142" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3988.5,1916.9l24.8,25.2,25.2-24.8-50-.4h0Z"/>
+          </g>
+          <g id="s436">
+            <path class="cls-3" d="M3633,1815.1c0,46-3.3,43.3,88.9,71.2" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s437">
+            <path class="cls-3" d="M3633,1775.1c0-42-140-46.9-140.7-102.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3517.4,1672.1l-25.3-24.7-24.7,25.3,50-.6h0Z"/>
+          </g>
+        </g>
+        <g id="r1956240">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3407 1723.75)"><tspan x="0" y="0">r0280</tspan></text>
+          </g>
+          <g id="s438">
+            <path class="cls-3" d="M3633,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s439">
+            <path class="cls-3" d="M3633,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s440">
+            <path class="cls-3" d="M3633,1815.1c0,46-.7,47.3-116.2,63.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s441">
+            <path class="cls-3" d="M3633,1775.1c0-42-186.7,34.4-262.2-62.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3390.6,1697.4l-35.1-4.3-4.3,35.1,39.4-30.8h0Z"/>
+          </g>
+          <g id="s442">
+            <path class="cls-3" d="M3633,1815.1c0,46,3.3,44.6,55.5,89.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s443">
+            <path class="cls-3" d="M3633,1815.1v94" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s444">
+            <path class="cls-3" d="M3633,1775.1c0-46,382,118.1,381.4,142" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3989.4,1916.5l24.4,25.6,25.6-24.4-50-1.3v.1Z"/>
+          </g>
+        </g>
+        <g id="r1956241">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3273.4 1777.1)"><tspan x="0" y="0">r0413</tspan></text>
+          </g>
+          <g id="s445">
+            <path class="cls-3" d="M3633,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s446">
+            <path class="cls-3" d="M3633,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s447">
+            <path class="cls-3" d="M3633,1815.1c0,46-2,44.6-115.4,13" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s448">
+            <path class="cls-3" d="M3633,1775.1c0-46-412.7,80.7-415.2,12.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3242.8,1786.7l-25.9-24-24,25.9,50-1.9h-.1Z"/>
+          </g>
+          <g id="s449">
+            <path class="cls-3" d="M3633,1815.1c0,46,2,43.2,55.5,89.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s450">
+            <path class="cls-3" d="M3633,1815.1v102.36" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s451">
+            <path class="cls-3" d="M3633,1775.1c0-42,381.3,114.4,380.9,142" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3988.9,1916.7l24.6,25.4,25.4-24.6-50-.8Z"/>
+          </g>
+        </g>
+        <g id="r1956247">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4605.23 1785.72)"><tspan x="0" y="0">ACSm</tspan></text>
+          </g>
+          <g id="s482">
+            <path class="cls-3" d="M4593,1775.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s483">
+            <path class="cls-3" d="M4593,1815.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s484">
+            <path class="cls-3" d="M4593,1775.1v-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s485">
+            <path class="cls-3" d="M4593,1815.1v77.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4569.26,1892.9l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s486">
+            <path class="cls-3" d="M4593,1815.1c0,46-66-8.3-75.7-17.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4534.5,1779.4l-35.3,1,1,35.3,34.3-36.4v.1Z"/>
+          </g>
+          <g id="s487">
+            <path class="cls-3" d="M4593,1775.1c0-46-18-51.2-62.4-75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s488">
+            <path class="cls-3" d="M4593,1775.1c0-46,18-51.2,62.4-75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s489">
+            <path class="cls-3" d="M4593,1815.1c0,46,8.7,46.24,31.2,58.54" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4611.23,1895.59l33.9-10-10-33.9-23.9,43.9Z"/>
+          </g>
+          <g id="s490">
+            <path class="cls-3" d="M4593,1815.1c0,46-12.76.15,26.44,14.85" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4609.54,1853.67l32.2-14.6-14.6-32.2-17.6,46.8h0Z"/>
+          </g>
+        </g>
+        <g id="r1956248">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4393 1458.1)"><tspan x="0" y="0">ALDD2xm</tspan></text>
+          </g>
+          <g id="s491">
+            <path class="cls-3" d="M4593,1425.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s492">
+            <path class="cls-3" d="M4593,1465.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s493">
+            <path class="cls-3" d="M4593,1465.1v100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4568,1565.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s494">
+            <path class="cls-3" d="M4593,1425.1v-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s495">
+            <path class="cls-3" d="M4593,1425.1c0-46-18-51.2-62.4-75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s496">
+            <path class="cls-3" d="M4593,1465.1c0,46-18,51.2-40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4540.6,1506.6l-10,33.9,33.9,10-23.9-43.9Z"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(4538.3 1557.1)"><tspan x="0" y="0">3</tspan></text>
+            </g>
+          </g>
+          <g id="s497">
+            <path class="cls-3" d="M4593,1425.1c0-46,18-51.2,62.4-75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s498">
+            <path class="cls-3" d="M4593,1465.1c0,46,18,51.2,40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4621.6,1550.5l33.9-10-10-33.9-23.9,43.9Z"/>
+          </g>
+        </g>
+        <g id="r1956249">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4608 1105.1)"><tspan x="0" y="0">ALDD2ym</tspan></text>
+          </g>
+          <g id="s499">
+            <path class="cls-2" d="M4593,1115.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s500">
+            <path class="cls-2" d="M4593,1075.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s501">
+            <path class="cls-2" d="M4593,1075.1v-105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4613,970.1l-20-20-20,20h40Z"/>
+          </g>
+          <g id="s502">
+            <path class="cls-2" d="M4593,1115.1v105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4573,1220.1l20,20,20-20h-40Z"/>
+          </g>
+          <g id="s503">
+            <path class="cls-2" d="M4593,1115.1c0,46-18,51.2-44.9,65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4538.6,1163.4l-8,27.1,27.1,8-19.1-35.1Z"/>
+          </g>
+          <g id="s504">
+            <path class="cls-2" d="M4593,1075.1c0-46-18-51.2-44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4557.7,991.6l-27.1,8,8,27.1,19.1-35.1Z"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(4524.5 1022.3)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s505">
+            <path class="cls-2" d="M4593,1115.1c0,46,18,51.2,44.9,65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4628.3,1198.5l27.1-8-8-27.1-19.1,35.1Z"/>
+          </g>
+          <g id="s506">
+            <path class="cls-2" d="M4593,1075.1c0-46,18-51.2,44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4647.5,1026.8l8-27.1-27.1-8,19.1,35.1Z"/>
+          </g>
+        </g>
+        <g id="r1956250">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4608 755.1)"><tspan x="0" y="0">ACt2m</tspan></text>
+          </g>
+          <g id="s507">
+            <path class="cls-3" d="M4593,725.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s508">
+            <path class="cls-3" d="M4593,765.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s509">
+            <path class="cls-3" d="M4593,725.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4618,625.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s510">
+            <path class="cls-3" d="M4593,765.1v100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4568,865.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s511">
+            <path class="cls-3" d="M4593,725.1c0-46-.7-39.2,10.9-59.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4625.6,678.2l-9.2-34.1-34.1,9.2,43.3,24.9h0Z"/>
+          </g>
+          <g id="s512">
+            <path class="cls-3" d="M4593,765.1c0,46,18,51.2,40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4621.6,850.5l33.9-10-10-33.9-23.9,43.9Z"/>
+          </g>
+        </g>
+        <g id="r1956251">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4706.5 626.7)"><tspan x="0" y="0">ALDD2y</tspan></text>
+          </g>
+          <g id="s513">
+            <path class="cls-3" d="M4788,570.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s514">
+            <path class="cls-3" d="M4748,570.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s515">
+            <path class="cls-3" d="M4748,570.1h-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4648,545.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s516">
+            <path class="cls-3" d="M4788,570.1h125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s517">
+            <path class="cls-3" d="M4788,570.1c46,0,51.2-18,75.4-62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s518">
+            <path class="cls-3" d="M4748,570.1c-46,0-51.2-18-63.5-40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4706.5,517.6l-33.9-10-10,33.9,43.9-23.9Z"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(4658.3 527.1)"><tspan x="0" y="0">3</tspan></text>
+            </g>
+          </g>
+          <g id="s519">
+            <path class="cls-3" d="M4788,570.1c46,0,66.16,4.45,90.36,48.85" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s520">
+            <path class="cls-3" d="M4748,570.1c-46,0-51.2,18-63.5,40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4662.6,598.6l10,33.9,33.9-10-43.9-23.9Z"/>
+          </g>
+        </g>
+        <g id="r1956252">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4384 535.4)"><tspan x="0" y="0">ACS</tspan></text>
+          </g>
+          <g id="s521">
+            <path class="cls-3" d="M4438,570.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s522">
+            <path class="cls-3" d="M4398,570.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s523">
+            <path class="cls-3" d="M4438,570.1h125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s524">
+            <path class="cls-3" d="M4398,570.1c-46,0-6.8-.2-90.5,1.7" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4307,546.7l-24.4,25.6,25.6,24.4-1.1-50h-.1Z"/>
+          </g>
+          <g id="s525">
+            <path class="cls-3" d="M4398,570.1c-42,0-28.5,55.6-58.2,69.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4329,617.4l-11.7,33.4,33.4,11.7-21.7-45.1h0Z"/>
+          </g>
+          <g id="s526">
+            <path class="cls-3" d="M4438,570.1c46,0,51.2,18,75.4,62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s527">
+            <path class="cls-3" d="M4438,570.1c46,0,51.2-18,75.4-62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s528">
+            <path class="cls-3" d="M4398,570.1c-46,0-51.2-18-63.5-40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4356.5,517.6l-33.9-10-10,33.9,43.9-23.9Z"/>
+          </g>
+          <g id="s529">
+            <path class="cls-3" d="M4398,570.1c-46,0-36.2-36-54.8-116.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4367.5,448.3l-30-18.7-18.7,30,48.7-11.3Z"/>
+          </g>
+        </g>
+        <g id="r1956253">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5092.51 548.62)"><tspan x="0" y="0">ALCD2if</tspan></text>
+          </g>
+          <g id="s530">
+            <path class="cls-2" d="M5138,570.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s531">
+            <path class="cls-2" d="M5098,570.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s532">
+            <path class="cls-2" d="M5098,570.1h-105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4993,550.1l-20,20,20,20v-40Z"/>
+          </g>
+          <g id="s533">
+            <path class="cls-2" d="M5138,570.1h125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s534">
+            <path class="cls-2" d="M5098,570.1c-46,0-47.2-.7-54.4-20.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5062.5,542.5l-25.5-12.2-12.2,25.5,37.7-13.3Z"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(5020.8 548)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s535">
+            <path class="cls-2" d="M5138,570.1c46,0,51.2,18,75.4,62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s536">
+            <path class="cls-2" d="M5098,570.1c-46,0-51.2,18-65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5014.6,605.4l8,27.1,27.1-8-35.1-19.1Z"/>
+          </g>
+        </g>
+        <g id="r1956254">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5308 755.1)"><tspan x="0" y="0">ALCD2yf</tspan></text>
+          </g>
+          <g id="s537">
+            <path class="cls-2" d="M5293,725.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s538">
+            <path class="cls-2" d="M5293,765.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s539">
+            <path class="cls-2" d="M5293,765.1c0,42-381.3,15.2-357.8-134.7" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4955,633.5l-16.7-22.9-22.9,16.7,39.5,6.2h.1Z"/>
+          </g>
+          <g id="s540">
+            <path class="cls-2" d="M5293,725.1v-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s541">
+            <path class="cls-2" d="M5293,765.1c0,46,18,51.2,44.9,65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5328.3,848.5l27.1-8-8-27.1-19.1,35.1Z"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(5352.1 831.8)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s542">
+            <path class="cls-2" d="M5293,725.1c0-46-.7-41.9-77.5-32.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s543">
+            <path class="cls-2" d="M5293,765.1c0,46-18,51.2-44.9,65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5238.6,813.4l-8,27.1,27.1,8-19.1-35.1Z"/>
+          </g>
+        </g>
+        <g id="r1956257">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4963 377.51)"><tspan x="0" y="0">ALDD2x</tspan></text>
+          </g>
+          <g id="s562">
+            <path class="cls-3" d="M4943,415.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s563">
+            <path class="cls-3" d="M4943,375.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s564">
+            <path class="cls-3" d="M4943,375.1c0-42-360,42.4-353.6,140.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4564.5,516.8l26.6,23.3,23.3-26.6-49.9,3.3h0Z"/>
+          </g>
+          <g id="s565">
+            <path class="cls-3" d="M4943,415.1v125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s566">
+            <path class="cls-3" d="M4943,415.1c0,46,2,51.3-28.8,89.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s567">
+            <path class="cls-3" d="M4943,375.1c0-46-18-51.2-40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4914.5,289.6l-33.9,10,10,33.9,23.9-43.9h0Z"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(4874.5 322.3)"><tspan x="0" y="0">3</tspan></text>
+            </g>
+          </g>
+          <g id="s568">
+            <path class="cls-3" d="M4943,415.1c0,46,3.3,47.2,84.4,30.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s569">
+            <path class="cls-3" d="M4943,375.1c0-46,18-51.2,40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4995.5,333.5l10-33.9-33.9-10,23.9,43.9Z"/>
+          </g>
+        </g>
+        <g id="r1956258">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5308 405.1)"><tspan x="0" y="0">ETOHMO</tspan></text>
+          </g>
+          <g id="s570">
+            <path class="cls-2" d="M5293,415.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s571">
+            <path class="cls-2" d="M5293,375.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s572">
+            <path class="cls-2" d="M5293,375.1c0-42-304,119.8-323.9,152.3" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4952,517l6.6,27.5,27.5-6.6-34.1-20.9Z"/>
+          </g>
+          <g id="s573">
+            <path class="cls-2" d="M5293,415.1v125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s574">
+            <path class="cls-2" d="M5293,375.1c0-46-18-51.2-44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5257.7,291.6l-27.1,8,8,27.1,19.1-35.1h0Z"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(5224.5 322.3)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s575">
+            <path class="cls-2" d="M5293,415.1c0,46,.7,18.6-47.1,57.1" pointer-events="visibleStroke"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(5259.95 492.51)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s576">
+            <path class="cls-2" d="M5293,375.1c0-46,18-51.2,44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5347.5,326.8l8-27.1-27.1-8,19.1,35.1Z"/>
+          </g>
+          <g id="s577">
+            <path class="cls-2" d="M5293,415.1c0,46,43.3,71.3,87.8,95.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s578">
+            <path class="cls-2" d="M5293,415.1c0,46,2.7,38.9,140.2,57.1" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956263">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5418 610.1)"><tspan x="0" y="0">ETOHtx</tspan></text>
+          </g>
+          <g id="s599">
+            <path class="cls-2" d="M5448,570.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s600">
+            <path class="cls-2" d="M5488,570.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s601">
+            <path class="cls-2" d="M5448,570.1h-105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5343,550.1l-20,20,20,20v-40Z"/>
+          </g>
+          <g id="s602">
+            <path class="cls-2" d="M5488,570.1h105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5593,590.1l20-20-20-20v40Z"/>
+          </g>
+        </g>
+        <g id="r1956264">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5768 530.1)"><tspan x="0" y="0">C</tspan><tspan class="cls-16" x="26.75" y="0">A</tspan><tspan x="50.01" y="0">T2p</tspan></text>
+          </g>
+          <g id="s603">
+            <path class="cls-2" d="M5798,570.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s604">
+            <path class="cls-2" d="M5838,570.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s605">
+            <path class="cls-2" d="M5838,570.1h105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5943,590.1l20-20-20-20v40Z"/>
+          </g>
+          <g id="s606">
+            <path class="cls-2" d="M5798,570.1h-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s607">
+            <path class="cls-2" d="M5798,570.1c-46,0-51.2,18-75.4,62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s608">
+            <path class="cls-2" d="M5838,570.1c46,0,51.2,18,65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5886.3,624.5l27.1,8,8-27.1-35.1,19.1Z"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(5918.3 627.1)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g id="r1956268">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(2211 2276.1)"><tspan x="0" y="0">G3PD2m</tspan></text>
+          </g>
+          <g id="s629">
+            <path class="cls-3" d="M2196,2286.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s630">
+            <path class="cls-3" d="M2196,2246.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s631">
+            <path class="cls-3" d="M2196,2246.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2221,2146.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s632">
+            <path class="cls-3" d="M2196,2286.1c0,46,18,51.2,62.4,75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s633">
+            <path class="cls-3" d="M2196,2246.1c0-46-18-51.2-40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M2167.5,2160.6l-33.9,10,10,33.9,23.9-43.9Z"/>
+          </g>
+          <g id="s634">
+            <path class="cls-3" d="M2196,2286.1v125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s635">
+            <path class="cls-3" d="M2196,2286.1c0,46-18,51.2-62.4,75.4" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956271">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3091 2155.1)"><tspan x="0" y="0">DPGase</tspan></text>
+          </g>
+          <g id="s647">
+            <path class="cls-3" d="M3076,2165.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s648">
+            <path class="cls-3" d="M3076,2125.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s649">
+            <path class="cls-3" d="M3076,2165.1v125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s650">
+            <path class="cls-3" d="M3076,2125.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3101,2025.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s651">
+            <path class="cls-3" d="M3076,2165.1c0,46-18,51.2-62.4,75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s652">
+            <path class="cls-3" d="M3076,2125.1c0-46,.4-43-34.2-50.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3047,2050.4l-29.6,19.3,19.3,29.6,10.3-48.9Z"/>
+          </g>
+        </g>
+        <g id="r1956272">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3091 2505.1)"><tspan x="0" y="0">DPGM</tspan></text>
+          </g>
+          <g id="s653">
+            <path class="cls-3" d="M3076,2515.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s654">
+            <path class="cls-3" d="M3076,2475.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s655">
+            <path class="cls-3" d="M3076,2515.1v100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3051,2615.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s656">
+            <path class="cls-3" d="M3076,2475.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3101,2375.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s657">
+            <path class="cls-3" d="M3076,2475.1c0-46-18-51.2-40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3047.5,2389.6l-33.9,10,10,33.9,23.9-43.9Z"/>
+          </g>
+        </g>
+        <g id="r1956274">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(3662.7 2358.06)"><tspan x="0" y="0">PEPCK</tspan></text>
+          </g>
+          <g id="s665">
+            <path class="cls-3" d="M3633,2165.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s666">
+            <path class="cls-3" d="M3633,2125.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s667">
+            <path class="cls-3" d="M3633,2125.1c0-46,55.9-20.12,73.1-21.62" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3704.4,2124.9l22.8-27-27-22.8,4.3,49.8h-.1Z"/>
+          </g>
+          <g id="s668">
+            <path class="cls-3" d="M3633,2125.1c0-46-2.9-43.2-46.6-43.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3586.5,2056.8l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s669">
+            <path class="cls-3" d="M3633,2165.1c0,46-25.1,58.4-75.2,63.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s670">
+            <path class="cls-3" d="M3633,2165.1c0,42,407.1,247.4,407.8,382" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s671">
+            <path class="cls-3" d="M3633,2125.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3658,2025.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956276">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4523.59 2141.5)"><tspan x="0" y="0">PEPCKm</tspan></text>
+          </g>
+          <g id="s679">
+            <path class="cls-3" d="M4609,2170.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s680">
+            <path class="cls-3" d="M4569,2170.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s681">
+            <path class="cls-3" d="M4569,2170.1c-46,0-51.2,18-63.5,40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4483.6,2198.6l10,33.9,33.9-10-43.9-23.9Z"/>
+          </g>
+          <g id="s682">
+            <path class="cls-3" d="M4569,2170.1c-46,0-60.84-17.5-73.14-40" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4517.81,2117.6l-33.9-10-10,33.9,43.9-23.9Z"/>
+          </g>
+          <g id="s683">
+            <path class="cls-3" d="M4609,2170.1c46,0,106.53-12.32,98.2-58.92" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s684">
+            <path class="cls-3" d="M4609,2170.1h125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s685">
+            <path class="cls-3" d="M4569,2170.1h-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4469,2145.1l-25,25,25,25v-50Z"/>
+          </g>
+        </g>
+        <g id="r1956287">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4130.55 2145.1)"><tspan x="0" y="0">CITtbm</tspan></text>
+          </g>
+          <g id="s759">
+            <path class="cls-3" d="M4259,2170.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s760">
+            <path class="cls-3" d="M4219,2170.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s761">
+            <path class="cls-3" d="M4259,2170.1c46,0,43.2-2.9,55.5-25.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4336.5,2156.7l-10-33.9-33.9,10,43.9,23.9Z"/>
+          </g>
+          <g id="s762">
+            <path class="cls-3" d="M4219,2170.1c-46,0-133-6.8-145.2-29.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4097.69,2131.12l-33.9-10-10,33.9,43.9-23.9Z"/>
+          </g>
+          <g id="s763">
+            <path class="cls-3" d="M4219,2170.1c-409.1,33.8-598.2,76-588.4-145.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3641.1,2008.44h0c-3.87-4.22-10.42-4.51-14.64-.64h0c-6.81,6.24-2.68,17.59,6.54,18h0c9.23.41,14.34-10.54,8.1-17.36Z"/>
+          </g>
+          <g id="s764">
+            <path class="cls-3" d="M4259,2170.1h100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4359,2195.1l25-25-25-25v50Z"/>
+          </g>
+        </g>
+        <g id="r1956289">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(798.3 2356.15)"><tspan x="0" y="0">PGMT</tspan></text>
+          </g>
+          <g id="s769">
+            <path class="cls-3" d="M848.3,2461.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s770">
+            <path class="cls-3" d="M888.3,2461.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s771">
+            <path class="cls-3" d="M848.3,2461.1h-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M748.3,2436.1l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s772">
+            <path class="cls-3" d="M888.3,2461.1c42,0,190-439.7,189.7-436.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1102.9,2027.1l-22.6-27.2-27.2,22.6,49.8,4.6Z"/>
+          </g>
+        </g>
+        <g id="r1956305">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4030 1192.1)"><tspan x="0" y="0">r2516</tspan></text>
+          </g>
+          <g id="s865">
+            <path class="cls-3" d="M4015,1162.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s866">
+            <path class="cls-3" d="M4015,1202.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s867">
+            <path class="cls-3" d="M4015,1202.1c0,46,18,51.2,40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4043.6,1287.5l33.9-10-10-33.9-23.9,43.9Z"/>
+          </g>
+          <g id="s868">
+            <path class="cls-3" d="M4015,1162.1c0-46,18-51.2,40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4067.5,1120.5l10-33.9-33.9-10,23.9,43.9Z"/>
+          </g>
+          <g id="s869">
+            <path class="cls-3" d="M4015,1202.1v100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3990,1302.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s870">
+            <path class="cls-3" d="M4015,1162.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4040,1062.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956306">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4030 842.1)"><tspan x="0" y="0">r0173</tspan></text>
+          </g>
+          <g id="s871">
+            <path class="cls-3" d="M4015,852.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s872">
+            <path class="cls-3" d="M4015,812.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s873">
+            <path class="cls-3" d="M4015,812.1c0-46-18-51.2-40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3986.5,726.6l-33.9,10,10,33.9,23.9-43.9Z"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(3946.5 759.3)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s874">
+            <path class="cls-3" d="M4015,852.1v100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M3990,952.1l25,25,25-25h-50Z"/>
+          </g>
+          <g id="s875">
+            <path class="cls-3" d="M4015,852.1c0,46,18,51.2,40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4043.6,937.5l33.9-10-10-33.9-23.9,43.9Z"/>
+          </g>
+          <g id="s876">
+            <path class="cls-3" d="M4015,812.1c0-46,18-51.2,40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4067.5,770.5l10-33.9-33.9-10,23.9,43.9Z"/>
+          </g>
+          <g id="s877">
+            <path class="cls-3" d="M4015,812.1v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4040,712.1l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956311">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5490.8 1063)"><tspan x="0" y="0">ICDHyrm</tspan></text>
+          </g>
+          <g id="s909">
+            <path class="cls-3" d="M5200.7,1113.5l15.1-1.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s910">
+            <path class="cls-3" d="M5368.7,1089.7l-152.9,22" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s911">
+            <path class="cls-3" d="M5368.7,1089.7c46.7-10,363.8,44,399.6,56.8" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5759.8,1170l32-15.1-15.1-32-16.9,47.1Z"/>
+          </g>
+          <g id="s912">
+            <path class="cls-3" d="M5368.7,1089.7c46,0-60.3-104.2-71-127.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5320.5,951.5l-33.1-12.5-12.5,33.1,45.6-20.5v-.1Z"/>
+          </g>
+          <g id="s913">
+            <path class="cls-3" d="M5368.7,1089.7c46,0-170.2-44.3-176.4-60.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5215.5,1020.3l-32.5-14-14,32.5,46.4-18.5h.1Z"/>
+          </g>
+          <g id="s914">
+            <path class="cls-3" d="M5200.7,1113.5c-156.1-65.7-122.9,92.2-131.4,59.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5045.1,1179l30.4,18,18-30.4-48.4,12.5v-.1Z"/>
+          </g>
+          <g id="s915">
+            <path class="cls-3" d="M5200.7,1113.5c-16.9,2.4-121.6-53.1-150.5-63.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5059,1026.2l-32.2,14.6,14.6,32.2,17.5-46.8h.1Z"/>
+          </g>
+          <g id="s916">
+            <path class="cls-3" d="M5368.7,1089.7c46.6,1.2,108-18.3,99.1-78.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5492.5,1007.6l-28.4-21.1-21.1,28.4,49.5-7.4v.1Z"/>
+          </g>
+        </g>
+        <g id="r1956318">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4235.3 2892.8)"><tspan x="0" y="0">ACITL</tspan></text>
+          </g>
+          <g id="s965">
+            <path class="cls-3" d="M4290.7,2917.8h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s966">
+            <path class="cls-3" d="M4250.7,2917.8h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s967">
+            <path class="cls-3" d="M4250.7,2917.8c-46,0-51.2,18-63.5,40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4165.2,2946.3l10,33.9,33.9-10-43.9-23.9Z"/>
+          </g>
+          <g id="s968">
+            <path class="cls-3" d="M4250.7,2917.8c-46,0-139.2-40-151.5-62.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4121.1,2843.3l-33.9-10-10,33.9,43.9-23.9Z"/>
+          </g>
+          <g id="s969">
+            <path class="cls-3" d="M4290.7,2917.8c42,0,92.2,104,131,104" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s970">
+            <path class="cls-3" d="M4290.7,2917.8h169" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s971">
+            <path class="cls-3" d="M4290.7,2917.8c46,0,51.2-18,75.4-62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s972">
+            <path class="cls-3" d="M4250.7,2917.8c-46,0-176.2-214-195.6-287.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4079.2,2623.9l-30.5-17.8-17.8,30.5,48.3-12.7Z"/>
+          </g>
+          <g id="s973">
+            <path class="cls-3" d="M4250.7,2917.8h-110" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4140.7,2892.8l-25,25,25,25v-50Z"/>
+          </g>
+        </g>
+        <g id="r1956320">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4614.7 2877.8)"><tspan x="0" y="0">ACONT</tspan></text>
+          </g>
+          <g id="s978">
+            <path class="cls-3" d="M4644.7,2917.8h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s979">
+            <path class="cls-3" d="M4684.7,2917.8h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s980">
+            <path class="cls-3" d="M4644.7,2917.8h-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4544.7,2892.8l-25,25,25,25v-50Z"/>
+          </g>
+          <g id="s981">
+            <path class="cls-3" d="M4684.7,2917.8h100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4784.7,2942.8l25-25-25-25v50Z"/>
+          </g>
+        </g>
+        <g id="r1956329">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4904.7 2879.8)"><tspan x="0" y="0">ICDHy</tspan></text>
+          </g>
+          <g id="s1038">
+            <path class="cls-3" d="M4994.7,2917.8h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1039">
+            <path class="cls-3" d="M5034.7,2917.8h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1040">
+            <path class="cls-3" d="M5034.7,2917.8c46,0-40.47-179.28-204.37-176.78" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4829.93,2716.02l-24.6,25.4,25.4,24.6-.8-50Z"/>
+          </g>
+          <g id="s1041">
+            <path class="cls-3" d="M5034.7,2917.8h108" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5142.7,2942.8l25-25-25-25v50Z"/>
+          </g>
+          <g id="s1042">
+            <path class="cls-3" d="M5034.7,2917.8c46,0,71.16,20,83.46,42.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5096.21,2970.2l33.9,10,10-33.9-43.9,23.9Z"/>
+          </g>
+          <g id="s1043">
+            <path class="cls-3" d="M4994.7,2917.8h-125" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1044">
+            <path class="cls-3" d="M4994.7,2917.8c-46,0-51.2,18-75.4,62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1045">
+            <path class="cls-3" d="M5034.7,2917.8c46,0,36.2,36,54.8,116.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5065.2,3039.6l30,18.7,18.7-30-48.7,11.3Z"/>
+          </g>
+        </g>
+        <g id="r1956370">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5667.9 2593.2)"><tspan x="0" y="0">r0509</tspan></text>
+          </g>
+          <g id="s1290">
+            <path class="cls-3" d="M5769.3,2620.1l-61.2,7.8" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1291">
+            <path class="cls-3" d="M5709.5,2627.8h-1.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1292">
+            <path class="cls-3" d="M5709.5,2627.8c-42,3.4-170.9,18.2-176.5,23.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5515.8,2633.1l-1,35.3,35.3,1-34.3-36.3Z"/>
+          </g>
+          <g id="s1293">
+            <path class="cls-3" d="M5769.3,2620.1c30.4-17.8,51.7-47,61.4-88.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1294">
+            <path class="cls-3" d="M5709.5,2627.8c-46,0-98.9,8.1-112.1-20.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5620,2597l-33.2-12.1-12.1,33.2,45.3-21.2v.1Z"/>
+          </g>
+          <g id="s1295">
+            <path class="cls-3" d="M5769.3,2620.1c59.3-2.3,114.2-54.3,130.8-53.2" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956371">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5910.8 1647)"><tspan x="0" y="0">r0081</tspan></text>
+          </g>
+          <g id="s1296">
+            <path class="cls-3" d="M5895.8,1617v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1297">
+            <path class="cls-3" d="M5895.8,1657v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1298">
+            <path class="cls-3" d="M5895.8,1617c0-42-71.9-379.8-72.8-397" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5847.9,1218.7l-26.3-23.6-23.6,26.3,49.9-2.7h0Z"/>
+          </g>
+          <g id="s1299">
+            <path class="cls-3" d="M5895.8,1617c0-46-26-53.2-48.5-65.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5859.2,1529.5l-33.9,10,10,33.9,23.9-43.9Z"/>
+          </g>
+          <g id="s1300">
+            <path class="cls-3" d="M5895.8,1657c0,46-18,51.3-40.5,63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5843.3,1698.5l-10,33.9,33.9,10-23.9-43.9Z"/>
+          </g>
+          <g id="s1301">
+            <path class="cls-3" d="M5895.8,1657c0,42,71.9,94.3,71.9,98" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5942.6,1755l25,25,25-25h-50Z"/>
+          </g>
+        </g>
+        <g id="r1956387">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5854.1 2418.71)"><tspan x="0" y="0">SUCOASm</tspan></text>
+          </g>
+          <g id="s1414">
+            <path class="cls-3" d="M6127.6,2348.2l74.73-131.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1415">
+            <path class="cls-3" d="M6201.29,2207.07l-37.7,78" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1416">
+            <path class="cls-3" d="M6197,2220.37c0-46-34.7-122.27-42-133.97" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6176.2,2073.2l-34.5-7.9-7.9,34.5,42.4-26.6Z"/>
+          </g>
+          <g id="s1417">
+            <path class="cls-3" d="M6127.6,2348.2c0,42-115-6.3-154-58.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5993.7,2274.4l-35-5.2-5.2,35,40.2-29.8Z"/>
+          </g>
+          <g id="s1418">
+            <path class="cls-3" d="M6127.6,2348.2c0,46-176.8,2.1-185.6-21.1" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5965.4,2318.3l-32.2-14.5-14.5,32.2,46.8-17.7h-.1Z"/>
+          </g>
+          <g id="s1419">
+            <path class="cls-3" d="M6198.1,2222.8c0-46-110-101-122.2-104" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6081.8,2094.6l-30.2,18.4,18.4,30.2,11.8-48.6h0Z"/>
+          </g>
+          <g id="s1420">
+            <path class="cls-3" d="M6127.6,2348.2c-7.1,6.3-160.6,181.6-159.8,180.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5949.6,2511.9l1,35.3,35.3-1-36.4-34.3h.1Z"/>
+          </g>
+          <g id="s1421">
+            <path class="cls-3" d="M6198.1,2222.8c22.44-3.45,64.5-61.1,64.8-63.3" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6287.7,2163l-21.2-28.3-28.3,21.2,49.5,7v.1Z"/>
+          </g>
+        </g>
+        <g id="r1956388">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5982.6 1995)"><tspan x="0" y="0">ME1m</tspan></text>
+          </g>
+          <g id="s1422">
+            <path class="cls-3" d="M5967.6,2005v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1423">
+            <path class="cls-3" d="M5967.6,1965v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1424">
+            <path class="cls-3" d="M5967.6,1965c0-46,11.3-51.2,33.8-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M6013.4,1923.4l10-33.9-33.9-10,23.9,43.9Z"/>
+          </g>
+          <g id="s1425">
+            <path class="cls-3" d="M5967.6,1965c0-46-18-51.2-40.5-63.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5939.1,1879.5l-33.9,10,10,33.9,23.9-43.9Z"/>
+          </g>
+          <g id="s1426">
+            <path class="cls-3" d="M5967.6,2005c0,42-503.5,438.6-836.5,562.6" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1427">
+            <path class="cls-3" d="M5967.6,2005c-21.3-4.6-34-39.3-96,7.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1428">
+            <path class="cls-3" d="M5967.6,1965c0-46-24-26.9-104.2-45.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5869.1,1895.1l-30,18.7,18.7,30,11.3-48.7Z"/>
+          </g>
+          <g id="s1429">
+            <path class="cls-3" d="M5967.6,1965v-100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5992.6,1865l-25-25-25,25h50Z"/>
+          </g>
+        </g>
+        <g id="r1956392">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5520.2 2053.9)"><tspan x="0" y="0">PCm</tspan></text>
+          </g>
+          <g id="s1455">
+            <path class="cls-3" d="M5335.1,2069.2h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1456">
+            <path class="cls-3" d="M5295.1,2069.2h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1457">
+            <path class="cls-3" d="M5295.1,2069.2c-46,0-51.2,18-63.5,40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5209.6,2097.7l10,33.9,33.9-10-43.9-23.9Z"/>
+          </g>
+          <g id="s1458">
+            <path class="cls-3" d="M5335.1,2069.2h135" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1459">
+            <path class="cls-3" d="M5295.1,2069.2c-46,0-51.2-18-63.5-40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5253.5,2016.8l-33.9-10-10,33.9,43.9-23.9Z"/>
+          </g>
+          <g id="s1460">
+            <path class="cls-3" d="M5335.1,2069.2c46,0,51.2,18,75.4,62.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1461">
+            <path class="cls-3" d="M5295.1,2069.2c-42,0-475.9,98.6-476.1,98.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M4817.9,2142.8l-23.9,26,26,23.9-2.1-50v.1Z"/>
+          </g>
+          <g id="s1462">
+            <path class="cls-3" d="M5295.1,2069.2c-46,0-36.2-36-54.8-116.2" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5264.6,1947.4l-30-18.7-18.7,30,48.7-11.3Z"/>
+          </g>
+          <g id="s1463">
+            <path class="cls-3" d="M5335.1,2069.2c46,0,582.7-197.8,613.7-236" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956409">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1167.2 1743.8)"><tspan x="0" y="0">G6PDH2c</tspan></text>
+          </g>
+          <g id="s1568">
+            <path class="cls-3" d="M1147.8,1792.8l4.4-59" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1569">
+            <path class="cls-3" d="M1153.1,1645.5l-.9,88.3" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1570">
+            <path class="cls-3" d="M1153.1,1645.5c0-42-27.5-39.5-13.7-36" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M1145.5,1585.2l-30.3,18.2,18.2,30.3,12.2-48.5h-.1Z"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(1114.4 1633.6)"><tspan x="0" y="0">3</tspan></text>
+            </g>
+          </g>
+          <g id="s1571">
+            <path class="cls-3" d="M1147.8,1792.8c-10.6,136.9,0,84.76-24,120.46" pointer-events="visibleStroke"/>
+            <g class="cls-8">
+              <text class="cls-7" transform="translate(1118.3 1956.4)"><tspan x="0" y="0">3</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g id="r1956423">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5059.4 2747.5)"><tspan x="0" y="0">FUM</tspan></text>
+          </g>
+          <g id="s1653">
+            <path class="cls-3" d="M5498.1,2908.4h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1654">
+            <path class="cls-3" d="M5538.1,2908.4h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1655">
+            <path class="cls-3" d="M5538.1,2908.4h100" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5638.1,2933.4l25-25-25-25v50Z"/>
+          </g>
+          <g id="s1656">
+            <path class="cls-3" d="M5538.1,2908.4c46,0,51.2,18,63.5,40.5" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5579.6,2960.8l33.9,10,10-33.9-43.9,23.9Z"/>
+          </g>
+          <g id="s1657">
+            <path class="cls-3" d="M5498.1,2908.4c-42,0-909.2-325.4-1002.1-331.3" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956430">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5918 2883.4)"><tspan x="0" y="0">r0821</tspan></text>
+          </g>
+          <g id="s1693">
+            <path class="cls-3" d="M5494.7,2822.8l-3.4,3.8" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1694">
+            <path class="cls-3" d="M5493,2810l1.96,16.6" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1695">
+            <path class="cls-3" d="M5494.7,2822.8c0,42,92,55.4,145.5,70.6" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5633.4,2917.4l30.9-17.2-17.2-30.9-13.7,48.1h0Z"/>
+          </g>
+          <g id="s1696">
+            <path class="cls-3" d="M5493,2810v-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5518,2744.1l-25-25-25,25h50Z"/>
+          </g>
+          <g id="s1697">
+            <path class="cls-3" d="M5493,2818.3c-29.87-34.98-29.17-67.33-44.77-65.43" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5445.4,2729l-21.9,27.8,27.8,21.9-5.9-49.7Z"/>
+          </g>
+          <g id="s1698">
+            <path class="cls-3" d="M5494.7,2822.8c0,46,574.7,172.2,452.4-201.4" pointer-events="visibleStroke"/>
+            <path class="cls-14" d="M5970.9,2613.6l-31.5-16-16,31.5,49.16-14.51-1.66-.99Z"/>
+          </g>
+        </g>
+        <g id="r1956460">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5351.8 1693)"><tspan x="0" y="0">PYKm</tspan></text>
+          </g>
+          <g id="s1898">
+            <path class="cls-2" d="M5381.8,1733h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1899">
+            <path class="cls-2" d="M5421.8,1733h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1900">
+            <path class="cls-2" d="M5381.8,1733c-46,57.9,3.7,68.6-11,64.1" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5364.9,1816.2l25-13.3-13.3-25-11.7,38.3Z"/>
+          </g>
+          <g id="s1901">
+            <path class="cls-2" d="M5421.8,1733c44.2,5.9,88.6-3.9,84.1,30.8" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5486.1,1761.3l17.3,22.4,22.4-17.3-39.7-5.1h0Z"/>
+          </g>
+          <g id="s1902">
+            <path class="cls-2" d="M5381.8,1733c-26-18-51.2-18-65.9-44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5333.5,1678.5l-27.1-8-8,27.1,35.1-19.1Z"/>
+          </g>
+          <g id="s1903">
+            <path class="cls-2" d="M5381.8,1733c-86,46-999.2,292-978.3,388.3" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4383.9,2125.5l23.8,15.3,15.3-23.8-39.1,8.5h0Z"/>
+          </g>
+          <g id="s1904">
+            <path class="cls-2" d="M5421.8,1733c42-.6,482.2,76,495.9,76.2" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5917.3,1829.2l20.3-19.7-19.7-20.3-.6,40h0Z"/>
+          </g>
+        </g>
+        <g id="r1956461">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5504.73 1505.83) rotate(16.71)"><tspan x="0" y="0">AL</tspan><tspan class="cls-16" x="46.47" y="0">AT</tspan><tspan x="88.05" y="0">A_Lm</tspan></text>
+          </g>
+          <g id="s1905">
+            <path class="cls-2" d="M5416.2,1511.6h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1906">
+            <path class="cls-2" d="M5456.2,1511.6h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s1907">
+            <path class="cls-2" d="M5416.2,1511.6c-42,0,22.3-500.8,357.5-365.3" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5766.2,1164.9l26-11-11-26-15,37.1v-.1Z"/>
+          </g>
+          <g id="s1908">
+            <path class="cls-2" d="M5416.2,1511.6c-46,0-51.2,18-65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5332.7,1546.9l8,27.1,27.1-8-35.1-19.1Z"/>
+          </g>
+          <g id="s1909">
+            <path class="cls-2" d="M5456.2,1511.6c46,0,51.2,18,65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5504.5,1566l27.1,8,8-27.1-35.1,19.1Z"/>
+          </g>
+          <g id="s1910">
+            <path class="cls-2" d="M5456.2,1511.6c42,0,511.8,161.2,511.6,248.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5947.8,1759.9l19.9,20.1,20.1-19.9h-40v-.2Z"/>
+          </g>
+        </g>
+        <g id="r1956494">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(5596.6 1313.1)"><tspan x="0" y="0">ICDHym</tspan></text>
+          </g>
+          <g id="s2116">
+            <path class="cls-2" d="M5438.8,1327.8h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2117">
+            <path class="cls-2" d="M5478.8,1327.8h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2118">
+            <path class="cls-2" d="M5478.8,1327.8c42,0,272.1-153.2,291.7-155.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5773.2,1191.7l17.1-22.5-22.5-17.1,5.4,39.6Z"/>
+          </g>
+          <g id="s2119">
+            <path class="cls-2" d="M5478.8,1327.8c46,0,51.2-18,65.9-44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5562.3,1292.5l-8-27.1-27.1,8,35.1,19.1Z"/>
+          </g>
+          <g id="s2120">
+            <path class="cls-2" d="M5438.8,1327.8c-42,0-294.7-99.9-305.8-100.2" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5133.6,1207.5l-20.6,19.4,19.4,20.6,1.2-40Z"/>
+          </g>
+          <g id="s2121">
+            <path class="cls-2" d="M5438.8,1327.8c-46,0-51.2,18-65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5355.4,1363.1l8,27.1,27.1-8-35.1-19.1Z"/>
+          </g>
+          <g id="s2122">
+            <path class="cls-2" d="M5478.8,1327.8c46,0,51.2,18,65.9,44.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5527.1,1382.2l27.1,8,8-27.1-35.1,19.1Z"/>
+          </g>
+        </g>
+        <g id="r1956499">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(6376.7 2245.3)"><tspan x="0" y="0">SUCLm</tspan></text>
+          </g>
+          <g id="s2159">
+            <path class="cls-2" d="M6331.9,2308.1l11.4-82.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2160">
+            <path class="cls-2" d="M6343.6,2231.6l-.3-5.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2161">
+            <path class="cls-2" d="M6343.6,2231.6c14.7-45.7,51.7-92,70.5-95.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6417.7,2155.9l16.1-23.2-23.2-16.1,7.1,39.4v-.1Z"/>
+          </g>
+          <g id="s2162">
+            <path class="cls-2" d="M6331.9,2308.1c0,42,111.3,38.2,121.6,30.2" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6465.7,2354.2l3.6-28.1-28.1-3.6,24.4,31.7h.1Z"/>
+          </g>
+          <g id="s2163">
+            <path class="cls-2" d="M6331.9,2308.1c0,46,103.7,66.1,127.3,64.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6460.7,2392.4l18.5-21.4-21.4-18.5,2.9,39.9Z"/>
+          </g>
+          <g id="s2164">
+            <path class="cls-2" d="M6331.9,2308.1c0,46,70.9,2.9,66.7,5.8" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6409.8,2330.4l5.3-27.8-27.8-5.3,22.5,33.1Z"/>
+          </g>
+          <g id="s2165">
+            <path class="cls-2" d="M6343.6,2231.6c32.8-38,68.1-36.5,91.3-42.1" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6439.6,2208.9l14.7-24.2-24.2-14.7,9.5,38.9Z"/>
+          </g>
+          <g id="s2166">
+            <path class="cls-2" d="M6331.9,2308.1c-162.8-78.1-147.6,129.3-357.5,237.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5965.2,2528.3l-8.6,27,27,8.6-18.4-35.5v-.1Z"/>
+          </g>
+          <g id="s2167">
+            <path class="cls-2" d="M6343.6,2231.6c-4-44,37.7-89.2-25.6-110.6" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M6324.4,2102.1l-25.3,12.6,12.6,25.3,12.8-37.9h-.1Z"/>
+          </g>
+        </g>
+        <g id="r1956514">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4555 2301.1)"><tspan x="0" y="0">DAPOP</tspan></text>
+          </g>
+          <g id="s2269">
+            <path class="cls-2" d="M4571,2341.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2270">
+            <path class="cls-2" d="M4611,2341.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2271">
+            <path class="cls-2" d="M4571,2341.1c-42,0-28.67,39.6-31.17,48.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4520.48,2384.85l14.2,24.5,24.5-14.2-38.7-10.3Z"/>
+          </g>
+          <g id="s2272">
+            <path class="cls-2" d="M4611,2341.1c46,0,21.2-4,35.9,22.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4629.3,2373.5l27.1,8,8-27.1-35.1,19.1Z"/>
+          </g>
+          <g id="s2273">
+            <path class="cls-2" d="M4571,2341.1c-46,0-231.2,8-231.8,7.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4351.2,2330.71l-28.3-1.1-1.1,28.3,29.4-27.2Z"/>
+          </g>
+          <g id="s2274">
+            <path class="cls-2" d="M4571,2341.1c-46,0-156.5-33.7-150-91" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4440.58,2251.15l-17.6-22.1-22.1,17.6,39.7,4.5Z"/>
+          </g>
+          <g id="s2275">
+            <path class="cls-2" d="M4611,2341.1c42,0,1268.2-530,1306.6-530.5" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5917.9,1830.6l19.7-20.3-20.3-19.7.5,40h.1Z"/>
+          </g>
+        </g>
+        <g id="r1956515">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4157.23 2400.1)"><tspan x="0" y="0">AGPOPm</tspan></text>
+          </g>
+          <g id="s2276">
+            <path class="cls-2" d="M4393,2405.1h20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2277">
+            <path class="cls-2" d="M4433,2405.1h-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2278">
+            <path class="cls-2" d="M4393,2405.1c-42,0-48.2,16-58.6,32.9" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2279">
+            <path class="cls-2" d="M4433,2405.1c46,0,29.2,12,29.3,12.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4443.24,2418.18l20.62,19.35,19.35-20.62-39.98,1.37v-.1Z"/>
+          </g>
+          <g id="s2280">
+            <path class="cls-2" d="M4393,2405.1c-46,0-34.4-19.6-58.6-64" pointer-events="visibleStroke"/>
+            <g class="cls-8">
+              <text class="cls-6" transform="translate(4307.3 2356.1)"><tspan x="0" y="0">2</tspan></text>
+            </g>
+          </g>
+          <g id="s2281">
+            <path class="cls-2" d="M4393,2405.1c-46,0-49.52-140.3-9.12-178.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2282">
+            <path class="cls-2" d="M4433,2405.1c42,0,1472.2-590,1484.8-591" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M5919.4,1834l18.3-21.6-21.6-18.3,3.3,39.9h0Z"/>
+          </g>
+        </g>
+        <g id="r1956525">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(1826 2592.15)"><tspan x="0" y="0">HMR_8585</tspan></text>
+          </g>
+          <g id="s2345">
+            <path class="cls-2" d="M2720.3,2429.1v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2346">
+            <path class="cls-2" d="M2720.3,2389.1v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2347">
+            <path class="cls-2" d="M2720.3,2429.1c0,42,304,224.2,327.2,231.7" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2348">
+            <path class="cls-2" d="M2720.3,2389.1c0-46,96-429.2,305.8-421" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M3025.3,1988.1l20.8-19.2-19.2-20.8-1.6,40Z"/>
+          </g>
+          <g id="s2349">
+            <path class="cls-2" d="M2720.3,2389.1c0-42-84-50.2-89.8-51.8" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M2635.8,2318l-24.6,14,14,24.6,10.5-38.6h.1Z"/>
+          </g>
+          <g id="s2350">
+            <path class="cls-2" d="M2720.3,2429.1c0,46-1988,233.2-2021.3,61.5" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2351">
+            <path class="cls-2" d="M2720.3,2389.1c0-46,18-51.2,44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M2774.7,2340.8l8-27.1-27.1-8,19.1,35.1Z"/>
+          </g>
+        </g>
+        <g id="r1956580">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4299.3 1049.6)"><tspan x="0" y="0">PDH</tspan></text>
+          </g>
+          <g id="s2703">
+            <path class="cls-2" d="M4252.6,768v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2704">
+            <path class="cls-2" d="M4252.6,728v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2705">
+            <path class="cls-2" d="M4252.6,728v-105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4272.6,623l-20-20-20,20h40Z"/>
+          </g>
+          <g id="s2706">
+            <path class="cls-2" d="M4252.6,728c0-46,64.2,7.4,91.1-7.2" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4353.2,738.3l8-27.1-27.1-8,19.1,35.1Z"/>
+          </g>
+          <g id="s2707">
+            <path class="cls-2" d="M4252.6,768c0,46,18,51.2,62.4,75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2708">
+            <path class="cls-2" d="M4252.6,768c-4,66-18,51.2-62.4,75.4" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2709">
+            <path class="cls-2" d="M4252.6,728c0-46-18-51.2-44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4217.3,644.5l-27.1,8,8,27.1,19.1-35.1Z"/>
+          </g>
+          <g id="s2710">
+            <path class="cls-2" d="M4252.6,768c138,820-201.86,1161.5-223.61,1184.1" pointer-events="visibleStroke"/>
+          </g>
+        </g>
+        <g id="r1956584">
+          <g class="cls-8">
+            <text class="cls-4" transform="translate(4333 321.78)"><tspan x="0" y="0">ACOAH</tspan></text>
+          </g>
+          <g id="s2733">
+            <path class="cls-2" d="M4252.6,378v20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2734">
+            <path class="cls-2" d="M4252.6,418v-20" pointer-events="visibleStroke"/>
+          </g>
+          <g id="s2735">
+            <path class="cls-2" d="M4252.6,378c0-42,335.32-93.7,336.72,142" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4570.76,520.25l20.1,19.9,19.9-20.1-40,.2Z"/>
+          </g>
+          <g id="s2736">
+            <path class="cls-2" d="M4252.6,418v105" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4232.6,523l20,20,20-20h-40Z"/>
+          </g>
+          <g id="s2737">
+            <path class="cls-2" d="M4252.6,378c0-46-18-51.2-44.9-65.9" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4217.3,294.5l-27.1,8,8,27.1,19.1-35.1h0Z"/>
+          </g>
+          <g id="s2738">
+            <path class="cls-2" d="M4252.6,418c0,46-29.1,62.8-29.9,63.1" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4214.9,462.7l-10.6,26.2,26.2,10.6-15.7-36.8h.1Z"/>
+          </g>
+          <g id="s2739">
+            <path class="cls-2" d="M4252.6,378c0-46-33.6-114.4-31.6-112.4" pointer-events="visibleStroke"/>
+            <path class="cls-12" d="M4240.08,259.61l-25.15-12.99-12.99,25.15,38.14-12.16h0Z"/>
+          </g>
+        </g>
+      </g>
+      <g id="nodes">
+        <g id="n1955553">
+          <circle class="cls-13" cx="5933" cy="2695.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5859.4 2729.35)"><tspan x="0" y="0">fad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958607">
+          <circle class="cls-13" cx="4185.9" cy="496.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4085 494.1)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956338">
+          <circle class="cls-13" cx="4313" cy="490.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4273.03 476.2)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958608">
+          <circle class="cls-13" cx="4192.1" cy="237.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4154.25 220.64)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958575">
+          <circle class="cls-13" cx="4378.8" cy="701.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4393.8 701.6)"><tspan x="0" y="0">co2_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956186">
+          <circle class="cls-13" cx="233.6" cy="2118.3" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(130.89 2128.3)"><tspan x="0" y="0">idp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956191">
+          <circle class="cls-13" cx="403" cy="2320.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(416.4 2347.47)"><tspan x="0" y="0">dadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955535">
+          <circle class="cls-13" cx="403" cy="1961.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(346.96 1926.1)"><tspan x="0" y="0">glc__D_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958216">
+          <circle class="cls-13" cx="2582.3" cy="2324.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2502.16 2381.1)"><tspan x="0" y="0">M01966_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958136">
+          <circle class="cls-13" cx="4324" cy="2455.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4291.6 2495.1)"><tspan x="0" y="0">dgdp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958140">
+          <circle class="cls-13" cx="4463.2" cy="2450.74" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4423 2483.45)"><tspan x="0" y="0">dgtp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958141">
+          <circle class="cls-13" cx="4312" cy="2319.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4295.8 2299.1)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956495">
+          <circle class="cls-13" cx="4484" cy="2250.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4462.3 2279.32)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958132">
+          <circle class="cls-13" cx="4666" cy="2399.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4633.6 2439.1)"><tspan x="0" y="0">datp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958128">
+          <circle class="cls-13" cx="4533.59" cy="2423.98" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4498.5 2455.1)"><tspan x="0" y="0">dadp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955542">
+          <circle class="cls-13" cx="6305.2" cy="2238" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6262.95 2210.55)"><tspan x="0" y="0">pi_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958022">
+          <circle class="cls-13" cx="6499.1" cy="2369.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6495.1 2400.3)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958023">
+          <circle class="cls-13" cx="6431.6" cy="2291.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6446.6 2291.4)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958017">
+          <circle class="cls-13" cx="6485.1" cy="2313.9" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6505.48 2330.4)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958024">
+          <circle class="cls-13" cx="6473.8" cy="2180" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6488.8 2180)"><tspan x="0" y="0">pi_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958021">
+          <circle class="cls-13" cx="6453.5" cy="2129.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6471.8 2133.6)"><tspan x="0" y="0">adp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957762">
+          <circle class="cls-13" cx="5541.2" cy="1591.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5541.9 1615.6)"><tspan x="0" y="0">glu__L_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957761">
+          <circle class="cls-13" cx="5331.2" cy="1591.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5347.9 1590.3)"><tspan x="0" y="0">ala__L_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957753">
+          <circle class="cls-13" cx="5500.8" cy="1803.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5473.8 1843.5)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957749">
+          <circle class="cls-13" cx="5409" cy="1808.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5382 1848.7)"><tspan x="0" y="0">adp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955550">
+          <circle class="cls-13" cx="5493" cy="2689.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5444.1 2655.4)"><tspan x="0" y="0">fum_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956085">
+          <circle class="cls-13" cx="1086" cy="1596.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(939 1585.2)"><tspan x="0" y="0">6pgl_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1957290">
+          <circle class="cls-13" cx="5490.1" cy="2069.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5463.1 2109.2)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957259">
+          <circle class="cls-13" cx="6041" cy="1880" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6056 1880)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957263">
+          <circle class="cls-13" cx="5819.6" cy="1909.3" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5765.6 1939.3)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957262">
+          <circle class="cls-13" cx="5855.7" cy="2024.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5810.7 2054.7)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957247">
+          <circle class="cls-13" cx="5946.9" cy="2253.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5963.6 2247.2)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957252">
+          <circle class="cls-13" cx="5926.1" cy="2285" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5815.8 2287.2)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957251">
+          <circle class="cls-13" cx="6131.2" cy="2048.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6130.4 2030.7)"><tspan x="0" y="0">adp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957253">
+          <circle class="cls-13" cx="6032.2" cy="2108.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5990.4 2089.78)"><tspan x="0" y="0">pi_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955541">
+          <circle class="cls-13" cx="6270.7" cy="2105" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6292.6 2093.5)"><tspan x="0" y="0">succoa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957133">
+          <circle class="cls-13" cx="5967.6" cy="1810" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5992.6 1810)"><tspan x="0" y="0">pyr_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957131">
+          <circle class="cls-13" cx="5807.8" cy="1530" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5744.8 1560)"><tspan x="0" y="0">ala_L_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957125">
+          <circle class="cls-13" cx="5578.3" cy="2566.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5540.5 2546.8)"><tspan x="0" y="0">q10h2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957120">
+          <circle class="cls-13" cx="5835.2" cy="2511.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5784.3 2491.8)"><tspan x="0" y="0">q10_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955539">
+          <circle class="cls-13" cx="5985.13" cy="2626.25" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5971 2648.83)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955540">
+          <circle class="cls-13" cx="5930" cy="2569.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5858.5 2538.5)"><tspan x="0" y="0">succ_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955610">
+          <circle class="cls-13" cx="4441" cy="2577.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4403.45 2621.35)"><tspan x="0" y="0">mal__L_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956806">
+          <circle class="cls-13" cx="4839.7" cy="2917.8" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4805.33 2969.8)"><tspan x="0" y="0">icit_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956867">
+          <circle class="cls-13" cx="5187.7" cy="2917.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5160.7 2957.8)"><tspan x="0" y="0">co2_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956795">
+          <circle class="cls-13" cx="4489.7" cy="2917.8" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4464.14 2966.82)"><tspan x="0" y="0">cit_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956789">
+          <circle class="cls-13" cx="4441.7" cy="3021.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4414.7 3061.8)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956794">
+          <circle class="cls-13" cx="4077.7" cy="2815.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3968.16 2821.8)"><tspan x="0" y="0">adp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956737">
+          <circle class="cls-13" cx="5461.2" cy="966.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5474.78 961.8)"><tspan x="0" y="0">nadph_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956735">
+          <circle class="cls-13" cx="5175.6" cy="987.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5098 993.87)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956736">
+          <circle class="cls-13" cx="5008.1" cy="1033.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4909.11 1011.3)"><tspan x="0" y="0">nadp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955588">
+          <circle class="cls-13" cx="5251.8" cy="1222.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5278.3 1250.7)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956481">
+          <circle class="cls-13" cx="3741.75" cy="2103.48" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3758.45 2116.37)"><tspan x="0" y="0">co2_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956483">
+          <circle class="cls-13" cx="3537.9" cy="2230.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3431.5 2240.1)"><tspan x="0" y="0">gtp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956482">
+          <circle class="cls-13" cx="3541.5" cy="2081.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3464.96 2116.42)"><tspan x="0" y="0">gdp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955505">
+          <circle class="cls-13" cx="3753" cy="2041.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3769.68 2051.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955506">
+          <circle class="cls-13" cx="3672.7" cy="2025.81" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3645.46 2066.6)"><tspan x="0" y="0">adp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956465">
+          <circle class="cls-13" cx="2997.8" cy="2065.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2947.45 2100)"><tspan x="0" y="0">pi_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956464">
+          <circle class="cls-13" cx="2996" cy="2250.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2932.4 2282.88)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956463">
+          <circle class="cls-13" cx="3076" cy="2320.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3101 2320.1)"><tspan x="0" y="0">23dpg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955603">
+          <circle class="cls-13" cx="3076" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3035.7 1931.55)"><tspan x="0" y="0">3pg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956296">
+          <circle class="cls-13" cx="4484.6" cy="1766.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4362.35 1776.7)"><tspan x="0" y="0">amp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956300">
+          <circle class="cls-13" cx="4657.98" cy="1848.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-9" transform="translate(4637.98 1825.64)"><tspan x="0" y="0">ppi_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955531">
+          <circle class="cls-13" cx="4453" cy="1880.58" r="10"/>
+          <g class="cls-8">
+            <text class="cls-10" transform="translate(4375.14 1862.31)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955532">
+          <circle class="cls-13" cx="4541.3" cy="1903" r="10"/>
+          <g class="cls-8">
+            <text class="cls-10" transform="translate(4469.7 1887.04)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956419">
+          <circle class="cls-13" cx="5713" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5680.6 690.1)"><tspan x="0" y="0">h2o2_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956335">
+          <circle class="cls-13" cx="4299.3" cy="659.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4267.03 691.6)"><tspan x="0" y="0">amp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956334">
+          <circle class="cls-13" cx="4252.6" cy="573" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4106.44 578.71)"><tspan x="0" y="0">accoa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956385">
+          <circle class="cls-13" cx="5235.9" cy="482.51" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5175.7 474.7)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956387">
+          <circle class="cls-13" cx="5398.4" cy="520.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5413.4 520.1)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956388">
+          <circle class="cls-13" cx="5453" cy="474.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5468 474.7)"><tspan x="0" y="0">o2_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956344">
+          <circle class="cls-13" cx="5030.4" cy="511.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5047.32 506.7)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956378">
+          <circle class="cls-13" cx="5047" cy="441.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5014.6 426.22)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956376">
+          <circle class="cls-13" cx="4901.7" cy="520.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4856.7 550.1)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956327">
+          <circle class="cls-13" cx="4873" cy="490.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4833.18 470.5)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956352">
+          <circle class="cls-13" cx="5195.7" cy="694.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5138 718.44)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956345">
+          <circle class="cls-13" cx="5223" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5155.86 659.4)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956321">
+          <circle class="cls-13" cx="4626.4" cy="626.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4608.04 611.6)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956330">
+          <circle class="cls-13" cx="4663" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4658.39 680.3)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956232">
+          <circle class="cls-13" cx="3703.7" cy="1917.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3718.7 1917.4)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956246">
+          <circle class="cls-13" cx="3741" cy="1892.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3758.45 1892.1)"><tspan x="0" y="0">udp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956230">
+          <circle class="cls-13" cx="3737" cy="1820.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3731.2 1851.8)"><tspan x="0" y="0">gdp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956258">
+          <circle class="cls-13" cx="3498.4" cy="1822.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3361 1839.14)"><tspan x="0" y="0">dgdp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956251">
+          <circle class="cls-13" cx="3497" cy="1881.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3358.5 1888.58)"><tspan x="0" y="0">dadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956237">
+          <circle class="cls-13" cx="3557" cy="1921.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3445.97 1930.42)"><tspan x="0" y="0">cdp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956259">
+          <circle class="cls-13" cx="3215.7" cy="1732.7" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3131 1699.3)"><tspan x="0" y="0">dgtp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956252">
+          <circle class="cls-13" cx="3337" cy="1669.4" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3273.5 1638.1)"><tspan x="0" y="0">datp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956247">
+          <circle class="cls-13" cx="3491.7" cy="1617.4" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3438.73 1590.1)"><tspan x="0" y="0">utp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956231">
+          <circle class="cls-13" cx="3786.4" cy="1651.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3763 1629.55)"><tspan x="0" y="0">gtp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955504">
+          <circle class="cls-13" cx="3633" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3599.07 1939.45)"><tspan x="0" y="0">pep_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955546">
+          <circle class="cls-13" cx="1444.7" cy="2030.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1433.62 2069.73)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956226">
+          <circle class="cls-13" cx="1788.32" cy="2282.73" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1705.05 2299.4)"><tspan x="0" y="0">pi_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956225">
+          <circle class="cls-13" cx="1784.7" cy="2087.7" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1726 2122.2)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955545">
+          <circle class="cls-13" cx="1296" cy="1971.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1253.5 1939.86)"><tspan x="0" y="0">f6p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956216">
+          <circle class="cls-13" cx="1084.4" cy="2322.7" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1109.4 2347.47)"><tspan x="0" y="0">M01389_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955536">
+          <circle class="cls-13" cx="1083" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1040.4 1934.5)"><tspan x="0" y="0">g6p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955507">
+          <circle class="cls-13" cx="4013" cy="1972.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3975.2 2021.7)"><tspan x="0" y="0">pyr_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955508">
+          <circle class="cls-13" cx="3899" cy="1908.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3903.85 1931.4)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955510">
+          <circle class="cls-13" cx="5681" cy="1007.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5713.7 1017.1)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955511">
+          <circle class="cls-13" cx="6343.6" cy="2422.9" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6369.92 2442.9)"><tspan x="0" y="0">gdp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955512">
+          <circle class="cls-13" cx="6442.6" cy="2543.9" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6456.6 2557.9)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955513">
+          <circle class="cls-13" cx="6272.6" cy="2763.9" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6286.6 2777.9)"><tspan x="0" y="0">adp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955514">
+          <circle class="cls-13" cx="6123.6" cy="2672.9" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6128.5 2640.7)"><tspan x="0" y="0">gtp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955521">
+          <circle class="cls-13" cx="2326" cy="1971.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2259.51 1930.76)"><tspan x="0" y="0">g3p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955522">
+          <circle class="cls-13" cx="2386.87" cy="1858.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2348.31 1841.4)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955523">
+          <circle class="cls-13" cx="2381" cy="2088.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2358.81 2124.9)"><tspan x="0" y="0">pi_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955524">
+          <circle class="cls-13" cx="2566" cy="2068.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2586 2068.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955525">
+          <circle class="cls-13" cx="2676" cy="1971.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2623.5 1930.76)"><tspan x="0" y="0">13dpg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955526">
+          <circle class="cls-13" cx="2567" cy="1868.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2529.65 1847)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955528">
+          <circle class="cls-13" cx="4293" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4259 1937.85)"><tspan x="0" y="0">pyr_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955529">
+          <circle class="cls-13" cx="4353" cy="2030.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4363 2049.91)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955530">
+          <circle class="cls-13" cx="4364.44" cy="1892.9" r="10"/>
+          <g class="cls-8">
+            <text class="cls-10" transform="translate(4270.35 1883.29)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955533">
+          <circle class="cls-13" cx="4593" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4551.3 1945.1)"><tspan x="0" y="0">accoa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955534">
+          <circle class="cls-13" cx="526" cy="1861.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(486.79 1836.91)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955537">
+          <circle class="cls-13" cx="929" cy="1890.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(930 1869.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955538">
+          <circle class="cls-13" cx="866" cy="1861.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(762.12 1861.1)"><tspan x="0" y="0">adp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955547">
+          <circle class="cls-13" cx="1846" cy="1971.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1811.79 1936.5)"><tspan x="0" y="0">fdp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955548">
+          <circle class="cls-13" cx="1626" cy="2066.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1642.99 2069.73)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955549">
+          <circle class="cls-13" cx="1736" cy="2056.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1730.67 2040.7)"><tspan x="0" y="0">adp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955551">
+          <circle class="cls-13" cx="5324.82" cy="2785.55" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5214.61 2785.5)"><tspan x="0" y="0">h2o_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955552">
+          <circle class="cls-13" cx="5103" cy="2578.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5073.36 2538.14)"><tspan x="0" y="0">mal__L_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955554">
+          <circle class="cls-13" cx="5583" cy="2820.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5601.6 2830.1)"><tspan x="0" y="0">fadh2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955567">
+          <circle class="cls-13" cx="4041" cy="2577.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3920.35 2585.24)"><tspan x="0" y="0">oaa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955570">
+          <circle class="cls-13" cx="2196" cy="2091.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2062.78 2098.1)"><tspan x="0" y="0">dhap_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955576">
+          <circle class="cls-13" cx="5820" cy="1165.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5830 1145.1)"><tspan x="0" y="0">akg_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955585">
+          <circle class="cls-13" cx="3316" cy="1970.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3280.09 1936.59)"><tspan x="0" y="0">2pg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955586">
+          <circle class="cls-13" cx="3542.86" cy="2038.52" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3431.5 2056.8)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955587">
+          <circle class="cls-13" cx="5083" cy="1226.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5069.3 1277.7)"><tspan x="0" y="0">icit_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955589">
+          <circle class="cls-13" cx="5759.8" cy="1242.39" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5692.63 1280.1)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955593">
+          <circle class="cls-13" cx="4764" cy="2170.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4805.6 2137.6)"><tspan x="0" y="0">oaa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955596">
+          <circle class="cls-13" cx="4089.09" cy="1533.27" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4076.58 1516.52)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955597">
+          <circle class="cls-13" cx="4015" cy="1357.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4046.47 1370.1)"><tspan x="0" y="0">lac__L_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955598">
+          <circle class="cls-13" cx="4084.36" cy="1743" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4100.45 1644.58)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955599">
+          <circle class="cls-13" cx="4109.09" cy="1661.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4082.59 1727.66)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955602">
+          <circle class="cls-13" cx="2976" cy="2036.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2886.98 2068.1)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955604">
+          <circle class="cls-13" cx="2766" cy="2066.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2692.69 2104.25)"><tspan x="0" y="0">adp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955609">
+          <circle class="cls-13" cx="4581" cy="2727.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4542.45 2771.07)"><tspan x="0" y="0">akg_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955611">
+          <circle class="cls-13" cx="4780.27" cy="2741.02" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4746.94 2789.5)"><tspan x="0" y="0">akg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955613">
+          <circle class="cls-13" cx="4779.6" cy="2018" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4789.6 1998)"><tspan x="0" y="0">h2o_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955614">
+          <circle class="cls-13" cx="4843" cy="1585.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4857.1 1623.8)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955615">
+          <circle class="cls-13" cx="4723.1" cy="1530.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4642.97 1575.1)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955616">
+          <circle class="cls-13" cx="4847" cy="1458.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4752.91 1445.1)"><tspan x="0" y="0">cit_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955617">
+          <circle class="cls-13" cx="5063" cy="2430.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5072 2434.1)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955618">
+          <circle class="cls-13" cx="4815.6" cy="2391.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4788.4 2416.92)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955619">
+          <circle class="cls-13" cx="4903" cy="2300.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4942.1 2289.6)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1955620">
+          <circle class="cls-13" cx="4341" cy="2677.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4363.7 2687.1)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955621">
+          <circle class="cls-13" cx="4141" cy="2677.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4121.1 2707.7)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955622">
+          <circle class="cls-13" cx="4241" cy="2677.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4260.7 2697.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956039">
+          <circle class="cls-13" cx="986" cy="1042.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(832.07 1046.1)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956042">
+          <circle class="cls-13" cx="1246" cy="696.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1136 682.46)"><tspan x="0" y="0">r5p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956045">
+          <circle class="cls-13" cx="986" cy="1206.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(854.46 1205.36)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956046">
+          <circle class="cls-13" cx="1146" cy="596.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1035.3 611.71)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956047">
+          <circle class="cls-13" cx="986" cy="1796.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(856 1792.8)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956050">
+          <circle class="cls-13" cx="986" cy="1106.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(876.74 1112.2)"><tspan x="0" y="0">co2_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956051">
+          <circle class="cls-13" cx="986" cy="1696.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(902 1696.5)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956052">
+          <circle class="cls-13" cx="986" cy="1476.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(876 1475.06)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956054">
+          <circle class="cls-13" cx="1146" cy="496.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1020.4 514.32)"><tspan x="0" y="0">amp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956055">
+          <circle class="cls-13" cx="1246" cy="397.64" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1275.96 400.44)"><tspan x="0" y="0">prpp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956056">
+          <circle class="cls-13" cx="1086" cy="1326.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1115.3 1326.1)"><tspan x="0" y="0">6pgc_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956059">
+          <circle class="cls-13" cx="994.16" cy="1413.97" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(919 1408.97)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956061">
+          <circle class="cls-13" cx="986" cy="1646.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(836.3 1645.5)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956065">
+          <circle class="cls-13" cx="1077.95" cy="825.9" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(882.62 831.6)"><tspan x="0" y="0">ru5p__D_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956068">
+          <circle class="cls-13" cx="1136" cy="431.81" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1063.83 445.41)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956073">
+          <circle class="cls-13" cx="1226" cy="1176.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1204.1 1222.5)"><tspan x="0" y="0">e4p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956074">
+          <circle class="cls-13" cx="1646" cy="746.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1686.9 755.6)"><tspan x="0" y="0">s7p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956078">
+          <circle class="cls-13" cx="1236" cy="986.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1270.2 1003)"><tspan x="0" y="0">xu5p__D_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956081">
+          <circle class="cls-13" cx="1756" cy="1316.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1786 1326.1)"><tspan x="0" y="0">e4p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956084">
+          <circle class="cls-13" cx="1586" cy="976.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1471.1 956.1)"><tspan x="0" y="0">g3p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956086">
+          <circle class="cls-13" cx="1560.8" cy="696.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1560.8 666.1)"><tspan x="0" y="0">r1p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956142">
+          <circle class="cls-13" cx="6351.9" cy="1567.9" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6352 1550.2)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956143">
+          <circle class="cls-13" cx="6184.5" cy="1336" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6134.5 1296)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956144">
+          <circle class="cls-13" cx="6214.8" cy="1387.3" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6238.5 1377.9)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956145">
+          <circle class="cls-13" cx="6354.7" cy="1648.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6350.6 1630.4)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956238">
+          <circle class="cls-13" cx="3633" cy="1620.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3598.06 1590.1)"><tspan x="0" y="0">ctp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955543">
+          <circle class="cls-13" cx="4098" cy="2045.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4120.5 2062.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1955544">
+          <circle class="cls-13" cx="4234" cy="2051.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4251.5 2066.1)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956295">
+          <circle class="cls-13" cx="4593" cy="1620.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4618 1620.1)"><tspan x="0" y="0">ac_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956297">
+          <circle class="cls-13" cx="4513" cy="1690.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4408.69 1700.68)"><tspan x="0" y="0">atp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956298">
+          <circle class="cls-13" cx="4673" cy="1690.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-10" transform="translate(4624.2 1674.55)"><tspan x="0" y="0">coa_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956299">
+          <circle class="cls-13" cx="4647.98" cy="1900.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-10" transform="translate(4647.98 1890.1)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956304">
+          <circle class="cls-13" cx="4593" cy="1270.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4618 1270.1)"><tspan x="0" y="0">acald_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956305">
+          <circle class="cls-13" cx="4513" cy="1340.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4420.62 1370.1)"><tspan x="0" y="0">h2o_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956306">
+          <circle class="cls-13" cx="4513" cy="1550.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4486 1580.1)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956307">
+          <circle class="cls-13" cx="4673" cy="1340.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4688 1340.1)"><tspan x="0" y="0">nad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956308">
+          <circle class="cls-13" cx="4673" cy="1550.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4673 1513.36)"><tspan x="0" y="0">nadh_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956312">
+          <circle class="cls-13" cx="4593" cy="920.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4618 920.1)"><tspan x="0" y="0">ac_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956313">
+          <circle class="cls-13" cx="4513" cy="1200.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4443.65 1230.1)"><tspan x="0" y="0">h2o_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956314">
+          <circle class="cls-13" cx="4513" cy="990.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4445.82 1017.16)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956315">
+          <circle class="cls-13" cx="4673" cy="1200.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4688 1200.1)"><tspan x="0" y="0">nadp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956316">
+          <circle class="cls-13" cx="4673" cy="990.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4688 990.1)"><tspan x="0" y="0">nadph_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956320">
+          <circle class="cls-13" cx="4593" cy="570.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4517.43 549.85)"><tspan x="0" y="0">ac_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956322">
+          <circle class="cls-13" cx="4673" cy="850.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4688 850.1)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956326">
+          <circle class="cls-13" cx="4943" cy="570.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4910.32 607.5)"><tspan x="0" y="0">acald_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956328">
+          <circle class="cls-13" cx="4663" cy="490.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4666.97 474.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956329">
+          <circle class="cls-13" cx="4883" cy="632.5" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4810.01 665.8)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956336">
+          <circle class="cls-13" cx="4523" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4496.54 687.8)"><tspan x="0" y="0">atp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956337">
+          <circle class="cls-13" cx="4523" cy="490.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4471.84 470.1)"><tspan x="0" y="0">coa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956339">
+          <circle class="cls-13" cx="4333" cy="410.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4306 390.1)"><tspan x="0" y="0">ppi_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956343">
+          <circle class="cls-13" cx="5293" cy="570.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5304.81 549.2)"><tspan x="0" y="0">etoh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956346">
+          <circle class="cls-13" cx="5013" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4983 678.08)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956351">
+          <circle class="cls-13" cx="5373" cy="850.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5388 850.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956353">
+          <circle class="cls-13" cx="5213" cy="850.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5150 880.1)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956377">
+          <circle class="cls-13" cx="4863" cy="290.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4818.97 275.77)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956379">
+          <circle class="cls-13" cx="5023" cy="290.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4993 275.77)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956384">
+          <circle class="cls-13" cx="5213" cy="290.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5170.18 271.77)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956386">
+          <circle class="cls-13" cx="5373" cy="290.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5388 290.1)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956414">
+          <circle class="cls-13" cx="5643" cy="570.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5610.6 610.1)"><tspan x="0" y="0">etoh_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956418">
+          <circle class="cls-13" cx="5993" cy="570.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(6023.86 578.62)"><tspan x="0" y="0">acald_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956420">
+          <circle class="cls-13" cx="5923" cy="650.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5896 690.1)"><tspan x="0" y="0">h2o_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956444">
+          <circle class="cls-13" cx="2276" cy="2371.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2291 2371.1)"><tspan x="0" y="0">fad_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956445">
+          <circle class="cls-13" cx="2116" cy="2161.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(1976 2191.1)"><tspan x="0" y="0">fadh2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956446">
+          <circle class="cls-13" cx="2196" cy="2441.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2221 2441.1)"><tspan x="0" y="0">glyc3p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956447">
+          <circle class="cls-13" cx="2116" cy="2371.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2089 2401.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956469">
+          <circle class="cls-13" cx="3076" cy="2670.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3101 2670.1)"><tspan x="0" y="0">13dpg_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956470">
+          <circle class="cls-13" cx="2996" cy="2390.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2940.92 2375.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956496">
+          <circle class="cls-13" cx="4479" cy="2095.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4486.39 2075.85)"><tspan x="0" y="0">gdp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956497">
+          <circle class="cls-13" cx="4694" cy="2090.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4643 2071.4)"><tspan x="0" y="0">gtp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956498">
+          <circle class="cls-13" cx="4414" cy="2170.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4369.38 2210.6)"><tspan x="0" y="0">pep_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956575">
+          <circle class="cls-13" cx="4336" cy="2105.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4309 2085.2)"><tspan x="0" y="0">cit_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956576">
+          <circle class="cls-13" cx="4061" cy="2107.6" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3966.5 2117)"><tspan x="0" y="0">cit_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956582">
+          <circle class="cls-13" cx="693.3" cy="2461.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(574.28 2501.05)"><tspan x="0" y="0">g1p_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956685">
+          <circle class="cls-13" cx="4095" cy="1287.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4110 1287.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956686">
+          <circle class="cls-13" cx="4095" cy="1077.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4110 1077.1)"><tspan x="0" y="0">h_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956687">
+          <circle class="cls-13" cx="4015" cy="1007.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4040 1007.1)"><tspan x="0" y="0">lac__L_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956691">
+          <circle class="cls-13" cx="3935" cy="727.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3908 757.1)"><tspan x="0" y="0">h_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956692">
+          <circle class="cls-13" cx="4095" cy="937.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4110 937.1)"><tspan x="0" y="0">nad_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956693">
+          <circle class="cls-13" cx="4095" cy="727.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4110 727.1)"><tspan x="0" y="0">nadh_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956694">
+          <circle class="cls-13" cx="4015" cy="657.1" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(3980.99 625.1)"><tspan x="0" y="0">pyr_x</tspan></text>
+          </g>
+        </g>
+        <g id="n1956734">
+          <circle class="cls-13" cx="5279.2" cy="920.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5292.25 920.8)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1956793">
+          <circle class="cls-13" cx="4165.7" cy="2997.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4127.9 3037.8)"><tspan x="0" y="0">accoa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956796">
+          <circle class="cls-13" cx="4375.7" cy="2837.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4348.7 2817.8)"><tspan x="0" y="0">coa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956798">
+          <circle class="cls-13" cx="4095.7" cy="2917.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4074.1 2957.8)"><tspan x="0" y="0">pi_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956868">
+          <circle class="cls-13" cx="5136.42" cy="2993.65" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5151.24 3005.18)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956869">
+          <circle class="cls-13" cx="4909.7" cy="2997.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4877.3 3037.8)"><tspan x="0" y="0">nadp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956870">
+          <circle class="cls-13" cx="5099.7" cy="3077.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5061.9 3117.8)"><tspan x="0" y="0">nadph_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1957132">
+          <circle class="cls-13" cx="5815.8" cy="1742" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5752.8 1772)"><tspan x="0" y="0">glu_L_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957260">
+          <circle class="cls-13" cx="5887.6" cy="1880" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5860.6 1910)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957294">
+          <circle class="cls-13" cx="5210.1" cy="2149.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5183.1 2189.2)"><tspan x="0" y="0">adp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957295">
+          <circle class="cls-13" cx="5210.1" cy="1989.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5193.9 1969.2)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957296">
+          <circle class="cls-13" cx="5420.1" cy="2149.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5387.7 2189.2)"><tspan x="0" y="0">hco3_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957298">
+          <circle class="cls-13" cx="5230.1" cy="1909.2" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5208.5 1889.2)"><tspan x="0" y="0">pi_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957505">
+          <circle class="cls-13" cx="5693.1" cy="2908.4" r="20"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5722.4 2928.65)"><tspan x="0" y="0">fum_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1957506">
+          <circle class="cls-13" cx="5623.1" cy="2988.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5596.1 3028.4)"><tspan x="0" y="0">h2o_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1957546">
+          <circle class="cls-13" cx="5409.76" cy="2757.97" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5349.77 2789.5)"><tspan x="0" y="0">succ_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1957754">
+          <circle class="cls-13" cx="5296.8" cy="1653" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5280.6 1633)"><tspan x="0" y="0">h_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957975">
+          <circle class="cls-13" cx="5563.8" cy="1247.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5536.8 1227.8)"><tspan x="0" y="0">co2_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957976">
+          <circle class="cls-13" cx="5353.8" cy="1407.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5321.4 1447.8)"><tspan x="0" y="0">nadp_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1957977">
+          <circle class="cls-13" cx="5563.8" cy="1407.8" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(5526 1447.8)"><tspan x="0" y="0">nadph_m</tspan></text>
+          </g>
+        </g>
+        <g id="n1958218">
+          <circle class="cls-13" cx="2800.3" cy="2304.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(2821.3 2310.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956185">
+          <circle class="cls-13" cx="203" cy="2200.1" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(140.7 2227.3)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956187">
+          <circle class="cls-13" cx="276.4" cy="2049.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(231.4 2079.4)"><tspan x="0" y="0">itp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956192">
+          <circle class="cls-13" cx="471" cy="2045.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(471 2082.9)"><tspan x="0" y="0">datp_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1956194">
+          <circle class="cls-13" cx="472.87" cy="2251.4" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(488.85 2275.1)"><tspan x="0" y="0">h_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958576">
+          <circle class="cls-13" cx="4332.6" cy="853" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4351.2 869.41)"><tspan x="0" y="0">coa_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958577">
+          <circle class="cls-13" cx="4172.6" cy="853" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4129.78 893.6)"><tspan x="0" y="0">nad_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958578">
+          <circle class="cls-13" cx="4172.6" cy="643" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4070.91 672.25)"><tspan x="0" y="0">nadh_c</tspan></text>
+          </g>
+        </g>
+        <g id="n1958606">
+          <circle class="cls-13" cx="4172.6" cy="293" r="10"/>
+          <g class="cls-8">
+            <text class="cls-11" transform="translate(4087.18 323)"><tspan x="0" y="0">coa_c</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="text-labels">
+        <g id="l2582423">
+          <g class="cls-8">
+            <text class="cls-5" transform="translate(5118.16 2310.1)"><tspan x="0" y="0">TCA Cycle</tspan></text>
+          </g>
+        </g>
+        <g id="l2582425">
+          <g class="cls-8">
+            <text class="cls-5" transform="translate(2461.1 1736.2)"><tspan x="0" y="0">Glycolysis</tspan></text>
+          </g>
+        </g>
+        <g id="l2582426">
+          <g class="cls-8">
+            <text class="cls-5" transform="translate(1742 885.4)"><tspan x="0" y="0">Pentose Phosphate Pathway</tspan></text>
+          </g>
+        </g>
+        <g id="l2582427">
+          <g class="cls-8">
+            <text class="cls-5" transform="translate(5658.38 333.5)"><tspan x="0" y="0">Ethanol metabolism</tspan></text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

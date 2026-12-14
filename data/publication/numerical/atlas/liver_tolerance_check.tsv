@@ -1,0 +1,5 @@
+tolerance_setting	task_id	solver	objective	selected_optional_reactions	model_reactions	additions_to_baseline	feasible_fixed_binary_lp	completed_task_checks	tasks_total
+defaults	GLOBAL_BIOMASS	CPLEX	10.000073818684871	35	8295	4	False	21	21
+defaults	GLOBAL_EAA_BIOMASS	CPLEX	10.000073818684854	34	8295	4	False	21	21
+tight	GLOBAL_BIOMASS	CPLEX	50.99999999999999	32	8296	5	True	21	21
+tight	GLOBAL_EAA_BIOMASS	CPLEX	50.999999999991005	32	8296	5	True	21	21

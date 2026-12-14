@@ -1,0 +1,5 @@
+species_name	provenance	unique_reaction_ids	same_stoichiometry_different_id	unmatched_stoichiometry
+Brown Swiss	Strict homology seed	143	1	142
+Bos taurus	Strict homology seed	8	1	7
+Bos taurus	KEGG mapped to BiGG	2	0	2
+Bos taurus	KEGG added under KEGG ID	20	0	20

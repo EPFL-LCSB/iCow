@@ -1,0 +1,11 @@
+model	track	category	reaction_ids	denominator	fraction
+iCow V3	source composition	Homology	5457	7966	0.6850364047200602
+iCow V3	source composition	KEGG to BiGG	1065	7966	0.13369319608335425
+iCow V3	source composition	KEGG identifiers	1444	7966	0.1812703991965855
+iCow V3	exact-ID concordance	Shared IDs	7936	7966	0.9962339944765253
+iCow V3	exact-ID concordance	Exclusive IDs	30	7966	0.0037660055234747677
+iCow.ch V3	source composition	Homology	5630	8079	0.6968684243099393
+iCow.ch V3	source composition	KEGG to BiGG	1025	8079	0.12687213764079713
+iCow.ch V3	source composition	KEGG identifiers	1424	8079	0.17625943804926353
+iCow.ch V3	exact-ID concordance	Shared IDs	7936	8079	0.9822997895779181
+iCow.ch V3	exact-ID concordance	Exclusive IDs	143	8079	0.01770021042208194

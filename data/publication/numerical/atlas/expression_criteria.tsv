@@ -1,0 +1,10 @@
+criterion	rule
+Clean reads per library	≥10,000,000
+Aligned fraction per library	≥0.70
+Count library	Positive total counts
+Eligible context	At least 10 expression-eligible libraries. Median clean reads ≥10,000,000, mapping rate ≥0.60 and detected genes ≥10,000.
+High expression support	Median TMM-normalized CPM ≥2 and prevalence ≥0.75
+Absent expression support	Median CPM <0.1 and prevalence <0.20
+Uncertain expression support	Mapped expression meeting neither the high nor the absent rule
+Unknown expression support	No usable mapped expression evidence
+Detection for prevalence	CPM >0.1

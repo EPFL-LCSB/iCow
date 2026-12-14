@@ -1,0 +1,112 @@
+{
+  "cow_output": "iRedCow_14Aug2024_171909.mat",
+  "human_output": "redHUMAN_recon3_15Aug2024_152815.mat",
+  "cow_core_matches_original_output": {
+    "rxns": true,
+    "mets": true,
+    "genes": true,
+    "lb": true,
+    "ub": true,
+    "S": true
+  },
+  "reduction_property_differences": {
+    "GEMname": {
+      "cow": "iCowV22.mat",
+      "human": "GEM_Recon3_thermocurated_redHUMAN.mat"
+    },
+    "Organism": {
+      "cow": "iCow",
+      "human": "human"
+    },
+    "RedModelName": {
+      "cow": "iRedCow",
+      "human": "redHUMAN_recon3"
+    }
+  },
+  "cow_reduction_properties": {
+    "Organism": "iCow",
+    "GEMname": "iCowV22.mat",
+    "RedModelName": "iRedCow",
+    "SelectedSubsystems": [
+      "Glycolysis/gluconeogenesis",
+      "Citric acid cycle",
+      "Pentose phosphate pathway",
+      "Glutamate metabolism",
+      "ROS detoxification",
+      "Glycine, serine, alanine, and threonine metabolism",
+      "Urea cycle"
+    ],
+    "AddETCAsSubsystem": "yes",
+    "AddExtracellularSubsystem": "no",
+    "AerobicAnaerobic": "aerobic",
+    "ListForInorganicMets": "automatic",
+    "ListForCofactorPairs": "curated",
+    "ZeroZeroGEMbounds": "Original",
+    "case_filename": "case_Cow",
+    "L": 3,
+    "D": 1,
+    "startFromMin": "no",
+    "ThrowErrorOnDViolation": "error",
+    "OnlyConnectExclusiveMets": "no",
+    "ConnectIntracellularSubsystems": "yes",
+    "ApplyShortestDistanceOfSubsystems": "bothways",
+    "performREDGEMX": "no",
+    "NumOfConnections": "SminMetE",
+    "performLUMPGEM": "no",
+    "PercentOfmuMaxForLumping": 100,
+    "addGAM": "yes",
+    "PreventBBBuptake": "no",
+    "NumOfLumped": "OnePerBBB",
+    "AlignTransportsUsingMatFile": "yesautomatic",
+    "ImposeThermodynamics": "no",
+    "performPostProcessing": "no",
+    "TimeLimitForSolver": "yes",
+    "CplexParameters": "LCSBScaling",
+    "CPLEX_PATH": "x86-64_linux",
+    "thermo_data_PATH": "./DB_AlbertyUpdate",
+    "output_PATH": "./"
+  },
+  "human_reduction_properties": {
+    "Organism": "human",
+    "GEMname": "GEM_Recon3_thermocurated_redHUMAN.mat",
+    "RedModelName": "redHUMAN_recon3",
+    "SelectedSubsystems": [
+      "Glycolysis/gluconeogenesis",
+      "Citric acid cycle",
+      "Pentose phosphate pathway",
+      "Glutamate metabolism",
+      "ROS detoxification",
+      "Glycine, serine, alanine, and threonine metabolism",
+      "Urea cycle"
+    ],
+    "AddETCAsSubsystem": "yes",
+    "AddExtracellularSubsystem": "no",
+    "AerobicAnaerobic": "aerobic",
+    "ListForInorganicMets": "automatic",
+    "ListForCofactorPairs": "curated",
+    "ZeroZeroGEMbounds": "Original",
+    "case_filename": "case_Cow",
+    "L": 3,
+    "D": 1,
+    "startFromMin": "no",
+    "ThrowErrorOnDViolation": "error",
+    "OnlyConnectExclusiveMets": "no",
+    "ConnectIntracellularSubsystems": "yes",
+    "ApplyShortestDistanceOfSubsystems": "bothways",
+    "performREDGEMX": "no",
+    "NumOfConnections": "SminMetE",
+    "performLUMPGEM": "no",
+    "PercentOfmuMaxForLumping": 100,
+    "addGAM": "yes",
+    "PreventBBBuptake": "no",
+    "NumOfLumped": "OnePerBBB",
+    "AlignTransportsUsingMatFile": "yesautomatic",
+    "ImposeThermodynamics": "no",
+    "performPostProcessing": "no",
+    "TimeLimitForSolver": "yes",
+    "CplexParameters": "LCSBScaling",
+    "CPLEX_PATH": "x86-64_linux",
+    "thermo_data_PATH": "./DB_AlbertyUpdate",
+    "output_PATH": "./"
+  }
+}

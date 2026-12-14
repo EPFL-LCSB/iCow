@@ -1,0 +1,61 @@
+row_order	output_prefix	context	display_group
+1	pituitary	Pituitary	Neural and pituitary
+2	hypothalamus	Hypothalamus	Neural and pituitary
+3	brain	Brain	Neural and pituitary
+4	frontal_cortex	Frontal cortex	Neural and pituitary
+5	parietal_lobe	Parietal lobe	Neural and pituitary
+6	liver	Liver	Digestive, liver and kidney
+7	ruminal_epithelium	Ruminal epithelium	Digestive, liver and kidney
+8	ileum	Ileum	Digestive, liver and kidney
+9	jejunum	Jejunum	Digestive, liver and kidney
+10	rumen	Rumen	Digestive, liver and kidney
+11	rumen_papillae	Rumen papillae	Digestive, liver and kidney
+12	small_intestine	Small intestine	Digestive, liver and kidney
+13	kidney	Kidney	Digestive, liver and kidney
+14	jejunal_epithelium	Jejunal epithelium	Digestive, liver and kidney
+15	colon	Colon	Digestive, liver and kidney
+16	duodenum	Duodenum	Digestive, liver and kidney
+17	parotid_salivary_gland	Parotid salivary gland	Digestive, liver and kidney
+18	mandibular_salivary_gland	Mandibular salivary gland	Digestive, liver and kidney
+19	ileocecal_valve	Ileocecal valve	Digestive, liver and kidney
+20	blood	Blood	Blood and immune
+21	macrophage	Macrophage	Blood and immune
+22	lymph_node	Lymph node	Blood and immune
+23	leukocyte	Leukocyte	Blood and immune
+24	pharyngeal_tonsil	Pharyngeal tonsil	Blood and immune
+25	spleen	Spleen	Blood and immune
+26	pbmc	PBMC	Blood and immune
+27	peripheral_blood_leukocyte	Peripheral blood leukocyte	Blood and immune
+28	palatine_tonsil	Palatine tonsil	Blood and immune
+29	uterine_endometrium	Uterine endometrium	Reproductive and developmental
+30	embryo	Embryo	Reproductive and developmental
+31	testis_testis	Testis	Reproductive and developmental
+32	uterine_horn	Uterine horn	Reproductive and developmental
+33	uterine_cauruncle	Uterine caruncle	Reproductive and developmental
+34	ovary	Ovary	Reproductive and developmental
+35	conceptus	Conceptus	Reproductive and developmental
+36	cervix	Cervix	Reproductive and developmental
+37	corpus_luteum	Corpus luteum	Reproductive and developmental
+38	ampulla	Ampulla	Reproductive and developmental
+39	isthmus_epthelial_cell	Isthmus epithelial cell	Reproductive and developmental
+40	oocytes_granulosa_cells	Oocyte granulosa cells	Reproductive and developmental
+41	uterus	Uterus	Reproductive and developmental
+42	oocyte	Oocyte	Reproductive and developmental
+43	stem_cell	Stem cell	Reproductive and developmental
+44	extra_embryonic_tissue	Extra embryonic tissue	Reproductive and developmental
+45	chorion	Chorion	Reproductive and developmental
+46	esc	ESC	Reproductive and developmental
+47	isthmus	Isthmus	Reproductive and developmental
+48	oviduct	Oviduct	Reproductive and developmental
+49	muscle	Muscle	Muscle and heart
+50	heart	Heart	Muscle and heart
+51	fetal_muscle_fetal_muscle	Fetal muscle	Muscle and heart
+52	lung	Lung	Other contexts
+53	skin_fibroblast	Skin fibroblast	Other contexts
+54	nasal_pharynx	Nasal pharynx	Other contexts
+55	soft_palate	Soft palate	Other contexts
+56	adrenal	Adrenal	Other contexts
+57	mdbk_cell	MDBK cell	Other contexts
+58	skin	Skin	Other contexts
+59	ear	Ear	Other contexts
+60	trabecular_meshwork	Trabecular meshwork	Other contexts

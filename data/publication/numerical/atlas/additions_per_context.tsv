@@ -1,0 +1,61 @@
+output_prefix	context	display_group	rescue_reaction_count
+pituitary	Pituitary	Neural and pituitary	7
+hypothalamus	Hypothalamus	Neural and pituitary	7
+brain	Brain	Neural and pituitary	5
+frontal_cortex	Frontal cortex	Neural and pituitary	7
+parietal_lobe	Parietal lobe	Neural and pituitary	7
+liver	Liver	Digestive, liver and kidney	5
+ruminal_epithelium	Ruminal epithelium	Digestive, liver and kidney	17
+ileum	Ileum	Digestive, liver and kidney	3
+jejunum	Jejunum	Digestive, liver and kidney	3
+rumen	Rumen	Digestive, liver and kidney	16
+rumen_papillae	Rumen papillae	Digestive, liver and kidney	18
+small_intestine	Small intestine	Digestive, liver and kidney	3
+kidney	Kidney	Digestive, liver and kidney	4
+jejunal_epithelium	Jejunal epithelium	Digestive, liver and kidney	3
+colon	Colon	Digestive, liver and kidney	4
+duodenum	Duodenum	Digestive, liver and kidney	1
+parotid_salivary_gland	Parotid salivary gland	Digestive, liver and kidney	4
+mandibular_salivary_gland	Mandibular salivary gland	Digestive, liver and kidney	5
+ileocecal_valve	Ileocecal valve	Digestive, liver and kidney	3
+blood	Blood	Blood and immune	8
+macrophage	Macrophage	Blood and immune	13
+lymph_node	Lymph node	Blood and immune	7
+leukocyte	Leukocyte	Blood and immune	8
+pharyngeal_tonsil	Pharyngeal tonsil	Blood and immune	4
+spleen	Spleen	Blood and immune	9
+pbmc	PBMC	Blood and immune	10
+peripheral_blood_leukocyte	Peripheral blood leukocyte	Blood and immune	11
+palatine_tonsil	Palatine tonsil	Blood and immune	4
+uterine_endometrium	Uterine endometrium	Reproductive and developmental	3
+embryo	Embryo	Reproductive and developmental	10
+testis_testis	Testis	Reproductive and developmental	7
+uterine_horn	Uterine horn	Reproductive and developmental	2
+uterine_cauruncle	Uterine caruncle	Reproductive and developmental	3
+ovary	Ovary	Reproductive and developmental	9
+conceptus	Conceptus	Reproductive and developmental	8
+cervix	Cervix	Reproductive and developmental	4
+corpus_luteum	Corpus luteum	Reproductive and developmental	9
+ampulla	Ampulla	Reproductive and developmental	4
+isthmus_epthelial_cell	Isthmus epithelial cell	Reproductive and developmental	3
+oocytes_granulosa_cells	Oocyte granulosa cells	Reproductive and developmental	10
+uterus	Uterus	Reproductive and developmental	4
+oocyte	Oocyte	Reproductive and developmental	12
+stem_cell	Stem cell	Reproductive and developmental	6
+extra_embryonic_tissue	Extra embryonic tissue	Reproductive and developmental	8
+chorion	Chorion	Reproductive and developmental	7
+esc	ESC	Reproductive and developmental	9
+isthmus	Isthmus	Reproductive and developmental	4
+oviduct	Oviduct	Reproductive and developmental	3
+muscle	Muscle	Muscle and heart	9
+heart	Heart	Muscle and heart	6
+fetal_muscle_fetal_muscle	Fetal muscle	Muscle and heart	8
+lung	Lung	Other contexts	3
+skin_fibroblast	Skin fibroblast	Other contexts	5
+nasal_pharynx	Nasal pharynx	Other contexts	6
+soft_palate	Soft palate	Other contexts	6
+adrenal	Adrenal	Other contexts	5
+mdbk_cell	MDBK cell	Other contexts	5
+skin	Skin	Other contexts	5
+ear	Ear	Other contexts	6
+trabecular_meshwork	Trabecular meshwork	Other contexts	6

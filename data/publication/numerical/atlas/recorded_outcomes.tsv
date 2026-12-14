@@ -1,0 +1,959 @@
+output_prefix	context	task_id	task_name	layer	medium_id	objective_rxn_id	target_threshold	forced_input_rxns	missing_required_input_rxns	status	optimized_flux	expected_outcome	outcome	task_met
+pituitary	Pituitary	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.41389672122637	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.41389672122637	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+pituitary	Pituitary	BRAIN_BHB_ATP	Brain ketone utilisation	tissue	brain_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+pituitary	Pituitary	BRAIN_GLC_ATP	Brain glucose oxidation support	tissue	brain_medium	ATPM	1e-06	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+pituitary	Pituitary	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+pituitary	Pituitary	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+pituitary	Pituitary	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+hypothalamus	Hypothalamus	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.524681553868424	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.524681553868424	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.40816326530612	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+hypothalamus	Hypothalamus	BRAIN_BHB_ATP	Brain ketone utilisation	tissue	brain_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+hypothalamus	Hypothalamus	BRAIN_GLC_ATP	Brain glucose oxidation support	tissue	brain_medium	ATPM	1e-06	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+hypothalamus	Hypothalamus	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+hypothalamus	Hypothalamus	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+hypothalamus	Hypothalamus	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+brain	Brain	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+brain	Brain	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.119520653750365	pass	Feasible	True
+brain	Brain	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.119520653750365	pass	Feasible	True
+brain	Brain	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+brain	Brain	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+brain	Brain	BRAIN_BHB_ATP	Brain ketone utilisation	tissue	brain_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+brain	Brain	BRAIN_GLC_ATP	Brain glucose oxidation support	tissue	brain_medium	ATPM	1e-06	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+brain	Brain	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+brain	Brain	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+brain	Brain	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+frontal_cortex	Frontal cortex	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.508943551502213	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.5089435515022	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.40816326530612	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	BRAIN_BHB_ATP	Brain ketone utilisation	tissue	brain_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	BRAIN_GLC_ATP	Brain glucose oxidation support	tissue	brain_medium	ATPM	1e-06	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+frontal_cortex	Frontal cortex	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+frontal_cortex	Frontal cortex	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+frontal_cortex	Frontal cortex	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+parietal_lobe	Parietal lobe	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.524681553868438	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.524681553868438	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	BRAIN_BHB_ATP	Brain ketone utilisation	tissue	brain_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	BRAIN_GLC_ATP	Brain glucose oxidation support	tissue	brain_medium	ATPM	1e-06	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+parietal_lobe	Parietal lobe	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+parietal_lobe	Parietal lobe	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+parietal_lobe	Parietal lobe	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+liver	Liver	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+liver	Liver	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	16.096451969003517	pass	Feasible	True
+liver	Liver	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	16.096451969003517	pass	Feasible	True
+liver	Liver	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+liver	Liver	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+liver	Liver	LIV_BILE_CHOLATE	Bile/cholate export	tissue	liver_portal_medium	EX_cholate_e	0.001			optimal	13.333333333333332	pass	Feasible	True
+liver	Liver	LIV_FAO_HDCA	Palmitate beta-oxidation	tissue	fao_medium	ATPM	1e-06	EX_hdca_e;EX_crn_e		optimal	50.0	pass	Feasible	True
+liver	Liver	LIV_GLYCOGEN_SYNTH	Glycogen synthesis	tissue	liver_portal_medium	GLGNS1	1e-06			optimal	30.0	pass	Feasible	True
+liver	Liver	LIV_GNG_ALA	Alanine gluconeogenesis	tissue	liver_alanine_medium	EX_glc_D_e	0.001	EX_ala_L_e		optimal	19.999999999999986	pass	Feasible	True
+liver	Liver	LIV_GNG_LAC	Lactate gluconeogenesis	tissue	liver_lactate_medium	EX_glc_D_e	0.001	EX_lac_L_e		optimal	20.0	pass	Feasible	True
+liver	Liver	LIV_GNG_PPA	Propionate-driven gluconeogenesis	tissue	liver_propionate_medium	EX_glc_D_e	0.001	EX_ppa_e		optimal	20.0	pass	Feasible	True
+liver	Liver	LIV_KETOGENESIS_ACAC	Ketogenesis to acetoacetate	tissue	fao_medium	EX_acac_e	0.001	EX_hdca_e		optimal	50.0	pass	Feasible	True
+liver	Liver	LIV_UREA	Hepatic ammonia detoxification / urea cycle	tissue	liver_urea_medium	EX_urea_e	0.001	EX_nh4_e;EX_hco3_e;EX_asp_L_e		optimal	20.0	pass	Feasible	True
+liver	Liver	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+liver	Liver	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.477573606049587	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.477573606049603	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	RUM_ACETATE_ATP	Rumen epithelial acetate oxidation	tissue	forestomach_medium	ATPM	1e-06	EX_ac_e		optimal	50.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	RUM_BUT_ACAC	Butyrate ketogenesis to acetoacetate	tissue	forestomach_medium	EX_acac_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	RUM_BUT_BHB	Butyrate ketogenesis to BHB	tissue	forestomach_medium	EX_bhb_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+ruminal_epithelium	Ruminal epithelium	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ruminal_epithelium	Ruminal epithelium	NEG_HOST_FERMENTATION_ACETATE	Host cellulose fermentation to acetate should fail	negative	negative_minimal_medium	EX_ac_e	1e-06		EX_cellulose_e	missing_required_input_rxn		fail	Required input absent	True
+ruminal_epithelium	Ruminal epithelium	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ruminal_epithelium	Ruminal epithelium	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+ileum	Ileum	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.951555455533953	pass	Feasible	True
+ileum	Ileum	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.951555455533953	pass	Feasible	True
+ileum	Ileum	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+ileum	Ileum	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ileum	Ileum	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+ileum	Ileum	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+ileum	Ileum	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ileum	Ileum	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ileum	Ileum	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+jejunum	Jejunum	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.833434537315947	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.83343453731597	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+jejunum	Jejunum	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+jejunum	Jejunum	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+jejunum	Jejunum	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+jejunum	Jejunum	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+jejunum	Jejunum	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+rumen	Rumen	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.783134167939675	pass	Feasible	True
+rumen	Rumen	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.783134167939652	pass	Feasible	True
+rumen	Rumen	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+rumen	Rumen	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+rumen	Rumen	RUM_ACETATE_ATP	Rumen epithelial acetate oxidation	tissue	forestomach_medium	ATPM	1e-06	EX_ac_e		optimal	50.0	pass	Feasible	True
+rumen	Rumen	RUM_BUT_ACAC	Butyrate ketogenesis to acetoacetate	tissue	forestomach_medium	EX_acac_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+rumen	Rumen	RUM_BUT_BHB	Butyrate ketogenesis to BHB	tissue	forestomach_medium	EX_bhb_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+rumen	Rumen	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+rumen	Rumen	NEG_HOST_FERMENTATION_ACETATE	Host cellulose fermentation to acetate should fail	negative	negative_minimal_medium	EX_ac_e	1e-06		EX_cellulose_e	missing_required_input_rxn		fail	Required input absent	True
+rumen	Rumen	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+rumen	Rumen	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+rumen_papillae	Rumen papillae	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.477573606049607	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.477573606049601	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	RUM_ACETATE_ATP	Rumen epithelial acetate oxidation	tissue	forestomach_medium	ATPM	1e-06	EX_ac_e		optimal	50.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	RUM_BUT_ACAC	Butyrate ketogenesis to acetoacetate	tissue	forestomach_medium	EX_acac_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	RUM_BUT_BHB	Butyrate ketogenesis to BHB	tissue	forestomach_medium	EX_bhb_e	0.001	EX_but_e		optimal	50.0	pass	Feasible	True
+rumen_papillae	Rumen papillae	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+rumen_papillae	Rumen papillae	NEG_HOST_FERMENTATION_ACETATE	Host cellulose fermentation to acetate should fail	negative	negative_minimal_medium	EX_ac_e	1e-06		EX_cellulose_e	missing_required_input_rxn		fail	Required input absent	True
+rumen_papillae	Rumen papillae	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+rumen_papillae	Rumen papillae	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+small_intestine	Small intestine	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.322519003790726	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.322519003790726	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+small_intestine	Small intestine	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+small_intestine	Small intestine	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+small_intestine	Small intestine	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+small_intestine	Small intestine	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+small_intestine	Small intestine	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+kidney	Kidney	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.135032974762424	pass	Feasible	True
+kidney	Kidney	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.135032974762424	pass	Feasible	True
+kidney	Kidney	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+kidney	Kidney	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+kidney	Kidney	KID_BHB_ATP	Renal ketone utilisation	tissue	kidney_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+kidney	Kidney	KID_GNG_LAC	Renal lactate gluconeogenesis	tissue	kidney_medium	EX_glc_D_e	0.001	EX_lac_L_e		optimal	20.0	pass	Feasible	True
+kidney	Kidney	KID_NH4	Renal ammoniagenesis	tissue	kidney_medium	EX_nh4_e	0.001	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+kidney	Kidney	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+kidney	Kidney	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+kidney	Kidney	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.627291316848945	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.627291316848945	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+jejunal_epithelium	Jejunal epithelium	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+jejunal_epithelium	Jejunal epithelium	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+jejunal_epithelium	Jejunal epithelium	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+colon	Colon	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+colon	Colon	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.54747148120773	pass	Feasible	True
+colon	Colon	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.54747148120773	pass	Feasible	True
+colon	Colon	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	6.711409395973154	pass	Feasible	True
+colon	Colon	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+colon	Colon	COL_BUT_ATP	Colonocyte butyrate oxidation	tissue	intestinal_medium	ATPM	1e-06	EX_but_e		optimal	50.0	pass	Feasible	True
+colon	Colon	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+colon	Colon	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+colon	Colon	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+colon	Colon	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+colon	Colon	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+duodenum	Duodenum	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.637946388652798	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.637946388652738	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+duodenum	Duodenum	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+duodenum	Duodenum	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+duodenum	Duodenum	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+duodenum	Duodenum	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+duodenum	Duodenum	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	16.107858218631893	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	16.10785821863128	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061225	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+parotid_salivary_gland	Parotid salivary gland	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+parotid_salivary_gland	Parotid salivary gland	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+parotid_salivary_gland	Parotid salivary gland	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	16.107858218631954	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	16.107858218632277	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+mandibular_salivary_gland	Mandibular salivary gland	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+mandibular_salivary_gland	Mandibular salivary gland	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+mandibular_salivary_gland	Mandibular salivary gland	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+ileocecal_valve	Ileocecal valve	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.674493986692049	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.674493986692065	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	INT_CITR	Intestinal citrulline synthesis	tissue	intestinal_medium	EX_citr_L_e	0.001	EX_gln_L_e		optimal	20.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	INT_GLN_ATP	Intestinal glutamine oxidation support	tissue	intestinal_medium	ATPM	1e-06	EX_gln_L_e		optimal	50.0	pass	Feasible	True
+ileocecal_valve	Ileocecal valve	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ileocecal_valve	Ileocecal valve	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ileocecal_valve	Ileocecal valve	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+blood	Blood	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+blood	Blood	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.400243249725438	pass	Feasible	True
+blood	Blood	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.400243249725479	pass	Feasible	True
+blood	Blood	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+blood	Blood	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+blood	Blood	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.171994842591338	pass	Feasible	True
+blood	Blood	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+blood	Blood	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+blood	Blood	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+blood	Blood	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+macrophage	Macrophage	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	9.4526358638024	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	9.452635863802392	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+macrophage	Macrophage	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	4.885623434595864	pass	Feasible	True
+macrophage	Macrophage	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+macrophage	Macrophage	MAC_CITR	Arginine to citrulline	tissue	immune_medium	EX_citr_L_e	0.001	EX_arg_L_e		optimal	10.0	pass	Feasible	True
+macrophage	Macrophage	MAC_NO	Arginine to nitric oxide	tissue	immune_medium	EX_no_e	0.001	EX_arg_L_e		optimal	10.0	pass	Feasible	True
+macrophage	Macrophage	MAC_ORN_POLYAMINE	Arginine/ornithine repair metabolism	tissue	immune_medium	ORNDC	1e-06	EX_arg_L_e		optimal	20.0	pass	Feasible	True
+macrophage	Macrophage	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+macrophage	Macrophage	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+macrophage	Macrophage	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+lymph_node	Lymph node	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.468383334147354	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.468383334147354	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.40816326530613	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+lymph_node	Lymph node	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.651088922103114	pass	Feasible	True
+lymph_node	Lymph node	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+lymph_node	Lymph node	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+lymph_node	Lymph node	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+lymph_node	Lymph node	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+leukocyte	Leukocyte	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.32534579294513	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.325345792945143	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+leukocyte	Leukocyte	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.313695764661355	pass	Feasible	True
+leukocyte	Leukocyte	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+leukocyte	Leukocyte	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+leukocyte	Leukocyte	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+leukocyte	Leukocyte	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.47292385591498	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.47292385591498	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	6.711409395973154	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	6.796925206974865	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+pharyngeal_tonsil	Pharyngeal tonsil	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+pharyngeal_tonsil	Pharyngeal tonsil	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+pharyngeal_tonsil	Pharyngeal tonsil	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+spleen	Spleen	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.303249524126832	pass	Feasible	True
+spleen	Spleen	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.157888557756154	pass	Feasible	True
+spleen	Spleen	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.304568527918782	pass	Feasible	True
+spleen	Spleen	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+spleen	Spleen	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.648685912736334	pass	Feasible	True
+spleen	Spleen	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+spleen	Spleen	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+spleen	Spleen	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+spleen	Spleen	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+pbmc	PBMC	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.80084439148107	pass	Feasible	True
+pbmc	PBMC	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.80084439148106	pass	Feasible	True
+pbmc	PBMC	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.304568527918782	pass	Feasible	True
+pbmc	PBMC	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+pbmc	PBMC	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.5317636776032515	pass	Feasible	True
+pbmc	PBMC	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+pbmc	PBMC	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+pbmc	PBMC	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+pbmc	PBMC	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.854803335831352	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.854803335831352	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	5.71766474597576	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+peripheral_blood_leukocyte	Peripheral blood leukocyte	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+palatine_tonsil	Palatine tonsil	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.833262941831522	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.833262941831507	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	IMM_ARG_GLN_BIOMASS	Arginine/glutamine supported biomass	tissue	immune_medium	biomass	0.001	EX_arg_L_e;EX_gln_L_e		optimal	7.651088922103113	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	IMM_LACTATE_EXPORT	Immune glycolytic lactate export	tissue	immune_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+palatine_tonsil	Palatine tonsil	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+palatine_tonsil	Palatine tonsil	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+palatine_tonsil	Palatine tonsil	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+uterine_endometrium	Uterine endometrium	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.233354769623102	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.233354769623102	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_endometrium	Uterine endometrium	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+uterine_endometrium	Uterine endometrium	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterine_endometrium	Uterine endometrium	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+embryo	Embryo	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	7.252373423126856	pass	Feasible	True
+embryo	Embryo	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	7.2523734231268575	pass	Feasible	True
+embryo	Embryo	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+embryo	Embryo	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	60.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+embryo	Embryo	PREG_FRUCTOSE	Pregnancy/conceptus fructose production	tissue	pregnancy_medium	EX_fru_e	0.001	EX_glc_D_e		optimal	40.0	pass	Feasible	True
+embryo	Embryo	PREG_STEROID	Pregnancy steroid support	tissue	pregnancy_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+embryo	Embryo	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+embryo	Embryo	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+embryo	Embryo	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+testis_testis	Testis	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.739327678582875	pass	Feasible	True
+testis_testis	Testis	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.739327678582875	pass	Feasible	True
+testis_testis	Testis	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+testis_testis	Testis	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+testis_testis	Testis	TES_TESTOSTERONE	Testis testosterone production	tissue	steroid_medium	EX_tststerone_e	0.001	EX_chsterol_e		optimal	5.0	pass	Feasible	True
+testis_testis	Testis	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+testis_testis	Testis	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+testis_testis	Testis	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterine_horn	Uterine horn	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.3886078355597	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.388607835559728	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.40816326530603	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+uterine_horn	Uterine horn	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_horn	Uterine horn	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_horn	Uterine horn	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+uterine_horn	Uterine horn	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterine_horn	Uterine horn	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.568694798397187	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.568694798397221	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.304568527918782	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterine_cauruncle	Uterine caruncle	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+uterine_cauruncle	Uterine caruncle	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterine_cauruncle	Uterine caruncle	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+ovary	Ovary	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.08731826024703	pass	Feasible	True
+ovary	Ovary	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	11.91632525068905	pass	Feasible	True
+ovary	Ovary	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+ovary	Ovary	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ovary	Ovary	OVR_ESTRADIOL	Ovarian estradiol production	tissue	steroid_medium	EX_estradiol_e	0.001	EX_chsterol_e		optimal	3.333333333333333	pass	Feasible	True
+ovary	Ovary	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ovary	Ovary	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ovary	Ovary	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+conceptus	Conceptus	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	10.456715773634215	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	10.456715773634215	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+conceptus	Conceptus	PREG_FRUCTOSE	Pregnancy/conceptus fructose production	tissue	pregnancy_medium	EX_fru_e	0.001	EX_glc_D_e		optimal	40.0	pass	Feasible	True
+conceptus	Conceptus	PREG_STEROID	Pregnancy steroid support	tissue	pregnancy_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+conceptus	Conceptus	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+conceptus	Conceptus	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+conceptus	Conceptus	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+cervix	Cervix	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.639162670641694	pass	Feasible	True
+cervix	Cervix	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.639162670641722	pass	Feasible	True
+cervix	Cervix	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.304568527918782	pass	Feasible	True
+cervix	Cervix	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+cervix	Cervix	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+cervix	Cervix	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+cervix	Cervix	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+cervix	Cervix	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+cervix	Cervix	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+corpus_luteum	Corpus luteum	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.423967330885192	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.179040420605425	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	CL_PROGESTERONE	Corpus luteum progesterone production	tissue	steroid_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+corpus_luteum	Corpus luteum	OVR_ESTRADIOL	Ovarian estradiol production	tissue	steroid_medium	EX_estradiol_e	0.001	EX_chsterol_e		optimal	3.333333333333333	pass	Feasible	True
+corpus_luteum	Corpus luteum	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+corpus_luteum	Corpus luteum	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+corpus_luteum	Corpus luteum	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+ampulla	Ampulla	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.34982671012855	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.349826710128536	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265307167	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ampulla	Ampulla	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+ampulla	Ampulla	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+ampulla	Ampulla	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ampulla	Ampulla	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ampulla	Ampulla	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.114449900828811	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.114449900828811	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+isthmus_epthelial_cell	Isthmus epithelial cell	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+isthmus_epthelial_cell	Isthmus epithelial cell	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+isthmus_epthelial_cell	Isthmus epithelial cell	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.659814827039233	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.659814827039241	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	OVR_ESTRADIOL	Ovarian estradiol production	tissue	steroid_medium	EX_estradiol_e	0.001	EX_chsterol_e		optimal	3.333333333333333	pass	Feasible	True
+oocytes_granulosa_cells	Oocyte granulosa cells	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+oocytes_granulosa_cells	Oocyte granulosa cells	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+oocytes_granulosa_cells	Oocyte granulosa cells	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterus	Uterus	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.6765149258138	pass	Feasible	True
+uterus	Uterus	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.67651492581379	pass	Feasible	True
+uterus	Uterus	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.304568527918782	pass	Feasible	True
+uterus	Uterus	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+uterus	Uterus	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterus	Uterus	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+uterus	Uterus	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+uterus	Uterus	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+uterus	Uterus	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+oocyte	Oocyte	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	9.089533691926679	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	9.08953369192669	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	13.422818791946309	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+oocyte	Oocyte	OVR_ESTRADIOL	Ovarian estradiol production	tissue	steroid_medium	EX_estradiol_e	0.001	EX_chsterol_e		optimal	2.8571428571428568	pass	Feasible	True
+oocyte	Oocyte	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+oocyte	Oocyte	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+oocyte	Oocyte	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+stem_cell	Stem cell	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.421147513887158	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.421147513887158	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061224	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+stem_cell	Stem cell	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+stem_cell	Stem cell	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+stem_cell	Stem cell	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	11.893590602068352	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	11.893590602068377	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	PREG_FRUCTOSE	Pregnancy/conceptus fructose production	tissue	pregnancy_medium	EX_fru_e	0.001	EX_glc_D_e		optimal	40.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	PREG_STEROID	Pregnancy steroid support	tissue	pregnancy_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+extra_embryonic_tissue	Extra embryonic tissue	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+extra_embryonic_tissue	Extra embryonic tissue	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+extra_embryonic_tissue	Extra embryonic tissue	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+chorion	Chorion	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	11.975058566359086	pass	Feasible	True
+chorion	Chorion	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	11.975058566359076	pass	Feasible	True
+chorion	Chorion	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265305575	pass	Feasible	True
+chorion	Chorion	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+chorion	Chorion	PREG_FRUCTOSE	Pregnancy/conceptus fructose production	tissue	pregnancy_medium	EX_fru_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+chorion	Chorion	PREG_STEROID	Pregnancy steroid support	tissue	pregnancy_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+chorion	Chorion	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+chorion	Chorion	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+chorion	Chorion	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+esc	ESC	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+esc	ESC	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.071788567586088	pass	Feasible	True
+esc	ESC	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.071788567586088	pass	Feasible	True
+esc	ESC	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+esc	ESC	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+esc	ESC	PREG_FRUCTOSE	Pregnancy/conceptus fructose production	tissue	pregnancy_medium	EX_fru_e	0.001	EX_glc_D_e		optimal	40.0	pass	Feasible	True
+esc	ESC	PREG_STEROID	Pregnancy steroid support	tissue	pregnancy_medium	EX_prgstrn_e	0.001	EX_chsterol_e		optimal	10.0	pass	Feasible	True
+esc	ESC	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+esc	ESC	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+esc	ESC	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+isthmus	Isthmus	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.502248105358508	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.502248105358477	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.40816326530612	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+isthmus	Isthmus	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+isthmus	Isthmus	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+isthmus	Isthmus	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+isthmus	Isthmus	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+isthmus	Isthmus	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+oviduct	Oviduct	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.03533258709956	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.03533258709956	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+oviduct	Oviduct	UTE_PGE2	Prostaglandin E2 production/export	tissue	uterus_medium	EX_prostge2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+oviduct	Oviduct	UTE_PGF2	Prostaglandin F2alpha production/export	tissue	uterus_medium	EX_prostgf2_e	0.001	EX_arachd_e		optimal	10.0	pass	Feasible	True
+oviduct	Oviduct	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+oviduct	Oviduct	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+oviduct	Oviduct	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+muscle	Muscle	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	11.421172089525815	pass	Feasible	True
+muscle	Muscle	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	11.421172089525815	pass	Feasible	True
+muscle	Muscle	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+muscle	Muscle	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	60.0	pass	Feasible	True
+muscle	Muscle	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	59.99999999999996	pass	Feasible	True
+muscle	Muscle	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+muscle	Muscle	MUS_FAO_HDCA	Muscle fatty-acid oxidation	tissue	fao_medium	ATPM	1e-06	EX_hdca_e;EX_crn_e		optimal	50.0	pass	Feasible	True
+muscle	Muscle	MUS_GLYCOGEN_MOB	Glycogen mobilisation	tissue	muscle_medium	GLPASE1	1e-06			optimal	12.5	pass	Feasible	True
+muscle	Muscle	MUS_GLYCOGEN_SYNTH	Glycogen synthesis	tissue	muscle_medium	GLGNS1	1e-06			optimal	12.5	pass	Feasible	True
+muscle	Muscle	MUS_LACTATE_EXPORT	Glycolytic lactate export	tissue	muscle_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+muscle	Muscle	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+muscle	Muscle	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+muscle	Muscle	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+heart	Heart	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+heart	Heart	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.762840301433434	pass	Feasible	True
+heart	Heart	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.762840301433434	pass	Feasible	True
+heart	Heart	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+heart	Heart	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+heart	Heart	HEART_BHB_ATP	Heart ketone utilisation	tissue	fao_medium	ATPM	1e-06	EX_bhb_e		optimal	50.0	pass	Feasible	True
+heart	Heart	HEART_FAO	Heart fatty-acid oxidation	tissue	fao_medium	ATPM	1e-06	EX_hdca_e;EX_crn_e		optimal	50.0	pass	Feasible	True
+heart	Heart	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+heart	Heart	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+heart	Heart	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	16.107858218631932	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	16.107858218631897	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061224	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	MUS_FAO_HDCA	Muscle fatty-acid oxidation	tissue	fao_medium	ATPM	1e-06	EX_hdca_e;EX_crn_e		optimal	50.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	MUS_GLYCOGEN_MOB	Glycogen mobilisation	tissue	muscle_medium	GLPASE1	1e-06			optimal	12.5	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	MUS_GLYCOGEN_SYNTH	Glycogen synthesis	tissue	muscle_medium	GLGNS1	1e-06			optimal	12.5	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	MUS_LACTATE_EXPORT	Glycolytic lactate export	tissue	muscle_medium	EX_lac_L_e	0.001	EX_glc_D_e		optimal	50.0	pass	Feasible	True
+fetal_muscle_fetal_muscle	Fetal muscle	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+fetal_muscle_fetal_muscle	Fetal muscle	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+fetal_muscle_fetal_muscle	Fetal muscle	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+lung	Lung	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+lung	Lung	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.253990443625366	pass	Feasible	True
+lung	Lung	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.253990443625382	pass	Feasible	True
+lung	Lung	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306126	pass	Feasible	True
+lung	Lung	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+lung	Lung	LUNG_PCHOL_EXPORT	Lung surfactant phosphatidylcholine support	tissue	lung_medium	EX_pchol_hs_e	0.001	EX_chol_e;EX_hdca_e		optimal	12.5	pass	Feasible	True
+lung	Lung	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+lung	Lung	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+lung	Lung	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+skin_fibroblast	Skin fibroblast	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	13.756231411955449	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	13.756231411955442	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061226	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	SKIN_PCHOL_LIPID	Skin epithelial lipid/phosphatidylcholine support	tissue	global_viability_medium	EX_pchol_hs_e	0.001	EX_chol_e;EX_hdca_e		optimal	13.75	pass	Feasible	True
+skin_fibroblast	Skin fibroblast	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+skin_fibroblast	Skin fibroblast	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+skin_fibroblast	Skin fibroblast	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+nasal_pharynx	Nasal pharynx	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.962156074844911	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.9621560748449	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+nasal_pharynx	Nasal pharynx	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+nasal_pharynx	Nasal pharynx	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+nasal_pharynx	Nasal pharynx	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+soft_palate	Soft palate	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	12.938549131077412	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	12.938549131077412	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061224	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+soft_palate	Soft palate	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+soft_palate	Soft palate	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+soft_palate	Soft palate	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+adrenal	Adrenal	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.527467750008446	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.527467750008446	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	20.408163265306122	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+adrenal	Adrenal	ADR_ALDOSTERONE	Adrenal aldosterone production	tissue	steroid_medium	EX_aldstrn_e	0.001	EX_chsterol_e		optimal	4.0	pass	Feasible	True
+adrenal	Adrenal	ADR_CORTISOL	Adrenal cortisol production	tissue	steroid_medium	EX_crtsl_e	0.001	EX_chsterol_e		optimal	4.0	pass	Feasible	True
+adrenal	Adrenal	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+adrenal	Adrenal	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+adrenal	Adrenal	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+mdbk_cell	MDBK cell	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.069230186032785	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.069230186032785	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.81632653061224	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+mdbk_cell	MDBK cell	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+mdbk_cell	MDBK cell	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+mdbk_cell	MDBK cell	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+skin	Skin	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+skin	Skin	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	14.038770866157225	pass	Feasible	True
+skin	Skin	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	14.038770866157225	pass	Feasible	True
+skin	Skin	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+skin	Skin	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+skin	Skin	SKIN_PCHOL_LIPID	Skin epithelial lipid/phosphatidylcholine support	tissue	global_viability_medium	EX_pchol_hs_e	0.001	EX_chol_e;EX_hdca_e		optimal	13.75	pass	Feasible	True
+skin	Skin	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+skin	Skin	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+skin	Skin	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			optimal	0.0	fail	Below threshold	True
+ear	Ear	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+ear	Ear	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	16.107858218632238	pass	Feasible	True
+ear	Ear	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	16.107858218631872	pass	Feasible	True
+ear	Ear	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+ear	Ear	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+ear	Ear	SKIN_PCHOL_LIPID	Skin epithelial lipid/phosphatidylcholine support	tissue	global_viability_medium	EX_pchol_hs_e	0.001	EX_chol_e;EX_hdca_e		optimal	13.75	pass	Feasible	True
+ear	Ear	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+ear	Ear	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+ear	Ear	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_ATPM	Aerobic ATP maintenance	global	global_viability_medium	ATPM	1.07			optimal	50.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_BIOMASS	Biomass/precursor synthesis	global	global_viability_medium	biomass	0.001			optimal	15.23217698539474	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_CTP_REPHOS	CTP maintenance	global	global_viability_medium	NTP5	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_DTTP_REPHOS	dTTP maintenance	global	global_viability_medium	NTP9	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_EAA_BIOMASS	Essential amino-acid uptake supports biomass	global	global_viability_medium	biomass	0.001	EX_his_L_e;EX_ile_L_e;EX_leu_L_e;EX_lys_L_e;EX_met_L_e;EX_phe_L_e;EX_thr_L_e;EX_trp_L_e;EX_val_L_e		optimal	15.23217698539474	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_GTP_REPHOS	GTP maintenance	global	global_viability_medium	NTP3	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_OXPHOS	Mitochondrial respiratory-chain continuity	global	global_viability_medium	CYOOm3i	1e-06			optimal	40.816326530612244	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_PCHOL_SYNTH	Phosphatidylcholine synthesis	global	global_viability_medium	CEPTC	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_PPP_G6PDH	PPP NADPH support G6PDH	global	global_viability_medium	G6PDH2r	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_PPP_GND	PPP oxidative decarboxylation	global	global_viability_medium	GND	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	GLOBAL_UTP_REPHOS	UTP maintenance	global	global_viability_medium	NTP7	1e-06			optimal	100.0	pass	Feasible	True
+trabecular_meshwork	Trabecular meshwork	NEG_EXTRAHEPATIC_BILE	Extrahepatic cholate secretion should fail	negative	negative_minimal_medium	EX_cholate_e	1e-06			optimal	0.0	fail	Below threshold	True
+trabecular_meshwork	Trabecular meshwork	NEG_METHANOGENESIS	Host methanogenesis should fail	negative	negative_minimal_medium	EX_ch4_e	1e-06			missing_target_rxn		fail	Target absent	True
+trabecular_meshwork	Trabecular meshwork	NEG_NONMAMMARY_LACTOSE	Non-mammary lactose secretion should fail	negative	negative_minimal_medium	EX_lcts_e	1e-06			missing_target_rxn		fail	Target absent	True

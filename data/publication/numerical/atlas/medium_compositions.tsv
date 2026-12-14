@@ -1,0 +1,691 @@
+medium_id	exchange_rxn_id	rxn_name	lower_bound	upper_bound	component_role	rationale
+adipose_medium	EX_ac_e	Exchange of Acetate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_ca2_e	Calcium	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_cl_e	Chloride	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_crn_e	Exchange of L-Carnitine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_glyc_e	Exchange of Glycerol	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_h_e	Exchange of Proton	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_lac_L_e	Exchange of L-Lactate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_mg2_e	Magnesium	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+adipose_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	adipose_input	Adipose lipogenesis/lipid handling medium.
+brain_medium	EX_acac_e	Exchange of Acetoacetate	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_bhb_e	Transport of (R)-3-Hydroxybutanoate  via H+ Symport	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_ca2_e	Calcium	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_cl_e	Chloride	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_h_e	Exchange of Proton	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_mg2_e	Magnesium	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+brain_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	brain_input	Brain/neuroendocrine energy medium.
+fao_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_ca2_e	Calcium	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_cl_e	Chloride	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_crn_e	Exchange of L-Carnitine	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_h_e	Exchange of Proton	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_mg2_e	Magnesium	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+fao_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	fatty_acid_input	Palmitate/carnitine fatty-acid oxidation medium.
+forestomach_medium	EX_ac_e	Exchange of Acetate	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_acac_e	Exchange of Acetoacetate	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_bhb_e	Transport of (R)-3-Hydroxybutanoate  via H+ Symport	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_but_e	Exchange of Butyrate (N-C4:0)	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_ca2_e	Calcium	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_cl_e	Chloride	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_h_e	Exchange of Proton	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_mg2_e	Magnesium	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_ppa_e	Exchange of Propionate	-20.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+forestomach_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	forestomach_input	Ruminant forestomach VFA medium.
+global_viability_medium	EX_ac_e	Exchange of Acetate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_acac_e	Exchange of Acetoacetate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_arachd_e	Exchange of Nc20:4	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_bhb_e	Transport of (R)-3-Hydroxybutanoate  via H+ Symport	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_but_e	Exchange of Butyrate (N-C4:0)	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_ca2_e	Calcium	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_cl_e	Chloride	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_crn_e	Exchange of L-Carnitine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_glyc_e	Exchange of Glycerol	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_h_e	Exchange of Proton	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_mg2_e	Magnesium	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	global_input	Generic medium for required global tasks.
+global_viability_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	global_input	Generic medium for required global tasks.
+immune_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_ca2_e	Calcium	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_cl_e	Chloride	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_h_e	Exchange of Proton	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_mg2_e	Magnesium	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+immune_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	immune_input	Immune-cell energy and arginine medium.
+intestinal_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_but_e	Exchange of Butyrate (N-C4:0)	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_ca2_e	Calcium	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_cl_e	Chloride	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_h_e	Exchange of Proton	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_mg2_e	Magnesium	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+intestinal_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	intestinal_input	Intestinal substrate medium.
+kidney_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_bhb_e	Transport of (R)-3-Hydroxybutanoate  via H+ Symport	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_ca2_e	Calcium	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_cl_e	Chloride	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_h_e	Exchange of Proton	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_lac_L_e	Exchange of L-Lactate	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_mg2_e	Magnesium	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+kidney_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	kidney_input	Renal gluconeogenesis/ammoniagenesis medium.
+liver_alanine_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_ca2_e	Calcium	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_cl_e	Chloride	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_h_e	Exchange of Proton	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_mg2_e	Magnesium	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_alanine_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	liver_gng_input	Alanine gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_ca2_e	Calcium	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_cl_e	Chloride	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_h_e	Exchange of Proton	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_lac_L_e	Exchange of L-Lactate	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_mg2_e	Magnesium	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_lactate_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	liver_gng_input	Lactate gluconeogenesis medium; no glucose uptake.
+liver_portal_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_ca2_e	Calcium	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_cl_e	Chloride	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_crn_e	Exchange of L-Carnitine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_h_e	Exchange of Proton	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_lac_L_e	Exchange of L-Lactate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_mg2_e	Magnesium	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_ppa_e	Exchange of Propionate	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_portal_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	liver_input	Portal-hepatic medium.
+liver_propionate_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_ca2_e	Calcium	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_cl_e	Chloride	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_h_e	Exchange of Proton	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_mg2_e	Magnesium	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_ppa_e	Exchange of Propionate	-20.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_propionate_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	liver_gng_input	Propionate gluconeogenesis medium; no glucose uptake.
+liver_urea_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_ca2_e	Calcium	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_cl_e	Chloride	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_h_e	Exchange of Proton	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_mg2_e	Magnesium	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	liver_urea_input	Urea-cycle medium.
+liver_urea_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	liver_urea_input	Urea-cycle medium.
+lung_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_arachd_e	Exchange of Nc20:4	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_ca2_e	Calcium	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_cl_e	Chloride	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_h_e	Exchange of Proton	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_mg2_e	Magnesium	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+lung_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	lung_input	Lung surfactant/phospholipid medium.
+muscle_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_ca2_e	Calcium	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_cl_e	Chloride	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_crn_e	Exchange of L-Carnitine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_h_e	Exchange of Proton	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_hdca_e	Exchange of Hexadecanoate (N-C16:0)	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_lac_L_e	Exchange of L-Lactate	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_mg2_e	Magnesium	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	muscle_input	Muscle energy medium.
+muscle_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	muscle_input	Muscle energy medium.
+negative_minimal_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_ca2_e	Calcium	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_cl_e	Chloride	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_h_e	Exchange of Proton	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_mg2_e	Magnesium	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+negative_minimal_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	negative_control_input	Minimal medium for negative tasks; excludes the forbidden product substrate.
+pregnancy_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_ca2_e	Calcium	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_cl_e	Chloride	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_h_e	Exchange of Proton	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_mg2_e	Magnesium	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_sbt_D_e	Exchange of D-Sorbitol	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+pregnancy_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	pregnancy_input	Placenta/conceptus/embryo medium.
+steroid_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_ca2_e	Calcium	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_cl_e	Chloride	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_h_e	Exchange of Proton	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_mg2_e	Magnesium	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+steroid_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	steroid_input	Steroidogenesis medium.
+uterus_medium	EX_ala_L_e	Exchange of L-Alanine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_arachd_e	Exchange of Nc20:4	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_arg_L_e	Exchange of L-Arginine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_asn_L_e	Exchange of L-Asparagine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_asp_L_e	Exchange of L-Aspartate	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_btn_e	Exchange of Biotin	-1.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_ca2_e	Calcium	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_cbl1_e	Vitamin B12	-1.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_chol_e	Exchange of Choline	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_chsterol_e	Exchange of Cholesterol	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_cl_e	Chloride	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_co2_e	Exchange of Carbon Dioxide	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_cys_L_e	Exchange of L-Cysteine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_fol_e	Exchange of Folate	-1.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_glc_D_e	Exchange of D-Glucose	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_gln_L_e	Exchange of L-Glutamine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_glu_L_e	Exchange of L-Glutamate	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_gly_e	Exchange of Glycine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_h2o_e	Exchange of Water	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_h_e	Exchange of Proton	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_hco3_e	Exchange of Bicarbonate	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_his_L_e	Exchange of L-Histidine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_ile_L_e	Exchange of L-Isoleucine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_inost_e	Exchange of Myo-Inositol	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_k_e	Exchange of Kalium	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_leu_L_e	Exchange of L-Leucine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_lys_L_e	Exchange of L-Lysine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_met_L_e	Exchange of L-Methionine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_mg2_e	Magnesium	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_na1_e	Exchange of Sodium	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_nh4_e	Exchange of Ammonia	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_o2_e	Exchange of Oxugen	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_phe_L_e	Exchange of L-Phenylalanine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_pi_e	Exchange of Phosphate	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_pro_L_e	Exchange of L-Proline	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_ribflv_e	Exchange of Riboflavin	-1.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_ser_L_e	Exchange of L-Serine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_thm_e	Exchange of Thiamin	-1.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_thr_L_e	Exchange of L-Threonine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_trp_L_e	Exchange of L-Tryptophan	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_tyr_L_e	Exchange of L-Tyrosine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.
+uterus_medium	EX_val_L_e	Exchange of L-Valine	-20.0	50.0	uterus_input	Uterine prostaglandin medium.

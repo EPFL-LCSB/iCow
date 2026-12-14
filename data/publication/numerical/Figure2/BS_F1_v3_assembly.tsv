@@ -1,0 +1,3 @@
+model	homology_seed	kegg_mapped_to_bigg	kegg_retained_id	kegg_total	total_reactions	metabolites	gene_identifiers	gpr_supported_reactions	empty_reactions	duplicate_stoichiometry_groups
+Brown Swiss V3	5630	1025	1424	2449	8079	6578	2484	8079	0	127
+Bos taurus iCowV3	5457	1065	1444	2509	7966	6547	2588	7966	1	127

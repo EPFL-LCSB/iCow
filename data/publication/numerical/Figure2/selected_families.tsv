@@ -1,0 +1,22 @@
+name	count	display_group	display_label
+Fatty acid metabolism	1209	Lipids/inositol phosphates	Fatty acid metabolism
+Steroid hormone metabolism	238	Lipids/inositol phosphates	Steroid hormone metabolism
+Cholesterol metabolism	222	Lipids/inositol phosphates	Cholesterol metabolism
+Sphingolipid and glycosphingolipid metabolism	207	Lipids/inositol phosphates	Sphingolipids & glycosphingolipids
+Glycerophospholipid metabolism	192	Lipids/inositol phosphates	Glycerophospholipid metabolism
+Bile acid metabolism	183	Lipids/inositol phosphates	Bile acid metabolism
+Inositol phosphate metabolism	101	Lipids/inositol phosphates	Inositol phosphate metabolism
+Eicosanoid metabolism	87	Lipids/inositol phosphates	Eicosanoid metabolism
+Aromatic amino acid metabolism	278	Amino acids	Aromatic amino acid metabolism
+Arginine, proline and urea-cycle metabolism	169	Amino acids	Arginine, proline & urea cycle
+Cysteine and methionine metabolism	104	Amino acids	Cysteine & methionine metabolism
+Glycine, serine and threonine metabolism	102	Amino acids	Glycine, serine & threonine metabolism
+Valine, leucine and isoleucine metabolism	94	Amino acids	Valine, leucine & isoleucine metabolism
+Alanine, aspartate and glutamate metabolism	84	Amino acids	Alanine, aspartate & glutamate metabolism
+Nucleotide metabolism	405	Nucleotides	Nucleotide metabolism
+TCA cycle and glyoxylate/dicarboxylate metabolism	111	Central carbon	TCA, glyoxylate & dicarboxylates
+Glycolysis/gluconeogenesis	99	Central carbon	Glycolysis/gluconeogenesis
+Pyruvate metabolism	84	Central carbon	Pyruvate metabolism
+Amino sugar and nucleotide sugar metabolism	86	Sugars	Amino sugars & nucleotide sugars
+Folate and one-carbon metabolism	116	Cofactors	Folate & one-carbon metabolism
+Xenobiotic and drug metabolism	221	Xenobiotics	Xenobiotic & drug metabolism

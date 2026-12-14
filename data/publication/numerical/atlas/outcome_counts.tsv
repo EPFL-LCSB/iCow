@@ -1,0 +1,6 @@
+layer	outcome	context_task_pairs
+global	Feasible	660
+tissue	Feasible	116
+negative	Below threshold	75
+negative	Target absent	104
+negative	Required input absent	3

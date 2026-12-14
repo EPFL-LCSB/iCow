@@ -1,0 +1,75 @@
+name	count	display_group	display_label
+Fatty acid metabolism	1209	Lipids/inositol phosphates	Fatty acid metabolism
+Nucleotide metabolism	405	Nucleotides	Nucleotide metabolism
+Aromatic amino acid metabolism	278	Amino acids	Aromatic amino acid metabolism
+Steroid hormone metabolism	238	Lipids/inositol phosphates	Steroid hormone metabolism
+Cholesterol metabolism	222	Lipids/inositol phosphates	Cholesterol metabolism
+Xenobiotic and drug metabolism	221	Xenobiotics	Xenobiotic & drug metabolism
+Sphingolipid and glycosphingolipid metabolism	207	Lipids/inositol phosphates	Sphingolipids & glycosphingolipids
+Glycerophospholipid metabolism	192	Lipids/inositol phosphates	Glycerophospholipid metabolism
+Bile acid metabolism	183	Lipids/inositol phosphates	Bile acid metabolism
+Arginine, proline and urea-cycle metabolism	169	Amino acids	Arginine, proline & urea cycle
+Folate and one-carbon metabolism	116	Cofactors	Folate & one-carbon metabolism
+TCA cycle and glyoxylate/dicarboxylate metabolism	111	Central carbon	TCA, glyoxylate & dicarboxylates
+Cysteine and methionine metabolism	104	Amino acids	Cysteine & methionine metabolism
+Glycine, serine and threonine metabolism	102	Amino acids	Glycine, serine & threonine metabolism
+Inositol phosphate metabolism	101	Lipids/inositol phosphates	Inositol phosphate metabolism
+Glycolysis/gluconeogenesis	99	Central carbon	Glycolysis/gluconeogenesis
+Valine, leucine and isoleucine metabolism	94	Amino acids	Valine, leucine & isoleucine metabolism
+Eicosanoid metabolism	87	Lipids/inositol phosphates	Eicosanoid metabolism
+Amino sugar and nucleotide sugar metabolism	86	Sugars	Amino sugars & nucleotide sugars
+Alanine, aspartate and glutamate metabolism	84	Amino acids	Alanine, aspartate & glutamate metabolism
+Pyruvate metabolism	84	Central carbon	Pyruvate metabolism
+Keratan sulfate degradation	74		Keratan sulfate degradation
+Nicotinate and nicotinamide metabolism	67		Nicotinate and nicotinamide metabolism
+Pentose phosphate pathway	64		Pentose phosphate pathway
+Starch and sucrose metabolism	63		Starch and sucrose metabolism
+Aminoacyl-tRNA biosynthesis	62		Aminoacyl-tRNA biosynthesis
+Lysine metabolism	58		Lysine metabolism
+Glycosaminoglycan biosynthesis	57		Glycosaminoglycan biosynthesis
+Fructose and mannose metabolism	52		Fructose and mannose metabolism
+Propanoate metabolism	52		Propanoate metabolism
+Galactose metabolism	48		Galactose metabolism
+Beta-alanine metabolism	46		Beta-alanine metabolism
+Glutathione metabolism	46		Glutathione metabolism
+Butanoate metabolism	44		Butanoate metabolism
+Blood-group antigen biosynthesis	42		Blood-group antigen biosynthesis
+Glycerolipid metabolism	37		Glycerolipid metabolism
+Porphyrin metabolism	37		Porphyrin metabolism
+Histidine metabolism	35		Histidine metabolism
+Pantothenate and CoA biosynthesis	35		Pantothenate and CoA biosynthesis
+Chondroitin sulfate degradation	34		Chondroitin sulfate degradation
+Ubiquinone metabolism	32		Ubiquinone metabolism
+Phosphatidylinositol phosphate metabolism	31		Phosphatidylinositol phosphate metabolism
+Keratan sulfate biosynthesis	28		Keratan sulfate biosynthesis
+Pentose and glucuronate interconversions	28		Pentose and glucuronate interconversions
+N-glycan metabolism	26		N-glycan metabolism
+O-glycan metabolism	26		O-glycan metabolism
+Retinoid metabolism	24		Retinoid metabolism
+Vitamin B6 metabolism	23		Vitamin B6 metabolism
+Other amino acid metabolism	21		Other amino acid metabolism
+Terpenoid backbone biosynthesis	21		Terpenoid backbone biosynthesis
+Sulfur metabolism	20		Sulfur metabolism
+Ascorbate and aldarate metabolism	19		Ascorbate and aldarate metabolism
+Heparan sulfate degradation	18		Heparan sulfate degradation
+Taurine and hypotaurine metabolism	18		Taurine and hypotaurine metabolism
+Nitrogen metabolism	16		Nitrogen metabolism
+Biotin metabolism	13		Biotin metabolism
+Riboflavin metabolism	13		Riboflavin metabolism
+Heme synthesis	11		Heme synthesis
+Vitamin D metabolism	11		Vitamin D metabolism
+C5-branched dibasic acid metabolism	10		C5-branched dibasic acid metabolism
+Ether lipid metabolism	10		Ether lipid metabolism
+CoA synthesis	9		CoA synthesis
+Oxidative phosphorylation	7		Oxidative phosphorylation
+Biopterin metabolism	6		Biopterin metabolism
+Thiamine metabolism	6		Thiamine metabolism
+Vitamin B2 metabolism	6		Vitamin B2 metabolism
+Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	5		Glycosylphosphatidylinositol (GPI)-anchor biosynthesis
+Heme degradation	3		Heme degradation
+Lipoic acid metabolism	3		Lipoic acid metabolism
+CoA catabolism	2		CoA catabolism
+ROS detoxification	2		ROS detoxification
+Vitamin B12 metabolism	1		Vitamin B12 metabolism
+Vitamin C metabolism	1		Vitamin C metabolism
+Vitamin E metabolism	1		Vitamin E metabolism
