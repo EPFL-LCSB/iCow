@@ -2,6 +2,8 @@
 
 iCow is a genome-scale reconstruction of bovine metabolism. This repository accompanies *iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types*, by Omar Keshk, Evangelia Vayena, Kazuma Miyai, Maria Masid and Vassily Hatzimanikatis.
 
+<a href="figures/main/Figure1.pdf"><img src="figures/main/Figure1_preview.png" width="660" alt="Figure 1. Reconstruction of the bovine metabolic model iCow and derivation of 60 tissue and cell-context models."></a>
+
 ## Download a model
 
 The [model catalog](models/README.md) links to MATLAB and SBML files for generic iCowV25 and all 60 tissue and cell models accepted in the November 30, 2026 CPLEX run. It also includes two [Brown Swiss (iCow.ch) reconstructions](models/brown_swiss/). V3 is the MATLAB model used in Figure 2C and Supplementary Table 1. The final model aligned to iCowV25 is available in MATLAB and SBML. An [experimental thermodynamic model of generic iCowV25](models/README.md#thermodynamic-model-of-generic-icowv25) is available as a MATLAB file. The [release manifest](models/manifest.tsv) records the file sizes and SHA-256 checksums.
