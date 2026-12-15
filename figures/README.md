@@ -1,6 +1,6 @@
 # iCow figures
 
-The six PDFs in [main](main) contain the artwork embedded in the submission manuscript. Figure 1 is the author-drawn workflow. Figures 2–6 include the authors’ final artwork edits. Each PDF has its manuscript legend alongside it.
+The six [main figures](main) each have a PDF and a manuscript legend. Figure 1 is the author-drawn workflow, available as a [PDF](main/Figure1.pdf) and an [editable SVG](main/Figure1.svg). Figures 2–6 include the authors’ final artwork edits.
 
 | Figure | Content |
 | --- | --- |
